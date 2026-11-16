@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-10-19T16:41:25.095Z",
+  "generated_at": "2026-11-16T04:49:45.946Z",
   "first_published_session": "01",
   "map": {
     "party": "rhusatatiam",
@@ -236,6 +236,12 @@
             "title": "There Is Another You",
             "date": "10/18/2026",
             "href": "/where-the-flowers-forget/session.html?n=08"
+          },
+          {
+            "n": "09",
+            "title": "Hey, Guys, Derek's Okay",
+            "date": "11/15/2026",
+            "href": "/where-the-flowers-forget/session.html?n=09"
           }
         ]
       },
@@ -302,6 +308,10 @@
     {
       "n": "08",
       "d": "2026-10-18"
+    },
+    {
+      "n": "09",
+      "d": "2026-11-15"
     }
   ],
   "sessions": [
@@ -392,6 +402,17 @@
       "at": "rhusatatiam",
       "f": "01-Sessions/Session%2008%20%E2%80%94%20There%20Is%20Another%20You.md",
       "href": "/where-the-flowers-forget/session.html?n=08"
+    },
+    {
+      "n": "09",
+      "t": "Hey, Guys, Derek's Okay",
+      "d": "2026-11-15",
+      "lbl": "November 15, 2026",
+      "lbl_short": "Nov 15, 2026",
+      "lbl_us": "11/15/2026",
+      "at": "rhusatatiam",
+      "f": "01-Sessions/Session%2009%20%E2%80%94%20Hey,%20Guys,%20Derek's%20Okay.md",
+      "href": "/where-the-flowers-forget/session.html?n=09"
     }
   ]
 }
