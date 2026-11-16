@@ -30,7 +30,7 @@
 | **Python 3** | CLI | Ad-hoc correction scripts in `_pipeline/` | local install | ~2026-07-26 | Free | e.g. `S04/apply_corrections.py` |
 | **git** | CLI | Version control, handoff motion | `C:\Program Files\Git` | 2026-10-19 | Free | — |
 | **GitHub** | Service | Remote host for `TheLittlestAskew/wtff_vault` | github.com | 2026-09-21 | Free | — |
-| **Claude Code** | App | Transcription review, session notes, the WTFF map, handoffs | CLI / IDE extension | 2026-10-19 | Paid | Map went live 2026-09-01: 27 towns, 16×12 grid |
+| **Claude Code** | App | Transcription review, session notes, the WTFF map, handoffs | CLI / IDE extension | 2026-11-15 | Paid | Map went live 2026-09-01: 27 towns, 16×12 grid |
 | **septentrion-sync** | Skill | Feeds handoff state to the vault + SystemHorizon heartbeat | `~/.claude/skills/septentrion-sync` | 2026-09-02 | Free | In both `REPOS` and `TOOLS_REPOS` |
 | **/handoff** | Skill | Banking work, friction log | `~/.claude/skills/handoff` | 2026-10-19 | Free | — |
 

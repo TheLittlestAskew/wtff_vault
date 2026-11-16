@@ -35,6 +35,12 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 
 ## Log
 <!-- newest first · one entry per logical task/session · timestamp · source · changed · commit · next -->
+### 2026-11-15 23:30 ET · Claude Code
+- **Changed:** S09 Convo 1 (headless). Applied the approved `_pipeline/S09/spellcheck.md` (64/64 rows, 195 replacements) to the local corrected transcript; wrote `01-Sessions/Session 09 — Hey, Guys, Derek's Okay.md`, the spell-check log, and `_pipeline/S09/handoff.md`. `_Campaign_Setup.md`: Evan out / Bebo written out, Justin in as Emren, Lydia plays old Eliza, no more forced crossovers.
+- **Commit:** `ee5549c`
+- **Next:** Run Convo 2 propagation from `_pipeline/S09/handoff.md`.
+- **Watch out:** DDB pre-fetch returned `fetch failed`, so the note has no DDB Roll Archive table; re-fetch for 2026-11-15 and add it. Title is the run's pick from Taylor's on-air suggestion; Taylor to confirm. Headless run could not execute python/node/sed-to-file, so corrections were applied as individual exact-phrase edits.
+- **Friction:** gen-fail: script runners blocked in the headless Phase B; worked around with ~200 single edits.
 ### 2026-10-22 15:55 ET · Claude (cloud, via device shell)
 - **Changed:** Added Taylor's player-written backstory to `03-Characters/01 PCs/Isla 'Bruin' Kaplan.md` as `Backstory > Origin (player-written, 10/22/26)`; existing session bullets moved under `As revealed in play`. Named Calder Wynn and Soren/Wren in Relationships. Backup in `.lithotripsy-backup/20261022-1954/`.
 - **Commit:** none (bridge shell can't clean git lock files). Commit with the next `Publish-WTFF.cmd` run.
@@ -120,9 +126,4 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 - **Next:** Taylor asks Adam whether Bebo thaws in S05 or S06 (the month no longer needs asking).
 - **Watch out:** Season membership for Ayvelle (2) and Serevia (7) is read off where the plate's arcs meet; flagged on the page.
 
-### 2026-10-11 14:40 ET · Claude Code
-- **Changed:** New NPC page `03-Characters/02 NPCs/Headmistress Vale.md` (Taylor asked for it): first-seen ≤60% from S04 [01:41:19]; S05's unnamed orphanage headmistress linked by inference; no Lethira/Calystryx Vale connection asserted. Linked from Tobias, S04 (×2 + flag row), S05 flag row, Campaign Dashboard, Open Threads. S01 title corrected: the note's "Final Chosen Title" said the Archivist's old pick "A Railway Requires Everyone" → now "Winds in the East" (old pick kept as an alternate); Profanity Ledger + Quote Board headings and the Structure Guide example filename fixed.
-- **Commit:** `455df2b`
-- **Next:** Taylor asks Adam: does Bebo thaw in S05 or S06, and what is the in-game month (Ven / Vedin / Verdin)?
-
-> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-11 14:40 ET.
+> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-11 15:55 ET.
