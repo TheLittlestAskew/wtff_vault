@@ -1,6 +1,6 @@
 ---
 start_date: 2026-06-14
-session_count: 8
+session_count: 9
 dm: Adam
 ---
 # Campaign Dashboard — Where the Flowers Forget
@@ -19,10 +19,11 @@ dm: Adam
 | ------ | --------- | ------------ | ----- |
 | Taylor | [[Isla 'Bruin' Kaplan\|Isla "Bruin" Kaplan]] | Shifter | Barbarian (Totem Warrior) |
 | Will   | [[Artie (Art) Veyr\|Artie Veyr]] | High Elf | Wizard |
-| Evan   | [[BE-BO (Botanical Energy Balance Operator)\|BE-BO]] | Warforged | Artificer |
-| Lydia  | [[Eliza Duskbloom]] | Elf | Druid |
+| Evan   | [[BE-BO (Botanical Energy Balance Operator)\|BE-BO]] | Warforged | Artificer · **written out S09** (Evan no longer in the campaign; Bebo left with Nyx, may return) |
+| Lydia  | [[Eliza Duskbloom]] → **old Eliza** (S09) | Elf | Druid (Eliza Duskbloom; missing in-world since S09) · old Eliza's class not stated |
 | Seth   | [[Tobias Wolfe]] | Nephilim | Sorcerer (Frost) |
 | Rachel | [[Zarna Morganach]] | Half-Orc | Paladin |
+| Justin | [[Emren]] (joined S09; spelling ≤50%) | Earth Genasi | [Unknown/Ambiguous] (confirm from his sheet) |
 
 
 ---
@@ -38,6 +39,7 @@ dm: Adam
 | 06 | 08/23/2026 | The Art of Staying Cool | [[Session 06 — The Art of Staying Cool]] | **Solo WtFF session; no recording (written recap only; date inferred).** Tobias flees the frozen tavern to a pond near [[Sunroute Crossing\|Sunroot Crossing]], sees someone dear to him in the water, and is talked down by Zarna, Eliza and Artie (Artie will teach him control). Bruin guards the frozen Bebo (fire whisky); Tobias apologizes to Aiph, who calls his ice an asset; Bebo thaws; [[Delilah]] knows dragons only from fairy tales. Overnight train: [[Derek]]'s explosive gifts (Zarna's "Explosive Field-Testers"); Tobias confides in Aiph about his home town, and Aiph proposes a deal to go to each other's places; Artie's Identify on the dragon heart fails. Aiph and Mags exchange messages as the train heads for [[Rhusatatiam]]. *(Propagated out of order, 2026-10-10.)* |
 | 07 | 09/20/2026 | Omission of Truth | [[Session 07 — Omission of Truth]] | **Joint/crossover** (both DMs; Lydia and CJ absent) at the [[Hearthread Hall]], [[Rhusatatiam]], after both test dungeons. **No combat.** Aiph asks Group K to hide her dungeon's failure from Group J ("We are now Uprooters"); the secret is half-kept. Bebo's bag of holding becomes the party bank; Bebo's snail named [[Bloom]]. Aiph and Mags argue openly ("We are not in control anymore"); Mags gives Aiph a letter from Nana. **Cliffhanger: Lux (Lute's alternate persona) stabs Mags in front of Aiph; Mags's fate unknown.** *(S04–S06 propagated out of order 2026-10-10.)* |
 | 08 | 10/18/2026 | There Is Another You | [[Session 08 — There Is Another You]] | **Joint/crossover** (both DMs; all six Group K players). **No combat.** Mags survives the S07 stab inside her bramble dome (Aiph heals her; Mags tells [[Lute]] "There is another you"). At the riverbank Group K agrees to keep "our business our business" (Bebo conditionally) and Aiph names the next destination: **[[The Burn]]**, the last dungeon neither recruiter made. Festivus of Warmth in the main greenhouse: Bruin breaks an arm-wrestling table (43 gold), Bebo releases [[Bloom]], goodbyes; Aiph leaves Mags a ring. Last joint session for an unknown stretch. *(Title chosen by the automated run; Taylor to confirm. DDB roll archive not yet queried.)* |
+| 09 | 11/15/2026 | Hey, Guys, Derek's Okay | [[Session 09 — Hey, Guys, Derek's Okay]] | **Regular WtFF session (Adam only); first after the split from Group J.** Bebo (with [[Nyx]]) written out; new PC [[Emren]] (Justin) joins. Group K boards [[The Verdant Blossom]] in [[Rhusatatiam]] for [[The Burn]]; a d100 of 3 replaces [[Eliza Duskbloom\|Eliza]] with **old Eliza**, Aiph and Mags's friend of 100+ years ago who doesn't remember Aiph (our Eliza is "nowhere near here"). Tobias pulls the emergency brake; Artie wears Eliza's face. **The train is attacked and derails**; [[Tobias (Goliath Bartender)\|bartender Tobias]] and most passengers die; a green beam downs Aiph (healed). **Combat:** a blue attacker drops Artie and Zarna; Artie rises on a nat 20 and Messages [[Derek]] ("Derek's okay"); Bruin's Longtooth hit for 21. **Cliffhanger: session ends mid-combat**, Tobias and Emren in the other car ~50 m away. Above table: no more forced crossovers. *(Title chosen by the automated run; Taylor to confirm. DDB roll archive not checked: fetch failed.)* |
 | Pre-Campaign | 05/04/2026 | I Can Feel It In My Bones | [[Session 00 — I Can Feel It In My Bones]] | Pre-campaign OOC 1-on-1 (Adam + Taylor only). Bruin's character concept established: [[The Overgrowth]]-reactive physiology; [[Liriope River Net]] / [[Mouth that Feeds]] origin. [[The Overgrowth]] named for the first time. No IC events. ⚠️ Pipeline label "S02"; audio prefix "00" — session number unconfirmed (pending Taylor's input). |
 
 ## NPC Companions
@@ -45,25 +47,29 @@ dm: Adam
 |---|---|---|---|
 | [[Nero]] | Active | Pre-existing | White-fox companion of [[Tobias Wolfe\|Tobias]]. |
 | [[Orin]] | Active | Pre-existing (S02 confirmed) | Crow familiar of [[Artie (Art) Veyr\|Artie]]. Permanent; cannot die permanently. Identify (S02) confirmed innate Find Familiar without training. ⚠️ Spelling unconfirmed ("Orin" vs "Oren"). |
+| [[Aiphrumfite ‘Aiph‘\|Aiph]] | Traveling with Group K (S09) | S09 (aboard) | Recruiter; rides with the party toward [[The Burn]]. Downed by a green beam in the derailment; healed by old Eliza (14). |
+| Old Eliza | Active (S09) | S09 | Lydia's character from S09; Eliza Duskbloom's ancestor. Recorded on [[Eliza Duskbloom#Old Eliza (S09)\|Eliza Duskbloom's page]] (no page of her own yet; Taylor to decide). |
 | [[Bloom]] | Released (S08) | S07 (named; with Bebo since before S07) | Snail companion of [[BE-BO (Botanical Energy Balance Operator)\|Bebo]]; named by [[Nyx]] (WtFR) because both are "from Bloom." Name ≤60% first-seen. **S08:** left on a tree in the Festivus greenhouse in [[Rhusatatiam]]; it "will not be able to thrive" in the Burn. |
 
 ## Key Antagonists
 | Name | Affiliation | Status | Last Seen | Notes |
 |---|---|---|---|---|
 | _(none confirmed yet)_ | | | | The crater "growing stronger," Bug Island stirring, and the rumored "acting alone" [[The Pistil|Pistil]] are open mysteries, not yet antagonists. *(S07)* An unnamed "he" who is "getting stronger" and whom Aiph wants to kill; identity [Unknown/Ambiguous], not yet an antagonist on record. *(S08)* Adam (above-table DM framing): whatever is in the crater "in the center" is "ruining Artemesia"; still not a named antagonist. Lux (Lute's other self, WtFR) stabbed Mags but is "Group J's problem" per Aiph; not listed as a WtFF antagonist. |
+| The attacker (unnamed; "the blue one") | [Unknown/Ambiguous] | Alive / Hostile (combat ongoing) | [[Session 09 — Hey, Guys, Derek's Okay\|S09]] (wrecked bar car, [[The Verdant Blossom]]) | Crawled in through the side window: "oh, man, I really thought I killed all of you." Ice-like blast (Con save) dropped Artie and Zarna; took 21 from Bruin. Players say Water Genasi; **species unconfirmed** (F11). A "dark green beam" downed Aiph; not tied to her by Adam. No page (unnamed). |
 | [[Centipede-Snail-Fly Creature]] | [Unknown/Ambiguous] (found in Aiph's test dungeon) | Dead (S05) | [[Session 05 — The Bloody Truth\|S05]] (Layer 5) | Red centipede/snail/fly monster eating [[The Dungeon Dragon\|a dead dragon]]. Head smashed by Zarna; two new heads emerged ("phase two"). **S05:** two smaller insectoid bodies spawned; Bruin decapitated one, Eliza's sling exploded the other's head. "A natural pest of draconic beings" that feeds on physical manifestations of magic. Aiph has never seen it. |
 
 ## Locations
 | Location | Region | First Visited | Status | Notes |
 |---|---|---|---|---|
 | [[Hearthread Hall]] | [[Rhus Valley]] | [[Session 01 — Winds in the East\|S01]] | Explored | Three-tiered tavern; the never-dying Common Fire. Launch site. Revisited [[Session 07 — Omission of Truth\|S07]] (joint; Mags stabbed at the bar). ⚠ "Hearthread Tavern" (Alec, F59). **S08:** the bramble dome. ⚠ Adam calls the tavern "Brindleberry Hollow" (F13); not relinked. |
-| [[Rhusatatiam]] | [[Rhus Valley]] | [[Session 01 — Winds in the East\|S01]] | Explored | Valley capital. Revisited [[Session 07 — Omission of Truth\|S07]]: "a city of overgrowth" (Alec). **S08:** the riverbank (Aiph's talk) and the main greenhouse at the city's center (the Festivus of Warmth); both unnamed sub-locations. **Party's current location** (leaving by train next morning). |
-| [[The Burn]] | — (region) | [[Session 08 — There Is Another You\|S08]] (referenced) | Known But Unvisited | **Group K's next destination:** "the really only remaining dungeon that I know of, not created by either Mags nor I" (Aiph). [[Constance]]'s shop is there (S03). |
+| [[Rhusatatiam]] | [[Rhus Valley]] | [[Session 01 — Winds in the East\|S01]] | Explored | Valley capital. Revisited [[Session 07 — Omission of Truth\|S07]]: "a city of overgrowth" (Alec). **S08:** the riverbank (Aiph's talk) and the main greenhouse at the city's center (the Festivus of Warmth); both unnamed sub-locations. **S09:** departed from the train platform. |
+| The wreck site (unnamed) | Between [[Rhusatatiam]] and [[The Burn]] | [[Session 09 — Hey, Guys, Derek's Okay\|S09]] | Hostile | **Party's current location.** Open country where [[The Verdant Blossom]] derailed, about midday; two wrecked cars ~50 m apart; combat ongoing. No page; unmapped. |
+| [[The Burn]] | — (region) | [[Session 08 — There Is Another You\|S08]] (referenced) | Known But Unvisited | **Group K's next destination:** "the really only remaining dungeon that I know of, not created by either Mags nor I" (Aiph). [[Constance]]'s shop is there (S03). **S09:** en route; derailed short of it. |
 | [[The Petal Line]] | Continent-wide | [[Session 01 — Winds in the East\|S01]] (referenced) | Known But Unvisited | The unifying railway; campaign thesis. |
 | [[Liriope River Net]] | — (region) | [[Session 00 — I Can Feel It In My Bones\|S02]] (OOC) | Known But Unvisited | Bruin's home region; gulf-adjacent. Shifters may have historically gravitated toward water. |
 | [[Mouth that Feeds]] | [[Liriope River Net]] | [[Session 00 — I Can Feel It In My Bones\|S02]] (OOC) | Known But Unvisited | Capital of [[Liriope River Net]]; Bruin's origin city (OOC concept). Built on stilts and canals over converging waterways. |
 | [[Sunroute Crossing\|Sunroot Crossing]] | — (unknown) | [[Session 03 — Raise a Glass to Provisional Trust\|S03]] | Partially Explored | **Visited S03** (party lodged at the inn and entered the test dungeon). ⚠ Spelling conflict: DM said "Sunroot" aloud + art `Sunroot_Crossing.png`; lore page still `Sunroute Crossing.md` (≤60%). Ask Adam before renaming. **S04:** the five dungeon layers recorded on the page (riddle pillars, tree chamber, flower cauldron, door of hands, domed chamber). **S05:** dungeon completed; exit to the ruins at the surface. **S06:** the pond near town (Tobias talked down); Group K leaves overnight by train. |
-| [[The Verdant Blossom]] | Rail (Rhusatatiam → Sunroot) | [[Session 03 — Raise a Glass to Provisional Trust\|S03]] | Explored (in transit) | Green "lounge" luxury train carrying Group K. First-seen (≤60%). Met [[Constance]] & [[Derek]] aboard. **S06:** the overnight ride back (recap says only "the train"); Derek's explosive gifts in the staff car. |
+| [[The Verdant Blossom]] | Rail (Rhusatatiam → Sunroot) | [[Session 03 — Raise a Glass to Provisional Trust\|S03]] | Hostile (wrecked, S09) | Green "lounge" luxury train carrying Group K. First-seen (≤60%). Met [[Constance]] & [[Derek]] aboard. **S06:** the overnight ride back (recap says only "the train"); Derek's explosive gifts in the staff car. **S09:** toward [[The Burn]]; attacked and derailed (parlor car flipped, bar car on its side); most passengers dead; [[Derek]] alive at the back. |
 | [[X Marks the Spot Inn]] | [[Sunroute Crossing\|Sunroot Crossing]] | [[Session 03 — Raise a Glass to Provisional Trust\|S03]] | Explored | Central inn/tavern/tower; the "provisional trust" pact + long rest. First-seen (≤60%). Server [[Delilah]]. **S05:** Aiph's debrief, the visions, and the whole tavern frozen by Tobias. **S06:** the aftermath; Bebo thaws (written recap). |
 | The Crater | — (center of the continent) | [[Session 05 — The Bloody Truth\|S05]] (referenced; vision) | Known But Unvisited | Tobias's sapphire vision began there (as retold). Artie says he has been there (≤60%). |
 | [[Brindleberry Hollow]] | — (unknown) | [[Session 02 — It Follows Me, So I Followed It\|S02]] (≤60%) | Known But Unvisited | Group J's (WtFR) test dungeon destination; purple train. ≤60% confidence. Crossover ref only. |
@@ -128,9 +134,9 @@ dm: Adam
 | Aiph and Tobias's deal (each goes to the other's place) | S06 | Open | [[Aiphrumfite ‘Aiph‘\|Aiph]], [[Tobias Wolfe\|Tobias]] |
 | Derek and the "Explosive Field-Testers" | S06 | Open | [[Derek]], [[Zarna Morganach\|Zarna]] |
 | The dragon in fairy tales; the heart resists Identify | S06 | Open | [[The Dungeon Dragon]], [[Artie (Art) Veyr\|Artie]], [[Delilah]] |
-| **Go to [[The Burn]]** (Aiph's pivot; the last dungeon neither recruiter made) | S08 | Open | Group K, [[Aiphrumfite ‘Aiph‘\|Aiph]] |
+| **Go to [[The Burn]]** (Aiph's pivot; the last dungeon neither recruiter made) | S08 | Open (interrupted S09: the train derailed) | Group K, [[Aiphrumfite ‘Aiph‘\|Aiph]] |
 | Keep "our business our business" (Bebo: unless lives are at stake) | S08 | Open (agreed) | Group K, [[Aiphrumfite ‘Aiph‘\|Aiph]] |
-| Will Aiph travel with Group K? | S08 | Open | [[Aiphrumfite ‘Aiph‘\|Aiph]] |
+| Will Aiph travel with Group K? | S08 | Answered for now (S09: she rides with them) | [[Aiphrumfite ‘Aiph‘\|Aiph]] |
 | Aiph's items (to help; to communicate with her) | S08 | Open | [[Aiphrumfite ‘Aiph‘\|Aiph]], Group K |
 | What is in the crater "in the center"? (DM framing: "ruining Artemesia") | S08 | Open | [[Isla 'Bruin' Kaplan\|Bruin]], [[The Uprooters]] |
 | Something similar happened in Group J's dungeon | S08 | Open (crossover) | [[The Uprooters]] |
@@ -140,7 +146,15 @@ dm: Adam
 | Artie's missing acquaintance at the festival | S08 | Open (minor) | [[Artie (Art) Veyr\|Artie]] |
 | "Orion would be pissed" (referent unknown, F12) | S08 | Open | [[Margaret “Mags” HoneyThatcher\|Mags]] |
 | Bloom released | S08 | Completed (S08) | [[Bloom]], [[BE-BO (Botanical Energy Balance Operator)\|Bebo]] |
-| Joint arc with Group J | S01 | Completed (S08, for now) | Group K, Group J |
+| Joint arc with Group J | S01 | Completed (S08, for now; S09: no more forced crossovers) | Group K, Group J |
+| **Where is our Eliza?** | S09 | Open | [[Eliza Duskbloom\|Eliza]], [[Aiphrumfite ‘Aiph‘\|Aiph]] |
+| **Who is old Eliza, and how is she here?** (conjuration, not time magic) | S09 | Open | Old Eliza, [[Aiphrumfite ‘Aiph‘\|Aiph]], [[Margaret “Mags” HoneyThatcher\|Mags]] |
+| **The attacker** (combat ongoing) | S09 | Open (in progress) | Group K |
+| Who attacked the train, and why? | S09 | Open | [[The Verdant Blossom]] |
+| Reunite with Tobias and Emren (~50 m away) | S09 | Open | [[Tobias Wolfe\|Tobias]], [[Emren]] |
+| Emren and the Uprooters | S09 | Open | [[Emren]], [[The Uprooters]] |
+| Bebo and Nyx leave (off screen) | S09 | Completed (S09) | [[BE-BO (Botanical Energy Balance Operator)\|Bebo]], [[Nyx]] |
+| The Age of Harmony (Tobias's book) | S09 | Open | [[Tobias Wolfe\|Tobias]] |
 
 ## In-Game Timeline
 | Phase                                                  | Sessions  | In-Game Time                                                                                         | Notes                                                                                                                                                                                     |
@@ -152,3 +166,4 @@ dm: Adam
 | The test dungeon | S04–S06 | **S04:** the morning of the third day since setting out ("the third of Ven / Vedin / Verdin," 75th year post hero: the 3rd of [[The Calendar\|Veriden]]). One delve, hours at most; ends mid-fight. **S05:** the same day, from the end of the fight through one evening at the inn (exact span [Unknown/Ambiguous]); "early evening" at the table, Aiph will see them "in the morning." **S06:** after the frozen tavern, then an overnight train ride; exact span [Unknown/Ambiguous] (written recap only). | **S04:** Group K solves Layers 1 to 4 of Aiph's dungeon at [[Sunroute Crossing\|Sunroot Crossing]], finds the chest and a dead dragon in Layer 5, and fights the [[Centipede-Snail-Fly Creature]] (two new heads; cliffhanger); level 2 at the close. **S05:** phase two won; chest looted; dragon harvested; test passed; back to the [[X Marks the Spot Inn]] for the visions and the frozen tavern (Tobias flees). **S06:** Tobias talked down at a pond near town; Bebo thaws; Group K takes an overnight train back toward [[Rhusatatiam]] (Derek's gifts; the Aiph/Tobias deal; Identify fails on the dragon heart). |
 | Back at the Common Fire | S07 | A single afternoon ("close to the afternoon," Adam), after both trains return to [[Rhusatatiam]] (Group K first). Calendar date [Unknown/Ambiguous]. | Joint session at the [[Hearthread Hall]]; no combat. Ends on Lux stabbing Mags at the bar. Next session (10/04/2026) is joint. *(10/04 was skipped; the next session was S08 on 10/18.)* |
 | The dome, the river and the Festivus of Warmth | S08 | The same evening as S07, from the stab through one night ("Tonight is the Festivus of Warmth"; both groups leave by train "tomorrow morning"). Calendar date [Unknown/Ambiguous]. | Joint session in [[Rhusatatiam]]; no combat. Mags survives inside her bramble dome; Aiph's riverbank talk with Group K (the agreement; the pivot to [[The Burn]]); the festival in the main greenhouse; goodbyes between the groups. Next session: the groups are separate. |
+| The wrong Eliza and the derailment | S09 | The next morning ("first thing in the morning," "the fifth day of Ven"; month kept as said, see [[The Calendar]]) to about midday. The trip to the Burn "should take most of the day." | Group K boards [[The Verdant Blossom]] in [[Rhusatatiam]] for [[The Burn]]; old Eliza replaces Eliza; the train is attacked and derails in open country; **combat in progress at the close**. |

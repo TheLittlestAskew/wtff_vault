@@ -28,6 +28,7 @@ sub_class:
 - *(S06, per the written recap)* There is **"a place which I never hope to return to one day."** Where it is, and why, are [Unknown/Ambiguous].
 - *(S08)* **She and Mags each chose their group**; Aiph: "Once they pass the test, I send them on their way... Mags and I recognize that this could be different." Mags, on choosing Lute: "That's why I chose her, Aiph. You know about mine. Is that why you chose me?" (the "Aiph" is a 50% correction; "You know about mine" not interpreted, F11).
 - *(S08)* **She and Mags "have a common goal"** but go about it "very, very differently"; "neither of us has been able to convince the other they're right." Adam (above-table DM framing): what is in "the crater" in the center is "ruining Artemesia," and the recruiters "go about it differently."
+- *(S09)* **Knew old Eliza** (Eliza Duskbloom's ancestor) "intimately... We used to journey together"; "That elf was once one of Mags and I's best friends"; "I haven't seen her for 100 years, probably longer"; "That person used to know my favorite color, and she doesn't seem to know my name." Says Eliza Duskbloom is old Eliza's great-great-granddaughter. See [[Eliza Duskbloom#Old Eliza (S09)|Old Eliza (S09)]].
 
 ## Personality
 - *(S01)* Mercurial, blunt, and volatile; affectionate-but-lethal toward [[Margaret “Mags” HoneyThatcher|Mags]]. Wagered that 5 candidates would "make it" (Mags guessed 2).
@@ -45,10 +46,15 @@ sub_class:
 - *(S08)* **Angry, then gentle:** to Lute in the dome, "now is the moment in which you supply a good explanation... or beg for your life"; "I like Lute. I don't like whoever the fuck that was that stabbed my mags." Lute's confusion cut through her anger.
 - *(S08)* **Draws the group line:** on Lute/Lux, "It is whatever it is. Group J's problem. It's not our problem"; "there's a reason I didn't choose that particular prospect for this group. But Mags makes her own decisions."
 - *(S08)* **Undecided:** whether she travels with Group K, "I have not made my decision yet."
+- *(S09)* **Rides with Group K** on [[The Verdant Blossom]] toward [[The Burn]] (answers the S08 question for this leg, at least).
+- *(S09)* **Goes completely silent, then needs a moment** when she sees old Eliza ("I need a moment"; walks into the engine room). Confides in Artie privately: "This whole process is like way more fucked than it normally is."
+- *(S09)* **Keeps going:** "I've already done a scan of the area. The Eliza we know is nowhere near here... whatever this is, is tied to her... So we continue with the mission. We'll figure it out." Then heads for a drink (a shot, then a pitcher).
+- *(S09)* Gently checks Bruin: "bruin, not very kind."
 
 ## Abilities & Class Features
 - *(S01)* Demonstrated magic: floated the brawling candidates Tessil Goldpetal & Pella Bramblewine apart and ejected them. Class/abilities otherwise [Unknown/Ambiguous].
 - *(S08)* Inside the dome: held Lute frozen (failed WIS save), **removed the knife and healed Mags's wound with green magic**; conjured a daisy or daffodil petal as a drink garnish. No spell named. Her Insight lost to Lute's nat 20.
+- *(S09)* Casts a **magical bubble of quiet** (silence) against the engine noise to talk privately with Artie; "already done a scan of the area" for Eliza. No spell named. Per the bartender, only "mistress Aiph" can stop the train (she stopped it at the platform).
 
 ## Inventory / Loot
 | Item | Status | Session Acquired |
@@ -60,6 +66,7 @@ sub_class:
 | The knife (Lux's blade), removed from Mags and set on the tavern bar | Current holder [Unknown/Ambiguous] | [[Session 08 — There Is Another You]] |
 | Ring ("in the center of the diamond is a blooming flower") | Given Away to [[Margaret “Mags” HoneyThatcher\|Mags]] | [[Session 08 — There Is Another You]] |
 | Items for Group K (to help them and to communicate with her) | Promised, not yet given | [[Session 08 — There Is Another You]] |
+| Notebook / book (writing in it on the lounge couch) | Carried | Seen [[Session 09 — Hey, Guys, Derek's Okay]] |
 
 > *Do not infer properties of Aiph's items beyond what was shown.*
 
@@ -76,11 +83,15 @@ sub_class:
 - **↔ Group K (S08):** Split the groups ("I need Group K to come with me"); at the riverbank asked them to keep "our business our business" (all six agreed; Bebo conditionally), disclosed Mags's expulsion threat, named [[The Burn]] as the next destination, left them the dragon heart, and promised items before they leave. "We, all of us now are uprooters." At the festival watched [[Tobias Wolfe|Tobias]], [[Eliza Duskbloom|Eliza]] and [[Zarna Morganach|Zarna]] from the bar.
 - **↔ [[Lute]] (S08, crossover):** Removed the blade and confronted her; lost an Insight contest to Lute's nat 20; released her. "I like Lute."
 - **↔ WtFF party (Group K):** now their recruiter/leader — [[Tobias Wolfe|Tobias]], [[Artie (Art) Veyr|Artie]], [[Isla 'Bruin' Kaplan|Bruin]], [[Zarna Morganach|Zarna]], [[BE-BO (Botanical Energy Balance Operator)|Bebo]], [[Eliza Duskbloom|Eliza]].
-- **↔ [[Eliza Duskbloom|Eliza]]:** uncannily feels he *knows* her, despite never meeting; Mags silently signaled him to pick her.
+- **↔ [[Eliza Duskbloom|Eliza]]:** uncannily feels he *knows* her, despite never meeting; Mags silently signaled him to pick her. *(S09)* Eliza is missing; Aiph: "The Eliza we know is nowhere near here. I don't know where she is."
+- **↔ Old Eliza (S09):** Her former companion of 100+ years ago, who does not remember her. Old Eliza healed Aiph (14) after the green beam and helped her up. See [[Eliza Duskbloom#Old Eliza (S09)|Old Eliza (S09)]].
+- **↔ [[Artie (Art) Veyr|Artie]] (S09):** Confided in him alone in the engine room ("you're pretty smart fellow").
+- **↔ [[Emren]] (S09):** Per the bartender, her name is "somebody you expected to question you recently" for Emren; they do not interact on screen.
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]] with Group K for [[The Burn]]. Stopped the train at the platform (per the bartender). Recognized old Eliza ("eliza," "How are you here?"; "I haven't seen you in forever") and explained her to the party; "I need a moment." In the engine room, inside a silence bubble, told Artie her history with old Eliza and Mags. "I've already done a scan of the area. The Eliza we know is nowhere near here... So we continue with the mission." Drank in the bar car. In the attack, **a massive dark green beam hit her in the face and she fell**; old Eliza healed her for 14 and helped her up. Alive, in the wrecked bar car, as the session ends mid-combat. |
 | [[Session 08 — There Is Another You]] | Inside Mags's bramble dome with Mags and Lux: held Lute, removed the knife, healed Mags; "There is another you" (Mags to Lute); released Lute. Split the groups. At the riverbank: the "our business our business" agreement; Mags's expulsion threat disclosed; **the pivot to [[The Burn]]**, "the really only remaining dungeon that I know of, not created by either Mags nor I"; undecided whether she travels with them; items promised; the dragon heart left with the party ("We, all of us now are uprooters"). At the Festivus of Warmth: watched from the bar; conjured a petal garnish for Dolm's drink; parted from Mags ("we will always be one"), kissed her, and left her a ring. |
 | [[Session 07 — Omission of Truth]] | Back at the [[Hearthread Hall]], asked Group K not to tell Mags's group that something showed up in her dungeon and killed what she put there; declared them Uprooters. Waited at the bar watching the entrance, checking a wrist device. Argued with Mags in front of both groups ("We are not in control anymore"; Mags: "the whole house falls"); both referenced an unnamed "he" who is "getting stronger." Took Lute's weapons handover alongside Mags. Received and read the in-world letter "To Aiph, from Nana." **Witnessed Lux stab Mags** while holding Mags's hand. Session ends; Mags's condition unknown. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; per the written recap.)* Received Tobias's apology (with Artie present) for freezing the tavern's patrons; called his power an asset the Uprooters may need one day. On the overnight train answered his question about whether she and Mags were looked down upon for loving one another, and offered a deal to go to each other's places. Exchanged a series of messages with Mags as the train headed back to [[Rhusatatiam]]. |
@@ -91,6 +102,15 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Co-ran the [[The Uprooters]] interview gauntlet at the [[Hearthread Hall]]; ejected brawling candidates; revealed his history with Mags upstairs; selected the WtFF party as **Group K**. |
 
 ## Key Quotes
+> **[[Session 09 — Hey, Guys, Derek's Okay]]**
+> "Well, so this is Eliza, who used to be a very, very good friend of mine who doesn't appear to remember that, which is very concerning."
+>
+> "That elf was once one of Mags and I's best friends. And she doesn't seem to recognize me and that's concerning."
+>
+> "That person used to know my favorite color, and she doesn't seem to know my name."
+>
+> "I've already done a scan of the area. The Eliza we know is nowhere near here."
+
 > **[[Session 08 — There Is Another You]]**
 > "Lute. I like Lute. I don't like whoever the fuck that was that stabbed my mags."
 >
@@ -144,3 +164,5 @@ sub_class:
 - [[Hearthread Hall]]
 - [[The Burn]]
 - [[Session 08 — There Is Another You]]
+- [[Session 09 — Hey, Guys, Derek's Okay]]
+- [[The Verdant Blossom]]

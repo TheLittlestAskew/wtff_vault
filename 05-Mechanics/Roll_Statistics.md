@@ -24,5 +24,8 @@ Avg d20 uses the die kept (the higher die on advantage), before modifiers.
 | S05 | 2026-08-09 | 14 | Bruin |
 | S07 | 2026-09-20 | 3 | Bruin |
 | S08 | 2026-10-18 | 3 | Bruin, Zarna |
+| S09 | 2026-11-15 | ⚠️ pending (archive not checked) | ⚠️ pending |
+
+**S09:** the watcher's pre-fetch of `wtff_session_rolls` for 2026-11-15 **failed** (`"ok": false`, `"error": "fetch failed"`, 2026-11-16T03:56Z), so the session note has no DDB Roll Archive table and **per-character totals above are unchanged**. The note logs 86 transcript roll events (all `physical/verbal`). Re-run the fetch, add the table to the note, then update this file. New PC [[Emren]] has no row yet.
 
 S00 (OOC) and S06 (no recording) have no archived rolls. **S08:** 3 archived rolls (Zarna's Maul 7 on a 2; Bruin's Insight 16; Bruin's advantage Athletics 26 on a nat 20) against 17 transcript roll events in the session note; Zarna's first DDB roll. Bruin's average is recomputed from the stored 10.3 over 32 dice, so it is accurate to ±0.05.

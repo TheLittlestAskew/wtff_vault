@@ -29,7 +29,32 @@
 **Session:** [[Session 04 — Four Blooms, Five Petals]] [02:15:09]
 **Context:** Bruin (grappled by the creature's dug-in claw) made a STR save of 25, tore the claw out, then still took her attack.
 
+### Combat — Double advantage "doesn't really exist"
+**Ruling:** Advantage from two sources does not stack; double advantage "doesn't really exist."
+**Session:** [[Session 09 — Hey, Guys, Derek's Okay]] [01:49:26]
+**Context:** The derailment Dex save, rolled at advantage in the bar car.
+
+### Combat — Spare the Dying + Zarna's half-orc feature (homebrew)
+**Ruling:** Under Spare the Dying, Zarna still rolls death saves but is "spared the negative outcome"; a 20 still pops her up. Homebrew, as stated for this case.
+**Session:** [[Session 09 — Hey, Guys, Derek's Okay]] [02:32:00]–[02:32:15]
+**Context:** Old Eliza's Spare the Dying on the downed Zarna; Zarna then rose via her racial feature (1 HP instead of 0) and cast Cure Wounds on herself.
+
+### Combat — No second ability check after acting
+**Ruling:** After taking her action, Zarna could not also make a second ability check that turn (she wanted to Intimidate after her Insight).
+**Session:** [[Session 09 — Hey, Guys, Derek's Okay]] [02:35:41]–[02:36:08]
+**Context:** Round 2 against the attacker in the wrecked bar car.
+
+### Combat — Lifting an unconscious ally is Athletics, fails only on a 1
+**Ruling:** Lifting an unconscious ally is an Athletics roll that fails only on a 1 ("As long as you don't roll a one").
+**Session:** [[Session 09 — Hey, Guys, Derek's Okay]] [02:07:12]–[02:07:28]
+**Context:** Zarna lifting Artie (23) in a firefighter carry. (Artie's later attempt to lift Zarna failed on a 5; how that squares with this ruling is not stated.)
+
 ## Spellcasting
+
+### Spellcasting — Identify can't target a person
+**Ruling:** Identify cannot be cast on a person. Adam: "You. You cannot identify, but you can objectify."
+**Session:** [[Session 09 — Hey, Guys, Derek's Okay]] [01:38:33]
+**Context:** The bar car; the table wondering how to learn who old Eliza is.
 
 ### Spellcasting — Sorcerer element reflavor uses a Performance check
 **Ruling:** Turning Tobias's ice magic into fire mid-fight was gated by a Charisma (Performance) check, not Arcana. Seth: the bloodline allows ice magic, but Tobias doesn't get that option "until he's more cool, confident." The check succeeded (21).

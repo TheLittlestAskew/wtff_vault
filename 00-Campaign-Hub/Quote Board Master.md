@@ -16,6 +16,153 @@
 
 ---
 
+## Session 09 — Hey, Guys, Derek's Okay (11/15/2026)
+
+_Regular WtFF session (Adam only). Old Eliza is Lydia's character (Eliza Duskbloom's ancestor); bartender Tobias is the Goliath NPC, not the PC. One line Adam may have voiced as Aiph is left on Adam (unconfirmed)._
+
+**[[Adam]] (DM) · [DM Quip]**
+> "It's not Eliza. It's Eliza."
+
+**Old Eliza · [Funny]**
+> "I'm Eliza."
+
+**[[Adam]] (DM; possibly voicing [[Aiphrumfite ‘Aiph‘\|Aiph]], unconfirmed) · [Funny]**
+> "I would really love for a normal day to happen for me, one of these."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] & [[Aiphrumfite ‘Aiph‘\|Aiph]] · [Banter]**
+> "Is everybody in all of our groups weird in some way?" / "yes."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Funny]**
+> "Okay. I just like, yeah, you smell wrong. This is not."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Funny]**
+> "bruin, not very kind."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "Too early in the morning for growling."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Funny]**
+> "I'm not a cat. I'm a bear."
+
+**Old Eliza · [Important to Story]**
+> "This morning I woke up in that stinking bed, and then I'm here, and I was told I needed to get on a train, and this is where I'm at, and I don't know what's going on."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "Well, so this is Eliza, who used to be a very, very good friend of mine who doesn't appear to remember that, which is very concerning."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Banter]**
+> "Our Eliza is gone. Your Eliza is here. What?"
+
+**[[Adam]] (DM) · [DM Quip]**
+> "I have a love hate relationship with Bruin being like, I'll sniff you later."
+
+**[[Tobias Wolfe\|Tobias]] · [Poignant]**
+> "Yeah, I have a nasty habit of surviving things I shouldn't survive."
+
+**[[Tobias Wolfe\|Tobias]] (to bartender Tobias) · [Poignant]**
+> "Tobias, you take the space you deserve, my friend."
+
+**[[Tobias (Goliath Bartender)\|Bartender Tobias]] · [Important to Story]**
+> "You are welcome Uprooter, Tobias."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "That elf was once one of Mags and I's best friends. And she doesn't seem to recognize me and that's concerning."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Poignant]**
+> "That person used to know my favorite color, and she doesn't seem to know my name."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "I've already done a scan of the area. The Eliza we know is nowhere near here."
+
+**Old Eliza · [Funny]**
+> "honey, I. I don't know any of these people from Adam."
+
+**[[Emren]] & Taylor (OOC) · [Funny]**
+> "I think some of your friends are assaulting an elf." / "Oh, that's normal"
+
+**[[Emren]] · [Funny]**
+> "you really don't want to dog ear these things"
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "Okay, one, why are you watching me that closely? And two, this is really pretty. I'm going to draw this later."
+
+**[[Emren]] · [Funny]**
+> "I'm going to completely ignore the first question."
+
+**Old Eliza · [Funny]**
+> "I'm gonna say this one more time and hopefully it'll get through yalls brain. I have no idea who any of you people are."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "Yeah. You. You cannot identify, but you can objectify."
+
+**[[Tobias Wolfe\|Tobias]] · [Banter]**
+> "Hey, I'm not like Artie. I didn't go to school for magic. It just kind of happened."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "She's kind of like a. An owlbear in a china shop. But, like, she's honestly really, really nice."
+
+**[[Tobias Wolfe\|Tobias]] · [Poignant]**
+> "she usually stands between me and whatever's attacking me"
+
+**[[Adam]] (DM) · [DM Quip]**
+> "the dice help us tell the story."
+
+**Seth (OOC) · [Funny]**
+> "If you failed. Hold on to your butt."
+
+**[[Adam]] (DM) · [Serious]**
+> "Tobias has a moment of I lost control, but it didn't ruin everything."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "Okay, friend, this sucks. I am bleeding."
+
+**Seth (OOC) · [Funny]**
+> "Wizards and sorcerers are not made to be in train collisions."
+
+**[[Adam]] (DM) · [Important to Story]**
+> "I'm so sorry, guys. I want you to know I did roll and I rolled the one and he is. He's just dead."
+
+**Rachel (OOC) · [Funny]**
+> "Why did you have to name him today? That's so mean."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "This is quintessential punk rock."
+
+**The attacker (unnamed) · [Important to Story]**
+> "oh, man, I really thought I killed all of you."
+
+**Taylor & [[Adam]] (OOC) · [Banter]**
+> "Who's in control of this game? Who's in control of this game? Not us." / "Dice."
+
+**[[Artie (Art) Veyr\|Artie]] · [Funny]**
+> "I would have just messaged the back of the train asking if my friend Derek's okay."
+
+**[[Artie (Art) Veyr\|Artie]] · [Funny]**
+> "Oh, guys, Derek's okay. Don't worry."
+
+**Taylor (OOC) · [Funny]**
+> "Title of the session. Hey, guys, Derek's okay."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "This game. This game is dumb."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "I don't want to kill the party in session nine."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Serious]**
+> "Figure out a way to heal people as much as you can, as quick as you can. I think this is going to take all of us."
+
+**[[Adam]] & [[Zarna Morganach\|Zarna]] · [Serious]**
+> "This character looks like something that the full party could kill if it was the full party." / "But it is not the full party."
+
+**Justin (OOC) · [Funny]**
+> "I can confidently say I know less about this campaign now than when I started."
+
+**[[Adam]] (DM, OOC) · [DM Quip]**
+> "When you're a dm, don't roll for things you don't want to happen."
+
+---
+
 ## Session 08 — There Is Another You (10/18/2026)
 
 _Joint crossover session. Group J (WtFR) lines are included only where Group K or Aiph witnessed them._

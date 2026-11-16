@@ -26,6 +26,7 @@ first_appearance: "[[Session 01 — Winds in the East]]"
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]: sniffed the Goliath bartender's hand and hid; ate Tobias's breakfast. [[Emren]] (Nature 16) found him "a little different than foxes that you've seen before." In the derailment Tobias clutched him; afterward whistled onto Tobias's head. Alive, in the wrecked parlor car. |
 | [[Session 08 — There Is Another You]] | Sent behind the bar by [[Tobias Wolfe\|Tobias]] when Mags's brambles erupted; later jumped onto Tobias's shoulders. |
 | [[Session 07 — Omission of Truth]] | With [[Tobias Wolfe\|Tobias]] at the [[Hearthread Hall]]; jumped up onto him as he left to find somewhere in [[Rhusatatiam]] to sell his art. |
 | [[Session 05 — The Bloody Truth]] | Sent to hide at the start of phase two (Stealth 22); whistled back after the fight and fed cookies. With Tobias at the [[X Marks the Spot Inn]]; whereabouts after Tobias ran from the frozen tavern [Unknown/Ambiguous]. |

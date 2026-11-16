@@ -8,6 +8,8 @@ sub_class:
 
 # BE-BO (Botanical Energy Balance Operator)
 
+> **Status (S09, 11/15/2026): written out; no longer with Group K.** Evan is no longer in the campaign. Per Adam [00:05:33], Bebo and [[Nyx]] "told you all that they were leaving and that they had to go do something important" (off screen; the characters have already had that conversation). They may return later. Bebo's S07 bag of holding (the party bank) is not mentioned in S09; what happened to it is [Unknown/Ambiguous].
+
 > **Name discrepancy (S01):** Bebo states the acronym **"Botanical *Engineering* Balance Operator"** in play; the roster reads **"Botanical *Energy* Balance Operator."** Both preserved — DM/player to settle.
 
 ## Description / Appearance
@@ -108,6 +110,7 @@ sub_class:
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | **Written out (off screen).** Before Group K boards [[The Verdant Blossom]], Bebo and [[Nyx]] leave on "urgent things to attend to" ("they had to go do something important"; Adam [00:05:33]). May return later. Not present in S09. |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. Floated grease against the dome (readied action; whether it was Bebo or Artie who prepared Grease is unclear, F8). Adam: Bebo "froze" "two sessions ago" (supports the S06 recap; F41). At the riverbank swore at Aiph, politely; pondered at length, then gave conditional agreement ("Why not both?"). Festival: top hat and cuffs; Nyx's "I would die for you"; **released [[Bloom]]** on a greenhouse tree with Nyx; met and danced near [[Sage]] ("Bebo believes Bebo was once specific"); goodbye to Nyx by sending stone ("will also live for Nyx"). |
 | [[Session 07 — Omission of Truth]] | Joint crossover at the [[Hearthread Hall]]; unfrozen. Checked its snail (Arcana nat 20); read Eliza's exit as abnormal (Insight 18). Objected to Aiph's request ("Omission of truth is still not truth"). Ordered used cooking grease; greased its joints. **Unveiled a knitted bag of holding**, adopted as the party bank (600 gold, the emerald). Began extracting the centipede eyeball's iris for goggles of night. Messaged [[Nyx]] by sending stone; Nyx named the snail **[[Bloom]]** and Bebo engraved a wood-chip tag. Showed Nyx dungeon spoils. Stayed at the table with Zarna and Nyx to the end. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; per the written recap. Who played Bebo is not stated.)* **Still frozen** in the tavern at the start; guarded by Bruin, who poured fire whisky on it. **Thawed out** while Zarna talked with [[Delilah]]. ⚠️ S05 records everyone melting free when Tobias left; the S06 recap has Bebo still frozen. Both preserved as written. On the overnight train went with Artie and Zarna to [[Derek]] and received a light sphere that explodes with "healing dust." |

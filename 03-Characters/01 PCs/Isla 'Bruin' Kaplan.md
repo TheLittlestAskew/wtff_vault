@@ -24,6 +24,7 @@ Played by: Taylor (Me)
 - *(S04)* **Her shift, first seen by the party, is bear-like:** her stance changes, she takes up more space and looks bigger, and a guttural growl comes out of her [02:03:07]–[02:04:47].
 - *(S04)* Held her **greataxe "like a baseball bat"** for her first swing at the creature.
 - *(S08)* For the Festivus of Warmth: **"a sailor's, like, dress coat"** over her usual clothes; hair **"mostly down all the time,"** with flowers and weeds put in it; she showered [01:40:32].
+- *(S09)* **Her Longtooth shift, described in play:** "her shoulders will change. Her hair will get a little longer. Her ears will shift. She doesn't shift entirely to a bear... she's definitely bigger" (Taylor) [02:36:45].
 
 ## Backstory
 
@@ -54,6 +55,7 @@ Played by: Taylor (Me)
 - *(S07)* Back in [[Rhusatatiam]], the overgrown city **"doesn't feel right"** to her: she knows how a forest feels and how a garden feels, and this is neither (Nature check, called by Alec). *Not asserted as linked to her scent or to [[The Overgrowth]].*
 - *(S08, Taylor OOC)* "Bruin's lived enough of this kind of life as a woman in this kind of, like..." [02:17:25] *(sentence unfinished; kept verbatim, nothing inferred).*
 - *(S08, DM framing, above-table)* Adam, explaining what Aiph means: whatever is in "the crater" in the center is "ruining Artemesia... That's what's causing the shifters to be feeling like the world itself changing" [01:06:00]. *Recorded as DM clarification, not as something Bruin knows in-world; kept out of her journal.*
+- *(S09, Taylor OOC joke)* "Bruin does have a brother. He's just missing" [01:54:59], said while joking about a new character. Consistent with the player-written origin above (Wren); **OOC framing, not new canon.**
 
 ## Personality
 - *(S01)* **Skittish, terse, keeps to the edges**; waits for a cue before she sits.
@@ -87,11 +89,20 @@ Played by: Taylor (Me)
 - *(S08)* **Protects Bebo's thinking time:** shushes anyone who speaks before Bebo has finished thinking [01:00:35].
 - *(S08)* **Leads with her nose:** asks whether Lute, "as a different person," smells different [00:09:10]; points at her nose at Mags as she leaves the tavern.
 - *(S08)* **No goodbyes to make:** "Most of the people that she's bonded with are in her group" [02:50:24].
+- *(S09)* **Smell is "how she explores the world"** (Taylor) [00:34:49]: stalked in to sniff old Eliza ("you smell wrong"), then **re-sniffed the whole party** because "people keep changing into people."
+- *(S09)* **Alcohol on the wounds, again:** after the derailment she poured liquor from a broken bottle on her cuts and drank the rest (the S03 habit).
+- *(S09)* **"I'm not a cat. I'm a bear."** Growled at old Eliza and took a staff to the head for it.
+- *(S09)* **Rallies the group in a crisis:** "Figure out a way to heal people as much as you can, as quick as you can. I think this is going to take all of us."
 
 ## Abilities & Class Features
 - *(S04)* **Languages:** Common, sign language, Druidic, Sylvan. Sylvan allowed by Adam although D&D Beyond won't select it [00:08:20]–[00:08:42]. Read the Layer 1 riddle pillars in Druidic and taught the answers.
 - *(S04)* **Darkvision** (among those rolling Perception in the dark in Layer 1).
 - *(S04)* **Shifting** grants temporary HP (4 on her first shift in front of the party); raged "just in case" before touching her pillar.
+- *(S09)* **Danger Sense:** Dex save at advantage when the train was attacked (still failed).
+- *(S09)* **Longtooth shifting** activated mid-combat for the first time on screen: +8 damage on her reckless greataxe hit (21 total) and 4 temporary HP.
+
+## Inner Life & Turning Point (S09/111526)
+Bebo is gone, and the morning meant to be simple goes wrong before the train leaves the platform. Eliza isn't aboard; an old woman jumps on in her place, and Bruin knows before anyone can explain it, because the smell is **"similar but distinctly different,"** close enough to be wrong. She goes in nose-first, tells the stranger she smells wrong, growls, and takes a staff to the head ("I'm not a cat. I'm a bear."). Aiph's account (this is an Eliza, an old friend of Aiph and Mags's, who doesn't remember her) doesn't settle Bruin; it sharpens her. After Lux, after this, "people keep changing into people," so she re-sniffs the whole party and resolves to keep checking. She holds back only because Aiph is okay with the old woman; as far as Bruin is concerned, someone has taken Eliza's place. Then the train is attacked. In the wreck she does what she has always done (liquor on the cuts, a drink from the rest) and lets the bear up, searching for whoever did this. When the blue attacker crawls in and drops two of them, Bruin's turning point is a shift from lone survivor to the one who rallies: **"I think this is going to take all of us."** She shifts as far as she goes, not all the way, and puts the axe in deep. She ends the session raging and standing, half the party down or separated, with Tobias and the stranger in the other car.
 
 ## Inner Life & Turning Point (S08/101826)
 The stab that ended S07 opens S08, and Bruin's first instinct is her nose: she asks whether the woman with the knife, "as a different person," smells different, and the answer is yes (Alec: "I think there is a different smell"). Whether it is the scent she has followed her whole life is not established, and she is willing to wait to find out. Outside the bramble dome she does what she can (knocks, asks for fire, accepts Tobias's no-fire reasoning), and on the way out she makes one deliberate, wordless contact with the Mags she has been keeping her distance from: she **points at her nose, and Mags nods**. At the riverbank she gives Aiph the easiest yes in the group ("Agreed"), then spends her energy protecting someone else's process: she **shushes everyone who tries to speak before Bebo has finished thinking**. Aiph's explanation of the dome (more magical than physical; dispel it) gives her the next-time answer she asked for. The festival is too loud and too crowded, so she finds the one corner of it built for her: an unbeaten Goliath at an arm-wrestling table. She hustles him sweetly, lets the bear up, breaks the table, and leaves a flower from her hair for whoever comes next, walking off with 43 gold. Her turning point is about belonging rather than action: when the goodbyes come she has none to make, because "most of the people that she's bonded with are in her group." She ends the session committed to Group K's silence, on her way to [[The Burn]], with a smell to remember.
@@ -130,6 +141,7 @@ Bruin came to the [[Hearthread Hall]] meaning to be "a draft under a door" — i
 | Share of the party gold pool (600 gp, tracked by [[Artie (Art) Veyr\|Artie]]) | Party funds | [[Session 05 — The Bloody Truth]] |
 | Bag of 43 gold (arm-wrestling winnings; fell from the table she broke) | Held | [[Session 08 — There Is Another You]] |
 | Sailor's dress coat (festival wear; source [Unknown/Ambiguous]) | Held | First recorded [[Session 08 — There Is Another You]] |
+| Broken bottle of liquor (from the wrecked bar; poured on her wounds, partly drunk) | Used | [[Session 09 — Hey, Guys, Derek's Okay]] |
 
 ## Relationships
 - **↔ [[Aiphrumfite ‘Aiph’|Aiph]]:** Aiph specifically wanted her for [[The Uprooters]] — partly the shared “scent,” partly “the energy they gave” — and selected her into **Group K**. Aiph reassured Bruin’s hesitation in S02 (“you’ve already passed the test”). *(S03)* Deepened, wary trust. In their private train scene Aiph confided that Bruin's scent is the world *shifting*, that Mags is shifting too, and that **violence is coming — part of why she chose Bruin.** Bruin set a boundary re Mags; Aiph could only promise to *try* to intercede. *(S07)* Bruin reads Aiph's "don't tell them" as embarrassment ("something got in that she wasn't supposed to let in") and goes along with silence. When Bruin stood to leave and sought her eye, Aiph clocked her, tried to play it off, and **looked away quickly** (Perception 15). *(S05)* Bruin recounted the fight for Aiph; asked whether the unknown creatures were what killed earlier groups (Adam: "That's a really good question, Bruin"; no answer). Aiph downed Bruin's untouched shot and left for the night. *(S08)* Gave Aiph the first, easiest yes to "keep our business our business" ("Agreed"); asked how to take a dome down next time ("The dome looks physical, but it's more magical than anything"). Aiph credited Bruin and Zarna's hacking for the bruise on Mags's arm.
@@ -141,11 +153,15 @@ Bruin came to the [[Hearthread Hall]] meaning to be "a draft under a door" — i
 - **↔ [[BE-BO (Botanical Energy Balance Operator)|Bebo]]:** *(S02)* Picked Bebo up unsolicited; Bebo went completely still (trust). Shook hands; Bebo’s eyes went to happy-slits. Accepted primary caretaker role (shared with Zarna) at Nyx’s request — physical muscle for battery-change procedures. *(S04)* The party's only two sign-language speakers; their signing carried Group K through the Layer 1 silence. Bebo agreed with Bruin that everyone should learn it. *(S05)* Gave her a slow head turn when she concluded "I think it was eaten by something"; held up the insectoid eye and then a dragon scale for her to smell. Bruin saw (Perception 13) the heart harvest alongside Bebo.
 - **↔ [[Tobias Wolfe|Tobias]]:** *(S02)* Observed quietly; recognized his “thinks he’s a problem” pattern from across the room. *(S04)* Friction with humor: threatened to hit him if he picked up a pencil mid-danger, then let him sketch; after his opening ice bolt told him "that's a lot better than a drawing" ("Darn it. That's hurtful"). *(S05)* His Silvery Barbs turned the insectoid's leap at her; in her recap she credited him ("Tobias kept some. Something from coming after me"). He called her "capable, intense." She saw him take the dragon's heart and said nothing. Frozen in place with the rest of the tavern when his backstory broke loose; he ran.
 - **↔ [[Zarna Morganach|Zarna]]:** *(S02)* Co-caretaker of Bebo; physical muscle to Zarna’s technical role. *(S04)* Front line together in the dome fight; Bruin celebrated Zarna's head-smashing finisher. *(S05)* Offered to share the chest's weight, then carried Zarna's dragon ribs instead ("Everyone's gonna get two"); Zarna: "Thanks, Bruin."
-- **↔ [[Eliza Duskbloom|Eliza]]:** *(S04)* Fellow Druidic reader; taught the riddle answers with her. Eliza's Ray of Frost was partly redirected into Bruin; Eliza then healed her twice. Bruin: "You are a goddess. Thank you." *(S05)* Each killed one of the two insectoids. Aiph downed both their untouched shots.
+- **↔ [[Eliza Duskbloom|Eliza]]:** *(S04)* Fellow Druidic reader; taught the riddle answers with her. Eliza's Ray of Frost was partly redirected into Bruin; Eliza then healed her twice. Bruin: "You are a goddess. Thank you." *(S05)* Each killed one of the two insectoids. Aiph downed both their untouched shots. *(S09)* Eliza is missing; Aiph: "The Eliza we know is nowhere near here."
+- **↔ Old Eliza (S09; Eliza's ancestor, played by Lydia):** Hostile at first sniff ("you smell wrong"; the growl; old Eliza's staff to her head). Bruin holds back only because Aiph is okay with her; "As far as she's concerned right now, you have taken Eliza's place." Old Eliza later healed Aiph and kept Zarna from dying in the wreck. See [[Eliza Duskbloom#Old Eliza (S09)|Old Eliza (S09)]].
+- **↔ Bartender Tobias (S09):** The Goliath bartender on [[The Verdant Blossom]] tripped over himself serving her an Irish coffee and looked back to smile at her ("you should walk slower"); reason unstated. Died in the derailment. See [[Tobias (Goliath Bartender)]].
+- **↔ Emren (S09):** Shared a bar car with him briefly; Zarna said they should work on their manners, Bruin: "Your manners are fine." See [[Emren]].
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | Boarded [[The Verdant Blossom]] in [[Rhusatatiam]] for [[The Burn]]; Bebo gone. Saw nobody on the platform (Perception 16) when an old woman boarded in Eliza's place. Kept her feet at the emergency stop (Dex 18). Smelled old Eliza as "similar but distinctly different" (Nature 10), told her "you smell wrong," growled, and took a staff to the head. Re-sniffed the party (Nature, advantage, 11). Irish coffee from the Goliath bartender. Failed the derailment Dex save (Danger Sense advantage) for 15 bludgeoning. In the wrecked bar car: poured liquor on her wounds, drank, **raged**, searched for the attacker. Passed the attacker's Con save (20). Rallied the group ("this is going to take all of us"), **activated Longtooth shifting**, and hit the attacker with a reckless greataxe (25 to hit, **21 damage**). Session ends mid-combat. |
 | [[Session 08 — There Is Another You]] | Joint crossover session in [[Rhusatatiam]]; no combat. At the stab, asked whether Lux smells different (Alec: "I think there is a different smell"). Knocked on Mags's bramble dome ("like you're knocking on a tree"); asked for someone to set it on fire. Pointed at her nose at Mags on the way out; Mags nodded. At the riverbank agreed to keep "our business our business," shushed the table while Bebo thought, and asked how to take a dome down (dispel it). At the Festivus of Warmth in the main greenhouse: a sailor's dress coat and flowers in her hair; **beat an unbeaten Goliath at arm-wrestling while raging** (Athletics nat 20, 26), broke the table, left a flower on it, and took a bag of **43 gold**. No goodbyes to make. |
 | [[Session 07 — Omission of Truth]] | Joint crossover session at the [[Hearthread Hall]], [[Rhusatatiam]]. Heard Aiph's request to keep the dungeon from Mags's group; read it as Aiph's embarrassment and said "just don't say anything." Ordered wine (got a full bottle of red). Stayed seated when Mags arrived, then, confused by the table's behavior around the secret, stood and left; Aiph looked away when Bruin met her eyes (Perception 15). Took the whole bottle outside to a natural spot; the overgrown city "doesn't feel right" (Nature 6). Saw two of Group J exit the tavern and later saw [[Artie (Art) Veyr|Artie]] run out. A Perception called by Alec has no stated result. Was outside when Lux stabbed Mags. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; per the written recap.)* Stayed behind in the tavern ([[X Marks the Spot Inn]]) to guard the frozen Bebo while Zarna, Eliza and Artie went after Tobias; **poured fire whisky on Bebo** hoping to thaw it. Rested on the overnight train back toward [[Rhusatatiam]]. |
@@ -157,6 +173,15 @@ Bruin came to the [[Hearthread Hall]] meaning to be "a draft under a door" — i
 | [[Session 01 — Winds in the East]] | The **scent reveal** to Mags; lowered her bear pelt. Selected by Aiph into the WtFF party (Group K). Eased outside during the mingling to breathe and listen. |
 
 ## Key Quotes
+> **[[Session 09 — Hey, Guys, Derek's Okay]]**
+> "Okay. I just like, yeah, you smell wrong. This is not." — *Funny*
+>
+> "I'm not a cat. I'm a bear." — *Funny*
+>
+> "Our Eliza is gone. Your Eliza is here. What?" — *Banter*
+>
+> "Figure out a way to heal people as much as you can, as quick as you can. I think this is going to take all of us." — *Serious*
+
 > **[[Session 08 — There Is Another You]]**
 > "I'd ask somebody to set it on fire." — *Funny*
 >
@@ -197,4 +222,6 @@ Bruin came to the [[Hearthread Hall]] meaning to be "a draft under a door" — i
 - [[Aiphrumfite ‘Aiph‘|Aiph]]
 - [[Liriope River Net]]
 - [[Session 08 — There Is Another You]]
+- [[Session 09 — Hey, Guys, Derek's Okay]]
 - [[The Burn]]
+- [[The Verdant Blossom]]

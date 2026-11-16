@@ -16,3 +16,7 @@ Long before [Zelkova City] stood as it does now, the Burn was a raging, unending
 **From play: Group K's next destination ([[Session 08 — There Is Another You|S08]], 10/18/2026):**
 - [[Aiphrumfite ‘Aiph‘|Aiph]]: "We are pivoting... we are going to go to the Burn, and I'm going to direct you to the really only remaining dungeon that I know of, not created by either Mags nor I... And then after that, it's wandering Artemesia looking." The dungeon itself is not named or described. Group K leaves [[Rhusatatiam]] by train the next morning.
 - Bebo released its snail [[Bloom]] because it "will not be able to thrive" in the Burn.
+
+**From play: the journey ([[Session 09 — Hey, Guys, Derek's Okay|S09]], 11/15/2026):**
+- Group K boarded [[The Verdant Blossom]] in [[Rhusatatiam]] bound for the Burn on "the fifth day of Ven." Adam: the trip "should take most of the day to get to the Burn in the capital" [01:15:41]. ⚠ Whether "the capital" means the Burn's capital (cf. Zelkova City above) or something else is unclear (F15); not asserted.
+- The train was **attacked and derailed** about midday, in open country short of the Burn. The party has not arrived. Aiph: "So we continue with the mission."

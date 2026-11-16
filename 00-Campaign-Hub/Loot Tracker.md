@@ -8,6 +8,32 @@
 
 ---
 
+## Session 09 — Hey, Guys, Derek's Okay (11/15/2026)
+
+> Aboard [[The Verdant Blossom]] and in its wreck; no loot from the fight (combat unresolved). Earlier holdings are not re-listed. ⚠️ [[BE-BO (Botanical Energy Balance Operator)|Bebo]] left the party off screen; what happened to its **bag of holding (the party bank: 600 gold, the emerald, scales)** is not stated in S09 ([Unknown/Ambiguous]). Aiph's S08 promised items are not mentioned.
+
+| Character/Owner | Item/Artifact | State/Context |
+|---|---|---|
+| [[Tobias Wolfe\|Tobias]] | Healing potion | **Consumed** in round 1 after the derailment (amount not stated). Session 09. |
+| [[Tobias Wolfe\|Tobias]] | Coin ("You are the one with the coin"; [[Emren]] notes matching coins) | Shown to the bartender. Presumably the Uprooter token; not stated. Held. |
+| [[Tobias Wolfe\|Tobias]] | Pink-grass bouquet (from [[Emren]]) | NEW. Used as a bookmark; "I'm going to draw this later." Held. Session 09. |
+| [[Tobias Wolfe\|Tobias]] | A book about the magic of the elements | NEW. From the parlor car ("stealing a book off the train" considered). Held. Session 09. |
+| [[Tobias Wolfe\|Tobias]] | **The Age of Harmony** (book; title ≤55%) | NEW. "about the beginning of the age in which you live currently." From the parlor car. Held. Session 09. |
+| [[Tobias Wolfe\|Tobias]] | Books gathered in the wreck ("art books, history books, magic books") | NEW. Investigation 19; titles [Unknown/Ambiguous] (to be messaged to Adam). Held. Session 09. |
+| [[Tobias Wolfe\|Tobias]] | Sapphire pendant | Toyed with when nervous. Equipped (pre-existing). |
+| [[Emren]] | Book (flowers and plants on the back cover); backpack; sickle | Pre-existing; sickle drawn in round 2. |
+| [[Zarna Morganach\|Zarna]] | Large hammer; small sword; glasses | Pre-existing; described for Justin. |
+| Old Eliza | Staff | Used to sit down; popped Bruin on the head. Pre-existing. |
+| [[Isla 'Bruin' Kaplan\|Bruin]] | Greataxe | Reckless attack for 21. Equipped. |
+| [[Isla 'Bruin' Kaplan\|Bruin]] | Broken bottle of liquor (from the wrecked bar) | Poured on her wounds; drank some. Used. Session 09. |
+| [[Isla 'Bruin' Kaplan\|Bruin]] | Irish coffee | From the bartender. Consumed (assumed; flagged). |
+| [[Aiphrumfite ‘Aiph‘\|Aiph]] | Notebook / book | Writing in it on the lounge couch. Carried. |
+| [[Artie (Art) Veyr\|Artie]] | Notebook | Writing urgently at the table. Carried. |
+
+> *Do not infer additional properties of these items beyond what was shown.*
+
+---
+
 ## Session 08 — There Is Another You (10/18/2026)
 
 > Joint crossover session in [[Rhusatatiam]]; no combat, so no combat loot. The S07 holdings above (bag of holding, 600 gold, gems, rib, etc.) are not re-listed; S08 does not say they changed hands. The **dragon heart** stays with the party (Aiph: "it's possible you'll collect more and it's possible you could do something with it"); which PC holds it is not restated in S08.

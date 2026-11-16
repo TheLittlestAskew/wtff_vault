@@ -15,6 +15,53 @@ tags:
 
 ---
 
+> [!quote]- Session 09 — Hey, Guys, Derek's Okay (11/15/2026)
+> *[[Session 09 — Hey, Guys, Derek's Okay|The wrong Eliza, and the train]]*
+>
+> The machine is gone. It told us it had somewhere it had to be, something important, and Nyx went with it. I was supposed to be the one who carried it if it ever needed carrying. I hope wherever it went, somebody does.
+>
+> So this morning was supposed to be simple. Board the green train, sit down, go to the Burn.
+>
+> Eliza wasn't on it. At the last second an old woman jumped on instead, and then the cold one panicked and pulled the brake, and the whole car lurched. I kept my feet. The tall one didn't. Aiph stood up and said Eliza's name to the old woman like she'd seen a ghost.
+>
+> She is Eliza. She is not our Eliza. Both of those are true, and I hate it.
+>
+> I went close and breathed her in. Same smell, almost. Like a meal you know, made by somebody else's hands. Close enough that it's wrong. I told her she smelled wrong. Aiph told me that wasn't very kind. The old woman hit me on the head with her staff. I growled at her. I'm not a cat. I'm a bear.
+>
+> Aiph says this Eliza was one of her best friends, hers and the dragon lady's, more than a hundred years ago, and that our Eliza is her great-great-something granddaughter. This one doesn't remember Aiph at all. Says she went to sleep with her group and woke up in a bed she didn't know and somebody told her to get on a train. Aiph needed a moment and walked out. I don't blame her.
+>
+> I sniffed everyone else again after that. People keep turning into other people. First the woman with the knife, now this. I'm tired of it. Everyone else smelled like themselves. I'll keep checking.
+>
+> The wizard went in after Aiph and came back out wearing our Eliza's face, which did not help anything. He let it drop. Aiph said she'd already searched the area and our Eliza is nowhere near here, and whatever this is, it's tied to her, and we keep going. Then she wanted a drink. So did the old woman. So did all of us.
+>
+> It was too early to drink. I had coffee with whiskey in it. The bartender, a big old Goliath, nearly tripped over himself getting it to me, and kept looking back at me after. I told him to walk slower.
+>
+> The tall one dragged the old woman to the wizard's table and squeezed into a booth next to a stranger, a man made of stone, gray with brown running through it, who stared at all of us and then left as fast as he politely could, toward where the cold one had gone. The tall one said we should work on our manners. I told her hers were fine. Too polite, if anything.
+>
+> The old woman said it one more time, slow, for the back: she has no idea who any of us are. Aiph slammed her glass down and stared at the ceiling.
+>
+> Then the floor went out from under me.
+>
+> I don't know how else to put it. A blast, and the car slid and rolled up onto its side, and I was thrown from wall to wall like a cup in a bucket. Glass everywhere. I hit hard. Something green and dark came through the window and struck Aiph in the face and she went down and didn't move.
+>
+> Everyone else in our car was dead. All of them. The bartender too.
+>
+> The old woman went straight to Aiph and got her moving again, and helped her up. The tall one threw the wizard over her shoulder like a sack of grain, and he woke up. I found the bar on its side and a bottle with the top broken off and whiskey still in it. I poured it where I was cut, and I drank some of what was left, and I let the bear up. Somebody did this. I looked for them. I couldn't find where it came from. But I was ready.
+>
+> The car kept moving and the tall one went down again.
+>
+> Then she came in through the side window, a blue woman, easy as walking into a kitchen, and said, "oh, man, I really thought I killed all of you." She held out her hands and the cold came off her like ice. I held. The old woman held. The wizard and the tall one dropped.
+>
+> The wizard came back on his own somehow and called down the train to his friend at the back. His friend is fine. The wizard tried to lift the tall one the way she'd lifted him and couldn't. The old woman kept the tall one from dying, and then the tall one got herself up, healed herself and stood. She said we should get out and find the other two. The cold one and the stone man are in the other car. I don't know if they're alive.
+>
+> I told them to heal everyone as fast as they could. This is going to take all of us. Then I let the bear the rest of the way up, as far as I go: shoulders, hair, ears, teeth, bigger. Not all the way. I don't go all the way. I didn't have a choice about being careful, so I wasn't. I swung for her with everything and the axe went in deep.
+>
+> She's still standing. So am I.
+>
+> *The other Eliza smells almost right. That's worse than wrong.*
+
+---
+
 > [!quote]- Session 08 — There Is Another You (10/18/2026)
 > *[[Session 08 — There Is Another You|Brambles, a river, and a table that broke]]*
 >

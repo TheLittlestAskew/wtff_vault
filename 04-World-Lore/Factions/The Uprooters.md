@@ -20,6 +20,7 @@ Aiph and Mags share a fraught, intimate, and lethal history ("I love you. But I 
 
 ## Members
 **Group K (WtFF party, under [[Aiphrumfite ‘Aiph‘|Aiph]]):** [[Tobias Wolfe|Tobias]], [[Artie (Art) Veyr|Artie]], [[Isla 'Bruin' Kaplan|Bruin]], [[Zarna Morganach|Zarna]], [[BE-BO (Botanical Energy Balance Operator)|Bebo]], [[Eliza Duskbloom|Eliza]].
+*(S09 roster change)* Bebo left with [[Nyx]] on urgent business (off screen); Eliza is missing and her ancestor old Eliza travels with the group; [[Emren]] joins the party (whether he is an Uprooter is not stated). Party in the field at the end of S09: Bruin, Artie, Tobias, Zarna, old Eliza, Emren.
 
 **Group J (WtFR party, under [[Margaret “Mags” HoneyThatcher|Mags]] — crossover ref only):** [[Lute]], [[Nyx]], [[Rowan]], [[Kidu]], [[Auriron]], [[Dolm]].
 
@@ -41,10 +42,14 @@ The six WtFF PCs are now Aiph's provisional recruits (Group K). Aiph specificall
 - **The pivot (S08):** Aiph no longer knows "what's going on in these dungeons"; she directs Group K to [[The Burn]], "the really only remaining dungeon that I know of, not created by either Mags nor I," then "wandering Artemesia looking." Something "similar happened to" Group J in its dungeon (per Aiph; not recorded here).
 - **Common goal, different methods (S08):** Aiph and Mags "have a common goal" but go about it "very, very differently." Adam (above-table DM framing): whatever is in the crater "in the center" is "ruining Artemesia." Aiph: "We, all of us now are uprooters."
 - **"Orion would be pissed" (S08):** Mags, asked by Aiph to fire [[Dolm]] from the Uprooters: "I can't. I'm stuck. Orion would be pissed." Referent unknown (F12).
+- **"Uprooter" on the train (S09):** the Goliath bartender on [[The Verdant Blossom]] twice called Tobias "Uprooter" ("You are welcome Uprooter, Tobias"); [[Emren]] reacted to the word and had expected Aiph to question him. What the bartender knows, and Emren's tie, are not stated.
+- **Aiph's past companions (S09):** old Eliza "was once one of Mags and I's best friends" 100+ years ago ("We used to journey together"); she has no memory of Aiph. Whether this ties to the Uprooters' origin is not stated.
+- **The attack (S09):** who attacked the train, and why ("I really thought I killed all of you"), is unknown.
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | First session after the groups split. Group K rides [[The Verdant Blossom]] toward [[The Burn]] with Aiph; Bebo has left, Eliza is replaced by old Eliza, and Emren joins. The bartender calls Tobias "Uprooter." The train is attacked and derails; Aiph is struck down and healed; combat ongoing. Above table, Adam: no more forced crossovers with Group J. |
 | [[Session 08 — There Is Another You]] | Mags survived the stab. Aiph split the groups and took Group K to the riverbank: the "our business our business" agreement, the pivot to [[The Burn]], the dragon heart left with the party, items promised. At the Festivus of Warmth the recruiters parted ("we will always be one"). Billed as the groups' last joint evening for an unknown stretch: Group J goes "all the way across the continent," Group K the other way. |
 | [[Session 07 — Omission of Truth]] | Both groups back at the [[Hearthread Hall]] after their test dungeons. Aiph to Group K: "We are now Uprooters," while asking them to hide that something showed up in her dungeon and killed what she put there. Group J reported its own dungeon "Uneventful" (Nyx). The recruiters argued in front of both groups; Mags recruited Lute's volatility ("I need her because she's a little unhinged"). Session ended with Lux stabbing Mags; Mags's condition unknown. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; per the written recap.)* Aiph told Tobias his ice is an asset, a power "the Uprooters may need one day." Group K headed back toward [[Rhusatatiam]] on an overnight train ahead of Group J. |

@@ -41,9 +41,14 @@ sub_class:
 - *(S05)* **Party treasurer:** keeps track of the pooled gold.
 - *(S08)* **Owns his inaction:** "She lied to me, and I probably should have done something about it, but I didn't." Given the chance to change his readied action when the dome opened, he did nothing.
 - *(S08)* **Watches from above:** looked for someone "he had met previously, but he couldn't find him," then watched Lute and Tobias dance from an upper level; said goodbye to no one.
+- *(S09)* **The one Aiph confides in:** followed her into the engine room; she told him her history with old Eliza in private ("you're pretty smart fellow").
+- *(S09)* **Tests with disguise:** walked out wearing the Eliza they know's face (Disguise Self) to see how old Eliza would react; dropped it when Zarna asked "Artie, is that you?"
+- *(S09)* **Writes urgently** in his notebook at the bar car table; doesn't drink.
+- *(S09)* **Checks on his friend first:** after rising on a natural 20 he used Message on [[Derek]] at the back of the train ("Oh, guys, Derek's okay. Don't worry.").
 
 ## Abilities & Class Features
 - *(S04)* **Languages:** Common, Elvish, Giant.
+- *(S09)* Spells cast on screen: **Disguise Self** (as the Eliza they know), **Message** (to Derek).
 - *(S04)* **Sees through [[Orin]] "in your mind's eye"** up to 100 ft; the link broke when Orin went through the illusory hole and was working again by Layer 5.
 - *(S04)* Darkvision (among those rolling Perception in the dark in Layer 1).
 
@@ -71,6 +76,7 @@ sub_class:
 | Explosive ink with an activator quill (gift from [[Derek]]) | Held | [[Session 06 — The Art of Staying Cool]] |
 | Book with an obscure fairy tale about the "Cherry-Blossom looking Dragon" (found on the train; title not stated) | Held (kept? not stated) | [[Session 06 — The Art of Staying Cool]] |
 | Sapphire and emerald (from the test chest) | Given Away: sapphire to [[Tobias Wolfe\|Tobias]]; emerald placed in Tobias's hand for the vision experiment | [[Session 05 — The Bloody Truth]] |
+| Notebook (writing urgently at the bar car table) | Carried | Seen [[Session 09 — Hey, Guys, Derek's Okay]] |
 
 ## Relationships
 - **↔ [[BE-BO (Botanical Energy Balance Operator)|Bebo]]:** stared at Bebo’s dancing, "fascinated, or… scared."
@@ -92,10 +98,15 @@ sub_class:
 - **↔ [[Lute]] (S07, crossover):** Caught Lute slipping a drawing into his bag (Perception nat 20) and passed it to Tobias. Later bolted out of the tavern to where Lute's alternate persona (Lux) was.
 - **↔ [[Lute]] / Lux (S08, crossover):** Came down the stairs into the chaos after waiting for Lute upstairs (S07); [[Auriron]] pointed him out ("that's one"; "So are you? Also a problem to be solved"). Artie: "She lied to me." At the riverbank stated he worked with Lute for six months several years ago and knew Lux; the table read no deception. Watched Lute and Tobias dance; no goodbye.
 - **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S08):** Agreed to keep "our business our business"; Aiph on Lute: "It is whatever it is. Group J's problem. It's not our problem." Asked how the recruiters' approaches differ (Adam answered above-table about the crater).
+- **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S09):** In the engine room, inside her silence bubble, she told him old Eliza "was once one of Mags and I's best friends" who doesn't recognize her; "I know that Eliza intimately. We used to journey together... That person used to know my favorite color, and she doesn't seem to know my name." He read her as truthful.
+- **↔ [[Derek]] (S09):** "my friend Derek"; Messaged him from the wreck; Derek replied "what the is happening?" (expletive dropped by STT).
+- **↔ [[Zarna Morganach|Zarna]] (S09):** She carried him out of death; he tried to carry her and couldn't.
+- **↔ [[Emren]] (S09):** Shared the bar car table; Emren shook his hand on the way out.
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]. [[Orin]] searched the platform and street (11) and later Eliza's room (Animal Handling 21: empty). Read old Eliza's arrival as **conjuration, not time magic** (Arcana 19); an elf could feasibly be that old (Arcana 14). Followed Aiph into the engine room (Perception 1) and heard her history with old Eliza; **cast Disguise Self as the Eliza they know** and walked out. Failed the derailment Dex save (17, advantage) for 15 and **dropped**; failed his first death save (3); lifted by Zarna and brought back with Lay on Hands. Dropped again by the attacker's blast (Con 9); **rose on a natural 20 death save** and **Messaged [[Derek]]** ("Derek's okay"); failed to lift Zarna (Athletics 5). Round 3: Dex 4; "can't stay up" as the session ends. |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. Came downstairs into the stab's aftermath; questioned by [[Auriron]]. Readied an action at the dome (Grease attribution unclear, F8); did nothing when it opened. At the riverbank said he worked with [[Lute]] for six months several years ago and knew Lux ("clock her in the back of the head"); rolled a 1, and Adam ruled no deception (he believes it). Agreed to keep "our business our business." Festival: his already-expensive robes; looked for someone he'd met before and couldn't find him; watched Lute and Tobias dance from an upper level; said goodbye to no one. |
 | [[Session 07 — Omission of Truth]] | Joint crossover at the [[Hearthread Hall]]. Writing in his book at the start, still stunned his magic failed (the S06 Identify). Recognized Bebo's bag of holding (Arcana 22) and gave Bebo the party's 600 gold. Noticed Eliza missing. Told [[Kidu]] that [[Dolm]] was three blocks down following a bug. Caught [[Lute]] slipping a drawing into his bag (Perception nat 20); passed it to Tobias. Read the Aiph/Mags argument as tense (Insight 4; attribution tangle F49). Prompted "Tobias, show the heart." Bolted out of the tavern toward Lux; Bruin saw him run out. End-of-session whereabouts [Unknown/Ambiguous]. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; per the written recap.)* With Zarna and Eliza found Tobias at the pond and talked him down; agreed to teach him magic control; went with him to apologize to Aiph. On the overnight train led Bebo and Zarna to [[Derek]] in the staff car and received explosive ink with an activator quill. Found a book with an obscure fairy tale about the "Cherry-Blossom looking Dragon" ([[The Dungeon Dragon]]). **Cast Identify on the dragon's heart: it gives off magic, but his powers are "currently unable to comprehend this object fully."** |
@@ -106,6 +117,11 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Interviewed first ("why the fuck do I have to go first?"); gave his reason for joining (magic misbehaving). Selected into Group K. |
 
 ## Key Quotes
+> **[[Session 09 — Hey, Guys, Derek's Okay]]**
+> "I would have just messaged the back of the train asking if my friend Derek's okay." — *Funny*
+>
+> "Oh, guys, Derek's okay. Don't worry." — *Funny*
+
 > **[[Session 08 — There Is Another You]]**
 > "It required me to just clock her in the back of the head, and she would go back to normal." — *Funny / Important to story*
 >
@@ -124,3 +140,5 @@ sub_class:
 - [[The Uprooters]]
 - [[Lute]]
 - [[Session 08 — There Is Another You]]
+- [[Session 09 — Hey, Guys, Derek's Okay]]
+- [[Derek]]

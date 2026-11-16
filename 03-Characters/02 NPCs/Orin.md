@@ -31,6 +31,7 @@ location: With Artie Veyr
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]: searched the street from the platform (Perception 11: no one), looked again (5), and checked Eliza's guest-cabin room (Animal Handling 21): empty, a staff member turning the bed. Whereabouts at the derailment [Unknown/Ambiguous]. |
 | [[Session 07 — Omission of Truth]] | [[Artie (Art) Veyr\|Artie]] kept "checking in with his bird" during the session at the [[Hearthread Hall]]. Orin's whereabouts [Unknown/Ambiguous]. |
 | [[Session 04 — Four Blooms, Five Petals]] | Sent down the illusory hole in Layer 1 of Aiph's test dungeon; vanished and [[Artie (Art) Veyr\|Artie]] lost the telepathic link (Orin not dead) [00:34:58]. Link working again by Layer 5 [01:54:10]: Orin scouted behind the dragon's corpse and saw the red centipede/snail/fly creature, engorged, eating it (Perception 18, value ambiguous). |
 | [[Session 03 — Raise a Glass to Provisional Trust]] | Overheard the [[Aiphrumfite 'Aiph'|Aiph]]/[[Margaret "Mags" HoneyThatcher|Mags]] argument at the tavern (relayed by Tobias at the inn). Dispatched by [[Artie (Art) Veyr|Artie]] carrying his day's pocketbook "to where it usually goes." |

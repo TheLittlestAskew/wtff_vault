@@ -8,6 +8,8 @@ sub_class:
 
 # Eliza Duskbloom
 
+> **Status (S09, 11/15/2026): missing in-world.** She did not board [[The Verdant Blossom]]; Aiph: "The Eliza we know is nowhere near here. I don't know where she is." Her ancestor, **old Eliza**, took her place, and **Lydia now plays old Eliza** (see [[#Old Eliza (S09)]] below). No page exists for old Eliza yet (Taylor to decide).
+
 ## Description / Appearance
 - *(S01)* A **very young elf**; **curly brown hair** braided to one side.
 - *(S01)* **Gray/tan vine-covered robes**; covered in **trinkets, necklaces, and bracelets**.
@@ -61,9 +63,36 @@ sub_class:
 - **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S08):** Agreed (thumbs up) to keep "our business our business." Aiph watched her dance from the bar.
 - **↔ [[Constance]]:** *(S03)* Met the magic-shop owner in the conservatory car while harvesting carrots (identified the window-bed stalks, Nature 17; growth magically aided, Nature 13).
 
+## Old Eliza (S09)
+*Lydia's character from S09 on. Labeled "old Eliza" (Adam's own term [01:13:38]); her own name is given only as "Eliza" ("I'm Eliza."). Recorded here, not on a separate page, until Taylor decides whether she gets one.*
+
+**Who she is (as stated in play):**
+- *(S09)* Brought in by Lydia's **d100 of 3** (needed 5 or lower) [00:08:47]; Lydia: "I kind of know what's going on" (planned with Adam).
+- *(S09)* A **very old elf**; Aiph: "this is Eliza, who used to be a very, very good friend of mine who doesn't appear to remember that"; "That elf was once one of Mags and I's best friends"; "I haven't seen her for 100 years, probably longer"; "I know that Eliza intimately. We used to journey together... That person used to know my favorite color, and she doesn't seem to know my name."
+- *(S09)* Aiph says her great-great-granddaughter ("great. Great to say how many greats you want? Granddaughter") **is the Eliza you know**.
+- *(S09)* Her account: "This morning I woke up in that stinking bed, and then I'm here, and I was told I needed to get on a train." Last memory: "We were looking for things, and we went to sleep... I was with my group." Her group is unnamed.
+- *(S09)* Artie (Arcana 19): it "feels less like time magic" than conjuration, "a teleport circle or something like that"; Arcana 14: feasible an elf could be this old. The table's read of Aiph: it "can only be by magical means."
+- *No connection to Eliza Duskbloom's own backstory beyond Aiph's statement is asserted.*
+
+**Appearance:**
+- *(S09)* Very old elf; **uses her staff to sit**; clothes "similar" to Eliza's, "She just doesn't have all the trinkets" (Lydia).
+- *(S09)* Smells "similar but distinctly different" from Eliza to Bruin (Adam: like pizza with "different toppings").
+
+**Personality:**
+- *(S09)* Tart and unbothered: "child, stop moving me"; "honey, I. I don't know any of these people from Adam"; "I'm gonna say this one more time and hopefully it'll get through yalls brain. I have no idea who any of you people are."
+- *(S09)* Popped Bruin on the head with her staff for growling.
+- *(S09)* Acts first in a crisis: went straight to the downed Aiph and healed her.
+
+**S09 events:** Jumped onto the train at the last second ("I jumped on the train"). Dex saves 19 (derailment, success) and 20 (attacker's Con save, success). **Cure Wounds on Aiph for 14** and helped her up; **Spare the Dying on Zarna**; Insight 12 to see who else was struggling. Initiative 16. Lydia switched to physical dice when D&D Beyond failed [02:01:07]. Ends the session in the wrecked bar car.
+
+**Inventory:** staff.
+
+**Relationships:** [[Aiphrumfite ‘Aiph‘|Aiph]] (former companion; does not remember her; healed her). [[Isla 'Bruin' Kaplan|Bruin]] (hostile sniff; the staff). [[Zarna Morganach|Zarna]] (steered by the arm; Spare the Dying). [[Margaret “Mags” HoneyThatcher|Mags]] (named by Aiph as a former best friend; no interaction).
+
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | **Missing.** Did not board [[The Verdant Blossom]]; her ancestor old Eliza boarded in her place. [[Orin]] found her guest-cabin room empty, a staff member turning the bed. Aiph: "The Eliza we know is nowhere near here... whatever this is, is tied to her." Artie wore her face (Disguise Self) briefly. See [[#Old Eliza (S09)]]. |
 | [[Session 08 — There Is Another You]] | *(Lydia back.)* Joint crossover in [[Rhusatatiam]]; no combat. Outside the dome with the party at the stab; went with Aiph to the riverbank and agreed (thumbs up) to keep "our business our business." Festival: green corset dress, hair down with her flowers; spotted a shy Air Genasi (Perception 16) and led the dance. Tearful goodbye with [[Lute]]. Whether her S07 exit upstairs was addressed is not stated. |
 | [[Session 07 — Omission of Truth]] | *(Player absent; DM-run briefly.)* At the start of the session at the Common Fire ([[Hearthread Hall]]), **bolted up and ran upstairs without a word.** Bebo (Insight 18): "It's very clear something happened." Cause [Unknown/Ambiguous]. Did not return in the session; Lute's search for her (Perception 8) found Tobias instead. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; per the written recap.)* With Zarna and Artie found Tobias at the pond and talked him down; her "according to plan" remark. On the overnight train settled into the Observatory car to journal. |
@@ -74,6 +103,13 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Interviewed; both recruiters felt they knew her. Watched Lute’s inner-voice moment. Selected into the WtFF party (Group K). |
 
 ## Key Quotes
+> **[[Session 09 — Hey, Guys, Derek's Okay]]** *(old Eliza)*
+> "I'm Eliza." — *Funny*
+>
+> "This morning I woke up in that stinking bed, and then I'm here, and I was told I needed to get on a train, and this is where I'm at, and I don't know what's going on." — *Important to story*
+>
+> "honey, I. I don't know any of these people from Adam." — *Funny*
+
 > **[[Session 08 — There Is Another You]]**
 > "Always make sure you look for the good stuff and take care of yourself and stay alive." — *Poignant*
 
@@ -88,3 +124,4 @@ sub_class:
 - [[The Uprooters]]
 - [[Lute]]
 - [[Session 08 — There Is Another You]]
+- [[Session 09 — Hey, Guys, Derek's Okay]]

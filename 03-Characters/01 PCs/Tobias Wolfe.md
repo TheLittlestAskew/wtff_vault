@@ -18,6 +18,7 @@ sub_class: Frost Sorcery
 - *(S05)* **Black hair** and **"very deep sapphire" blue eyes** (his own account of standing out in a town of blond and red-haired humans) [02:16:22], [02:47:17].
 - *(S05)* **Left-handed** [00:11:02].
 - *(S08)* Festival clothes **"his friend's parents bought him"** [01:39:29]; a **marigold crown** [02:46:54].
+- *(S09)* **His breath shows like cold air** every time he breathes; still wears the **sapphire pendant** [01:42:02]–[01:42:38].
 
 ## Backstory
 - *(S01)* His **village thought him strange**; he never felt the communal belonging others did — a self-described outsider / **"odd duck."**
@@ -47,6 +48,8 @@ sub_class: Frost Sorcery
 - *(S08)* The Festivus of Warmth is **"the first time he celebrated the festival without his little family"** [01:39:29].
 - *(S08)* "the people of the, the town I came from **called me a demon**" [02:09:16].
 - *(S08, Seth OOC)* Created as "an outsider in a place that only like values" (cut off [01:15:37]; nothing inferred).
+- *(S09)* **"He's never been outside of his tiny town"** before (Seth, explaining his panic at the platform) [00:11:23].
+- *(S09, player-stated, Seth OOC after play [02:58:52]–[02:59:41])* Tobias **is gay**. Seth also described an earlier, unrecorded in-character talk with [[Aiphrumfite ‘Aiph‘|Aiph]] about "very complicated feelings for my best friend," with "oddly romantic sketches." *Player statement; not played on screen. Who the best friend is is not stated.*
 
 ## Personality
 - *(S01)* **Naive, gentle**; an artist who wants to "see it all… live it all" and to **"find home."**
@@ -78,6 +81,12 @@ sub_class: Frost Sorcery
 - *(S08)* **Thinks of bystanders first:** "fire inside is a non starter... There could be families that sleep upstairs."
 - *(S08)* **"I am a fan of blueberries"** [02:09:49].
 - *(S08)* **Marks his bonds:** painted a matching symbol on his and Lute's wrists ("when things are hard, someone's in your corner"); left theirs "next to mine in the dungeon we cleared" (cf. his S02 sparrow-mark tradition).
+- *(S09)* **Nervously toys with his sapphire pendant**; "so used to being watched" that he lets it happen.
+- *(S09)* **Dog-ears his pages**, no bookmark ("Tobias is not Artie").
+- *(S09)* **"When Tobias is confused, he looks to Artie."**
+- *(S09)* **Studies so he can talk with his friends** ("My friend in there is an archaeologist and the other guy is a wizard"); "I'm not like Artie. I didn't go to school for magic. It just kind of happened."
+- *(S09)* **Panics on a bad roll:** pulled the train's emergency brake when an old woman boarded in Eliza's place.
+- *(S09)* "I have a nasty habit of surviving things I shouldn't survive."
 
 ## Inventory / Loot
 | Item | Status | Session Acquired |
@@ -105,6 +114,12 @@ sub_class: Frost Sorcery
 | Marigold crown (one flower given to [[Lute]], behind her ear) | Held | [[Session 08 — There Is Another You]] |
 | Ink and a little paintbrush (painted the matching wrist symbols) | Carried | [[Session 08 — There Is Another You]] |
 | Drawing for [[Lute]] ("Be careful. I'm getting used to you being my friend."), delivered by [[Nyx]] | Given Away | [[Session 08 — There Is Another You]] |
+| Healing potion | **Drunk** in round 1 after the derailment (amount healed not stated) | Used [[Session 09 — Hey, Guys, Derek's Okay]] |
+| Coin ("You are the one with the coin"; Emren noticed matching coins; presumably the Uprooter token, not stated) | Shown to the bartender | Seen [[Session 09 — Hey, Guys, Derek's Okay]] |
+| Pink-grass bouquet from [[Emren]] (used as a bookmark; "I'm going to draw this later") | Held | [[Session 09 — Hey, Guys, Derek's Okay]] |
+| A book about the magic of the elements (history of how elemental magic began) | Held (taken from the [[The Verdant Blossom]] parlor car) | [[Session 09 — Hey, Guys, Derek's Okay]] |
+| **The Age of Harmony** (book "about the beginning of the age in which you live currently"; title ≤55% first-seen) | Held (parlor car) | [[Session 09 — Hey, Guys, Derek's Okay]] |
+| Books gathered in the wreck ("art books, history books, magic books"; titles [Unknown/Ambiguous], to be messaged to Adam) | Held | [[Session 09 — Hey, Guys, Derek's Okay]] |
 
 ## Relationships
 - **↔ [[Nero]]:** his white-fox companion, who fetched him food during the mingling. Nero served as perimeter lookout outside the tavern (S02); detected Lute approaching at Perception 17.
@@ -140,10 +155,15 @@ sub_class: Frost Sorcery
 - **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S08):** At the stab, tried to breathe because Aiph told him "not to fight his magic so much"; agreed to keep "our business our business." "Are all relationships that traumatic?" / "honestly, I think so, just in different ways."
 - **↔ [[Zarna Morganach|Zarna]] (S08):** She chipped the ice off his frozen legs.
 - **↔ [[Nero]] (S08):** Sent Nero behind the bar at the stab; Nero later jumped onto his shoulders.
+- **↔ [[Emren]] (S09):** Wary curiosity to rapport in the parlor car: Emren watched him, connected him to the group by their matching coins, and gave him a pink-grass bouquet as a bookmark ("you really don't want to dog ear these things"); Tobias: "why are you watching me that closely? And two, this is really pretty. I'm going to draw this later." Names exchanged ("It is a pleasure to meet you, Emren"). They end the session together in the wrecked parlor car.
+- **↔ [[Tobias (Goliath Bartender)|Bartender Tobias]] (S09):** The Goliath bartender remembered him ("You are the one with the coin. You survived"), shared his name, and twice called him "Uprooter." Tobias: "Tobias, you take the space you deserve, my friend." The bartender died in the derailment.
+- **↔ [[Zarna Morganach|Zarna]] (S09):** To Emren: "an owlbear in a china shop. But, like, she's honestly really, really nice"; "she usually stands between me and whatever's attacking me." He believes she "grew up on the road... with a traveling antiquities kind of show" (hedged: "I'm not 100. Sure.").
+- **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S09):** Read (Insight 19) that Aiph "very clearly recognizes" old Eliza and is stunned, not alarmed.
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]] for [[The Burn]]. **Panicked on a roll of 1 and pulled the emergency brake** when an old woman boarded in Eliza's place. Insight 19 on Aiph and old Eliza ("Too early in the morning for growling"). Breakfast with the Goliath bartender, also named Tobias, who called him "Uprooter." In the parlor car found a book on elemental magic (Investigation 22) and **the Age of Harmony** (14); met [[Emren]] (the pink-grass bookmark; names exchanged). Failed the derailment Dex save (9) for 15 bludgeoning ("I'm almost dead"); the parlor car flipped three times. Round 1: lost control on an 11 (a rail and a table froze, "And that's it"), put [[Nero]] on his head, found the exit, **drank his healing potion**. Round 2: gathered books (Investigation 19). Ends ~50 m from the rest of the party, with Emren. |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. At the stab, gripped the bar and kept from freezing the whole tavern; failed CON save (8): **his lower legs froze in place** and a catapulted table flew over his head. Sent [[Nero]] behind the bar. Perception 22: Auriron's prayer is a Primordial dialect he can't place. Vetoed fire in the tavern. Zarna chipped him free. At the riverbank: "Are all relationships that traumatic?"; read Mags as assessing them (Aiph agreed); agreed to keep "our business our business." Festival clothes, marigold crown; slow-danced with [[Lute]] and talked about the parts of themselves they can't control; painted matching wrist symbols and gave her a flower from his crown. |
 | [[Session 07 — Omission of Truth]] | Joint crossover at the [[Hearthread Hall]]. Recapped the dungeon ("The dragon killed what she put in and then the creepy crawler killed the dragon"); pledged to keep Aiph's secret. Ordered a round; fire whiskey (Insight 15 on the dwarf's grease reaction); hands went cold mid-drink (CON 19). Apologized to Bebo again. Put the emerald in Bebo's bag, kept the sapphire; claimed the dragon heart ("That is mine"; ~80%, F66). Reunited with [[Lute]]; received her drawing via Artie. Read the Aiph/Mags argument as heated (Insight 24). Introduced himself to [[Nyx]], left a sketch for Lute with her, and went into [[Rhusatatiam]] to sell his art, [[Nero]] jumping onto him. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; per the written recap.)* Fled the tavern to a small pond near [[Sunroute Crossing\|Sunroot Crossing]]; saw the reflection of someone dear to him and spoke to those from his past until it dissolved. Talked down by Zarna, Eliza and Artie; said the ice comes at moments of heightened emotion; Artie agreed to teach him. Apologized to Aiph for freezing the patrons; she called his power an asset. On the overnight train confided in Aiph about his home town, asked whether she and Mags were looked down upon for loving one another, vowed never to return home despite someone he loves there, and Aiph struck a deal: each would go to the other's place (his answer not stated). |
@@ -154,6 +174,15 @@ sub_class: Frost Sorcery
 | [[Session 01 — Winds in the East]] | Interviewed; tracked down food (Nero fetched a bowl) and sketched the room. The WtFF party’s strongest perceiver — and the **only** WtFF PC to read the charged look between the recruiters at the split. Selected into Group K. |
 
 ## Key Quotes
+> **[[Session 09 — Hey, Guys, Derek's Okay]]**
+> "Yeah, I have a nasty habit of surviving things I shouldn't survive." — *Poignant*
+>
+> "Tobias, you take the space you deserve, my friend." *(to bartender Tobias)* — *Poignant*
+>
+> "Okay, one, why are you watching me that closely? And two, this is really pretty. I'm going to draw this later." — *Funny*
+>
+> "Okay, friend, this sucks. I am bleeding." — *Funny*
+
 > **[[Session 08 — There Is Another You]]**
 > "Are all relationships that traumatic?" — *Funny / Poignant*
 >
@@ -203,3 +232,5 @@ sub_class: Frost Sorcery
 - [[The Uprooters]]
 - [[Nero]]
 - [[Session 08 — There Is Another You]]
+- [[Session 09 — Hey, Guys, Derek's Okay]]
+- [[Emren]]

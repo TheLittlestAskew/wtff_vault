@@ -16,6 +16,7 @@ sub_class:
 - *(S07)* The dwarven waiter calls her a "big armor scary woman."
 - *(S04)* **"A giant half orc," not stealthy;** fights with a **maul ("a giant hammer")**.
 - *(S08)* For the festival: **a skirt thrown over her normal outfit**; hair **usually in a ponytail, now down with a couple of braids** [01:38:42]; "**a very tall person**" [02:47:45].
+- *(S09)* "a very, very tall female, half orc... a large hammer and a small sword in her hip... the glasses that she's wearing" (Rachel, describing her for Justin) [00:58:51]; **so tall she hits her head on the railing above the window** of the train.
 
 ## Backstory
 - *(S01)* Only learned of [[The Uprooters]] **that morning, from a flyer**.
@@ -24,6 +25,7 @@ sub_class:
 - *(S02)* Came to the Group K orientation by **"happenstance"**; motivated primarily by dungeon-diving possibilities.
 - *(S05)* Has a **mentor she "still kind of work[s] for"**; **a traveling museum** that goes from place to place was her home; she traveled as a young adult; she **focuses on old weaponry** [01:55:20]–[01:56:41].
 - *(S05)* Has met a few others who study the era of Heroes, none notable (Adam) [01:56:41]. Adam calls her "a glorified museum curator" [02:17:19].
+- *(S09, Tobias's belief only)* [[Tobias Wolfe|Tobias]] believes she "grew up on the road... with a traveling antiquities kind of show," hedged ("I'm not 100. Sure.") [01:47:22]. *Not confirmed by Zarna; cf. the S05 traveling museum.*
 
 ## Personality
 - *(S01)* **Studious, curious, principled** — frames good and evil around the question of whether doing evil to do good can really be good.
@@ -43,10 +45,16 @@ sub_class:
 - *(S08)* **"not very light footed when it comes to dancing"**; watches from the edge of the floor with a mug of mead [02:47:45].
 - *(S08)* **Says the obvious out loud:** "didn't she just stab her?"; "We've already frozen a tavern."
 - *(S08)* **Draws the line at shared problems:** "It's only a problem when it becomes your problem or our problem."
+- *(S09)* **Brisk, handsy friendliness:** linked arms with old Eliza and steered her to a booth ("child, stop moving me"), then apologized; "We should really work on our manners."
+- *(S09)* **Carries her people:** threw the downed Artie over her shoulder in a firefighter carry ("I got you, buddy").
+- *(S09)* **Reads the odds plainly:** the attacker is "something that the full party could kill if it was the full party." / "But it is not the full party."
+- *(S09)* Tobias calls her "an owlbear in a china shop. But, like, she's honestly really, really nice."
 
 ## Abilities & Class Features
 - *(S04)* **Languages:** Common and Orc.
 - *(S04)* Darkvision (among those rolling Perception in the dark in Layer 1).
+- *(S09)* **Lay on Hands** (3 to Artie); **Cure Wounds** on herself (15).
+- *(S09)* **Racial feature** that drops her to 1 HP instead of 0 (Rachel: "I'm half orc"); used after Spare the Dying stabilized her. Adam's homebrew for that state is in [[House Rules & Rulings]].
 
 ## Inventory / Loot
 | Item | Status | Session Acquired |
@@ -62,6 +70,7 @@ sub_class:
 | Exploding ball bearings | Held — kept out of Bebo's bag | Gift from [[Derek]], [[Session 06 — The Art of Staying Cool]] ("explosive ball-berings" in the recap); shown [[Session 07 — Omission of Truth]] |
 | Healing potion (lifted from Artie by [[Tobias Wolfe\|Tobias]] and given to her) | Held (pocketed, not drunk) | [[Session 04 — Four Blooms, Five Petals]] |
 | Mug of mead (festival) | Consumed (assumed; flagged) | [[Session 08 — There Is Another You]] |
+| Large hammer, small sword (at her hip), glasses | Equipped (re-described) | Seen [[Session 09 — Hey, Guys, Derek's Okay]] |
 
 ## Relationships
 - **↔ [[Nyx]]:** tried (and failed) to identify the symbol on Nyx’s chest during the interviews (S01); *(S02)* succeeded at Religion nat 20/21 — saw deity of justice illumination; accepted Bebo caretaker notebook from Nyx.
@@ -84,10 +93,14 @@ sub_class:
 - **↔ [[Tobias Wolfe|Tobias]] (S08):** Chipped the ice off his frozen legs after the dome opened.
 - **↔ [[Isla 'Bruin' Kaplan|Bruin]] (S08):** Both hacked at Mags's dome; Aiph credited their hacking for the bruise on Mags's arm.
 - **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S08):** Agreed to keep "our business our business": "It's only a problem when it becomes your problem or our problem." Aiph watched her from the bar.
+- **↔ [[Artie (Art) Veyr|Artie]] (S09):** Carried him out of death (Athletics 23, Lay on Hands 3); he tried to return the favor and couldn't (Athletics 5), ending half on top of him.
+- **↔ Old Eliza (S09):** Steered her to the booth by the arm; old Eliza: "child, stop moving me." Old Eliza later cast Spare the Dying on her. See [[Eliza Duskbloom#Old Eliza (S09)|Old Eliza (S09)]].
+- **↔ [[Emren]] (S09):** Squeezed into his booth; he called her "pushy for an archaeologist" (to Tobias).
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]. Fell prone at the emergency stop (Dex 5, 1 bludgeoning). Ordered mead; dragged old Eliza into [[Emren]]'s booth. Failed the derailment Dex save (13, advantage) for 15. Round 1: **lifted Artie (Athletics 23) and used Lay on Hands for 3**. Round 2: failed a Dex save (15, 2 bludgeoning) and the attacker's Con save (13) and dropped; stabilized by old Eliza's Spare the Dying; rose on her half-orc feature, **Cure Wounds on herself for 15** ("16 total"), read the attacker (Insight 14). Ruled no second ability check that turn. "we should probably get out of here and try to find our other two people." Still up at the end (Dex 12). |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. **Attacked Mags's bramble dome** (7; Rachel: it "looked like it was a nat 20, but it said it was a 2"): the blow glanced off and the bark re-formed (each scrape bruised Mags, unseen). "We've already frozen a tavern"; "didn't she just stab her?" Chipped Tobias free. At the riverbank agreed to keep "our business our business." Festival: a skirt over her outfit, hair down with braids; watched from the edge with a mug of mead. |
 | [[Session 07 — Omission of Truth]] | Joint crossover at the [[Hearthread Hall]]. Agreed with Bebo that omission isn't truth but saw no choice. Asked for the bottle of red. Spotted Aiph at the bar watching the entrance and checking a wrist device (Perception 12). Recognized Bebo's bag of holding (Arcana 17); kept her exploding ball bearings out of it. Absorbed in Bebo's goggle-crafting; a run of low Perception rolls kept her from noticing [[Nyx]] until an 18. Read the Aiph/Mags argument as tense (Insight 12). Showed Nyx the giant curved rib. Stayed at the table with Bebo and Nyx to the end. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; per the written recap.)* With Eliza and Artie found Tobias at the pond and talked him down. Back at the tavern told [[Delilah]] about the dragon-like creature (fairy tales only, per Delilah). On the overnight train went with Artie and Bebo to [[Derek]], offered the group as "Explosive Field-Testers," and received explosive ball-bearings. |
@@ -98,6 +111,9 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Interviewed; tried to read Nyx’s chest symbol (failed). Read the Mags/Aiph eye-contact moment successfully. Selected into Group K. |
 
 ## Key Quotes
+> **[[Session 09 — Hey, Guys, Derek's Okay]]**
+> "But it is not the full party." — *Serious*
+
 > **[[Session 08 — There Is Another You]]**
 > "We've already frozen a tavern." — *Funny*
 >
@@ -118,3 +134,4 @@ sub_class:
 - [[Campaign Dashboard]]
 - [[The Uprooters]]
 - [[Session 08 — There Is Another You]]
+- [[Session 09 — Hey, Guys, Derek's Okay]]

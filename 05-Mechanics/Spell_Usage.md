@@ -27,8 +27,15 @@
 | [[Artie (Art) Veyr\|Artie]] | Identify | 1st level | [[Session 06 — The Art of Staying Cool]] | On the dragon's heart ([[The Dungeon Dragon]]) aboard the overnight train: it gives off magic, but "his powers are currently unable to comprehend this object fully." *No recording; per the written recap; no roll recorded.* |
 
 | [[Lute]] (WtFR, crossover) | Cure Wounds | 1st level | [[Session 08 — There Is Another You]] | Inside Mags's bramble dome (witnessed by [[Aiphrumfite ‘Aiph‘\|Aiph]]): cast on the bruise the dome cost [[Margaret “Mags” HoneyThatcher\|Mags]], after Aiph had healed the stab wound. Amount not stated. |
+| [[Artie (Art) Veyr\|Artie]] | Disguise Self | 1st level | [[Session 09 — Hey, Guys, Derek's Okay]] | In the engine room of [[The Verdant Blossom]], disguised himself as the Eliza they know and walked out; old Eliza: "You look like me, but I'm here, so I don't know who you are." Dropped when Zarna asked "Artie, is that you?" |
+| Old Eliza (Lydia; see [[Eliza Duskbloom#Old Eliza (S09)\|Old Eliza (S09)]]) | Cure Wounds | 1st level | [[Session 09 — Hey, Guys, Derek's Okay]] | Round 1 after the derailment, on [[Aiphrumfite ‘Aiph‘\|Aiph]] (downed by the green beam): **14 healing** [02:02:44]. Spell name from an approved spell-check correction. Physical dice. |
+| Old Eliza | Spare the Dying | Cantrip | [[Session 09 — Hey, Guys, Derek's Okay]] | Round 2, on the downed [[Zarna Morganach\|Zarna]]. Adam's homebrew for that state is in [[House Rules & Rulings]]. |
+| [[Artie (Art) Veyr\|Artie]] | Message | Cantrip | [[Session 09 — Hey, Guys, Derek's Okay]] | Round 2, at 1 HP after a natural 20 death save, to [[Derek]] at the back of the train; Derek replied "what the is happening?" ("Derek's okay"). |
+| [[Zarna Morganach\|Zarna]] | Cure Wounds (2d8+2) | 1st level | [[Session 09 — Hey, Guys, Derek's Okay]] | Round 2, on herself after rising at 1 HP: **15** ("16 total") [02:33:12]. |
 
 ---
+
+> **S09 ([[Session 09 — Hey, Guys, Derek's Okay]]):** five named spells (above). Not logged as named spells: Zarna's **Lay on Hands** for 3 on Artie (a class feature); [[Aiphrumfite ‘Aiph‘|Aiph]]'s **magical bubble of quiet** in the engine room (no spell named) and her "scan of the area"; Tobias's frost freezing a rail and a table on an 11 (loss of control, not a cast); the **dark green beam** that struck Aiph and the attacker's **ice-like blast** (enemy effects, no spell named; the beam is not tied to the attacker by Adam). Adam ruled Identify cannot target a person (see [[House Rules & Rulings]]).
 
 > **S08 ([[Session 08 — There Is Another You]]):** one named spell (Lute's Cure Wounds, above). Descriptive magic not logged as named spells: [[Margaret “Mags” HoneyThatcher|Mags]]'s snap raising the bramble dome (Adam: "It's Alec's spell"; no spell named; Aiph: "more magical than anything"); [[Aiphrumfite ‘Aiph‘|Aiph]] removing the knife and healing the wound with green magic, holding Lute frozen, and conjuring a daisy or daffodil petal as a garnish; Tobias's legs freezing (a failed save, not a cast). Grease was named as a **readied** action (Bebo or Artie, unattributed, F8) but never cast; the dome opened first.
 

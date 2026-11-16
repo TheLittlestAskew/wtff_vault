@@ -5,18 +5,20 @@
 ## Running Totals
 | Speaker | Campaign Total | Most Common |
 |---|---|---|
-| [[Aiphrumfite ‘Aiph’\|Aiph]] / [[Adam]] (IC) | Several (S01) + 6 (S05) + 1 (S08) | fuck / fucking / God |
-| [[Adam]] (OOC) | Several (S01) + 3 (S02 062826) + 2 (S04) + 1 (S05) + 4 (S07) + 1 (S08) | fuck / shit / gosh / hell |
+| [[Aiphrumfite ‘Aiph’\|Aiph]] / [[Adam]] (IC) | Several (S01) + 6 (S05) + 1 (S08) + 3 (S09) | fuck / fucking / God |
+| [[Adam]] (OOC) | Several (S01) + 3 (S02 062826) + 2 (S04) + 1 (S05) + 4 (S07) + 1 (S08) + 17 (S09; mixed DM narration / OOC) | fuck / shit / gosh / hell / God |
 | [[Adam]] (DM — roleplay / narrator) | 2 (S02 pre-campaign) | fucked up / the fuck |
 | [[Margaret “Mags” HoneyThatcher\|Mags]] (IC) | 3 (1 S01 + 2 S02 062826) + 1 (S08) | fucking / shitless / fuck / pissed |
 | [[Alec]] (DM, OOC) | 1 (S02 062826) | shit |
-| [[Artie (Art) Veyr\|Artie]] / Will (OOC) | 2 (1 S01 + 1 S02 062826) + 4 (S05; 1 IC) | fuck / God |
-| [[Tobias Wolfe\|Tobias]] / Seth (OOC) | 1 (S02 062826) + 3 (S04) + 20 (S05; mixed IC/OOC) + 2 (S07) + 7 (S08) | God / fuck / hell |
+| [[Artie (Art) Veyr\|Artie]] / Will (OOC) | 2 (1 S01 + 1 S02 062826) + 4 (S05; 1 IC) + 3 (S09) | fuck / God |
+| [[Tobias Wolfe\|Tobias]] / Seth (OOC) | 1 (S02 062826) + 3 (S04) + 20 (S05; mixed IC/OOC) + 2 (S07) + 7 (S08) + 14 (S09; mixed IC/OOC) | God / fuck / hell / Jesus |
 | [[Tobias Wolfe\|Tobias]] (IC) | 1 (S02 062826) + 1 (S07) | ass |
 | Aldin Forgehill (NPC, S01) | 1 (S01) | fucking |
-| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] (OOC / table) | 4 (S03) + 8 (S04; 2 of them IC) + 4 (S05) + 2 (S07) + 5 (S08) | God / damn / shit / hell |
+| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] (OOC / table) | 4 (S03) + 8 (S04; 2 of them IC) + 4 (S05) + 2 (S07) + 5 (S08) + 9 (S09) | God / damn / shit / hell |
 | [[Adam]] (DM — roleplay / narrator) | 2 (S02 pre-campaign) + 3 (S03) + 2 (S04) + 4 (S05) | God / heck / "smart asses" |
-| Rachel / [[Zarna Morganach\|Zarna]] (OOC / table) | 6 (S04) + 16 (S05; mixed IC/OOC) + 6 (S07) + 6 (S08) | shit / hell / God |
+| Rachel / [[Zarna Morganach\|Zarna]] (OOC / table) | 6 (S04) + 16 (S05; mixed IC/OOC) + 6 (S07) + 6 (S08) + 8 (S09) | shit / hell / God / damn |
+| Justin / [[Emren]] (table) | 2 (S09) | hell / God |
+| Lydia / old Eliza (OOC) | 1 (S09) | God |
 | Evan / [[BE-BO (Botanical Energy Balance Operator)\|Bebo]] (table) | 2 (S05) + 2 (S08) | Lord / damn / BS |
 | Huey / [[Auriron]] (WtFR, crossover table) | 3 (S07; 1 IC) + 1 (S08) | ass / damn / gosh / fuck |
 | Jordan / [[Lute]] (WtFR, crossover table) | 3 (S07) + 1 (S08) | damn / heck / gosh |
@@ -29,6 +31,46 @@ _Counts marked “Several” are not exactly enumerable from the transcript; tot
 **Per-session header format:** `## Session [##] — [Title] ([MM/DD/YYYY])`
 
 **Per-session columns:** Speaker · Curse Word · Frequency · Context
+
+---
+
+## Session 09 — Hey, Guys, Derek's Okay (11/15/2026)
+
+_Regular WtFF session (Adam only). Counts cover the whole recording; post-session OOC is marked. Split-label exclamations are listed under the label they fall on. Personal OOC portions of the break were omitted from the note and are not counted here._
+
+| Speaker | Curse Word | Frequency | Context |
+|---|---|---|---|
+| [[Aiphrumfite ‘Aiph‘\|Aiph]] ([[Adam]], IC) | "fuck" / "fucked" | 2 | "What the fuck?" (the brake); "way more fucked than it normally is." |
+| [[Aiphrumfite ‘Aiph‘\|Aiph]] ([[Adam]], IC) | "hell" | 1 | "where the hell our Eliza is" (the "hell" falls on Will's label). |
+| [[Adam]] (DM / OOC) | "fucking" / "fuck" | 5 | Recap ("Fucking breaks the opponent's arm"); OOC break (×3); post-session. |
+| [[Adam]] (DM) | "fucked" / "shit" | 2 | Describing Tobias's car ("It's fucked up... shit everywhere"). |
+| [[Adam]] (DM) | "God" ("Oh, God" / "Thank God" / "swear to God") | 6 | Throughout. |
+| [[Adam]] (DM) | "damn" | 2 | "Damn. Fail."; "Damn" (split with Seth's "it," [02:14:09]). |
+| [[Adam]] (DM) | "hell" | 1 | "Hell" (split with Rachel's "yeah," [01:52:50]). |
+| [[Adam]] (DM) | "ass" | 1 | "Like a tap on the ass" (Lay on Hands). |
+| Seth / [[Tobias Wolfe\|Tobias]] | "God" ("Oh, God" etc.) | 5 | The panic roll; "God forgive me"; reactions in the wreck. |
+| Seth / [[Tobias Wolfe\|Tobias]] | "Jesus" | 4 | Reactions. |
+| Seth / [[Tobias Wolfe\|Tobias]] | "fucked" | 1 | "How fucked up is the cart that we're in?" |
+| Seth / [[Tobias Wolfe\|Tobias]] (OOC) | "ass" | 1 | Opening OOC. |
+| Seth / [[Tobias Wolfe\|Tobias]] (OOC) | "shit" | 1 | OOC break. |
+| Seth / [[Tobias Wolfe\|Tobias]] (OOC) | "hell" | 1 | "Hell yeah" (back from break). |
+| Seth / [[Tobias Wolfe\|Tobias]] (OOC) | "fuck" | 1 | Post-session. |
+| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] | "God" ("Oh, God" / "Oh, my God") | 4 | Reactions. |
+| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] | "hell" | 2 | "What the hell?"; "Oh, hell." |
+| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] | "Jesus Christ" | 1 | "This is so stressful." |
+| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] | "shite" | 1 | "11 shite rolls." |
+| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] | "damn" | 1 | "Oh, damn. It's too early to drink, isn't it?" |
+| Will / [[Artie (Art) Veyr\|Artie]] | "fucking" | 2 | "I don't even fucking know her"; OOC break. |
+| Will / [[Artie (Art) Veyr\|Artie]] (OOC) | "God damn" | 1 | OOC break. |
+| Rachel / [[Zarna Morganach\|Zarna]] | "fucking" / "fuck" | 2 | "you fucking rolled so well"; post-session. |
+| Rachel / [[Zarna Morganach\|Zarna]] | "damn" / "God damn" | 3 | "Damn." ×2; "God damn, we're all rolling bad today." |
+| Rachel / [[Zarna Morganach\|Zarna]] | "God" | 2 | "oh, my God, I'm so, so sorry"; "Thank God" (split label). |
+| Rachel / [[Zarna Morganach\|Zarna]] | "hell" | 1 | "Hell yeah" (punk rock). |
+| Justin / [[Emren]] | "hell" | 1 | "what the hell is going on?" |
+| Justin / [[Emren]] | "God" | 1 | "God, that" (label stray during Artie's check). |
+| Lydia / old Eliza (OOC) | "God" | 1 | Post-session ("Oh, my God"). |
+
+_STT dropped several expletives, leaving gaps (not counted): "What the. Did I not change?" (Taylor), "what the is happening?" (Derek via Artie), "figure out what the happening" (Adam), "Where the did it go?" and others._
 
 ---
 
