@@ -35,6 +35,11 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 
 ## Log
 <!-- newest first · one entry per logical task/session · timestamp · source · changed · commit · next -->
+### 2026-11-15 23:48 ET · Claude Code
+- **Changed:** S09 Convo 2 propagation (automated, native filesystem). New pages `Emren.md` (PC) and `Tobias (Goliath Bartender).md` (NPC); Eliza Duskbloom marked missing with a new "Old Eliza (S09)" section; Bebo marked written out. Updated Bruin (journal + inner life), the other PCs, Aiph, Nero, Orin, Derek, 4 lore pages, every hub tracker, House Rules (5), Spell_Usage, Roll_Statistics (pending row), `_Campaign_Setup.md`, Vault Sync Status.
+- **Commit:** `72bb54a`
+- **Next:** Re-run the DDB roll pre-fetch for 2026-11-15, then fill the note's DDB Roll Archive table and Roll_Statistics.
+- **Watch out:** Not committed by this run (not mine): `Workflows/scripts/wtff_transcribe/keyterms_extra.json` (modified) and `Claude outputs/` (untracked). Taylor decisions pending: S09 title, old Eliza's own page, Emren spelling/class, what became of Bebo's bag of holding (party bank). Not pushed (watcher publishes).
 ### 2026-11-15 23:30 ET · Claude Code
 - **Changed:** S09 Convo 1 (headless). Applied the approved `_pipeline/S09/spellcheck.md` (64/64 rows, 195 replacements) to the local corrected transcript; wrote `01-Sessions/Session 09 — Hey, Guys, Derek's Okay.md`, the spell-check log, and `_pipeline/S09/handoff.md`. `_Campaign_Setup.md`: Evan out / Bebo written out, Justin in as Emren, Lydia plays old Eliza, no more forced crossovers.
 - **Commit:** `ee5549c`
@@ -120,10 +125,4 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 - **Next:** Taylor asks Adam whether Bebo thaws in S05 or S06.
 - **Watch out:** 5 of the moved images (2 ChatGPT, 3 Gemini) aren't embedded anywhere; kept, not deleted.
 
-### 2026-10-11 15:55 ET · Claude Code
-- **Changed:** `The Calendar.md` now carries everything on the calendar plate Taylor shared (12 Bloommonths with titles and seasons, 5 seasons, 6 Petaldays, 3 moons, 4 festivals, Heartbeats, plate sayings), plus a Start of Adventure date and an S01–S07 in-game date table. Merged the duplicate `The Petal Cycle.md` into it (kept as an alias; 6 links repointed; file removed). Month question resolved: S03 "vent" and S04 "Ven/Vedin/Verdin" = **Veriden** (inferred ~90%: Adam says "first of Veriden" in S01 and the day count runs on unbroken); flags updated in S03, S04, Delilah, X Marks the Spot, Sunroot Crossing, Campaign Dashboard.
-- **Commit:** `d51c033`
-- **Next:** Taylor asks Adam whether Bebo thaws in S05 or S06 (the month no longer needs asking).
-- **Watch out:** Season membership for Ayvelle (2) and Serevia (7) is read off where the plate's arcs meet; flagged on the page.
-
-> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-11 15:55 ET.
+> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-11 17:10 ET.
