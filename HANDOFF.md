@@ -10,6 +10,7 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 
 ## Next Steps
 
+- [ ] 🛑 **S10 (2026-11-29) is stuck at transcription: AssemblyAI balance is negative.** Top up the account, then re-trigger `10 112926 WTFF.mp3` (restart the watcher and re-add the file). See the 2026-11-29 22:53 log entry.
 - [x] ✅ **DONE 2026-10-20: merged `lithotripsy/wtff-pipeline-guards` (fast-forward to `90e42ae`) and restarted the WTFF Pipeline Watcher.** Adds the approve lock, the Convo 2 gate, pre-fetched DDB rolls and headless git permissions (see the 15:58 log entry).
 - [x] ✅ **DONE 2026-10-10 — S07 fully published.** Re-transcribed with 12 speakers (`7b82324`), Phase A rerun approved, corrected transcript rebuilt (`62f38fc`), note "Omission of Truth" approved by Taylor (`bf5561e`), Convo 2 propagated (`0bfa8a0`), index regenerated + pushed (`2e187ab`), site ARC entry added (rectrixcaedere `6654194`). ⚠️ Still open: Artie/Lux shared past (F65) unconfirmed; ~15 [Unknown/Ambiguous] items in the note's Continuity Flags. ⚑ Future joint sessions: put `12sp` in the mp3 filename.
 - [x] ✅ **DONE 2026-08-24 — deleted `Session_Sources/Transcripts/Raw_Unedited/04-080226_raw_transcript.md`** — its header names its audio `080226 SITL Recording.mp3`, and the **authoritative copy already exists** at `sitl_vault/.../21-080226_raw_transcript.md` (byte-for-byte the same dialogue, with proper nouns already corrected: `Velkynvelve` not "Belkin Valve", `Gracklstugh` not "Gracklestug"), plus a fully-processed `sitl_vault/_pipeline/S21/`, corrected transcript, and session note. Deleting it loses nothing. Command: `Remove-Item "Session_Sources\Transcripts\Raw_Unedited\04-080226_raw_transcript.md"`. **Do not run `Approve-WTFF.cmd` against it** — applying its corrections would import published Forgotten Realms lore into WtFF canon. Evidence: `_pipeline/S04/flags_SITL-080226-WRONGCAMPAIGN.md` #1.
@@ -35,6 +36,12 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 
 ## Log
 <!-- newest first · one entry per logical task/session · timestamp · source · changed · commit · next -->
+### 2026-11-29 22:53 ET · Claude Code
+- **Changed:** no change. Diagnosed the S10 pipeline failure (recording `10 112926 WTFF.mp3`): upload succeeded, then AssemblyAI rejected the job with HTTP 400 "Your current account balance is negative." Nothing after transcription ran; `_pipeline/status.json` shows transcribe = failed, everything else pending.
+- **Commit:** — (latest on main is `513c632`, an Obsidian backup)
+- **Friction:** gen-fail: S10 transcription refused for a negative AssemblyAI balance; not a code fault, so the fix is a top-up, then a re-trigger.
+- **Next:** Taylor tops up AssemblyAI, then re-trigger S10 (restart the watcher and re-add the mp3; the watcher's in-memory `seen` set skips a file it already tried).
+- **Watch out:** The failure banner says "Is wtff_transcribe\transcribe.js created?", which is misleading for a billing error. `_pipeline/state.json` still points at S09 (stage complete).
 ### 2026-11-15 23:48 ET · Claude Code
 - **Changed:** S09 Convo 2 propagation (automated, native filesystem). New pages `Emren.md` (PC) and `Tobias (Goliath Bartender).md` (NPC); Eliza Duskbloom marked missing with a new "Old Eliza (S09)" section; Bebo marked written out. Updated Bruin (journal + inner life), the other PCs, Aiph, Nero, Orin, Derek, 4 lore pages, every hub tracker, House Rules (5), Spell_Usage, Roll_Statistics (pending row), `_Campaign_Setup.md`, Vault Sync Status.
 - **Commit:** `72bb54a`
@@ -119,10 +126,4 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 - **Next:** Taylor asks Adam whether Bebo thaws in S05 or S06.
 - **Watch out:** All 8 session notes say `rolls_source: transcript (… DDB roll archive not yet wired)`, but the archive IS wired and has rolls. Not changed: the notes' roll tables came from transcripts, so the field is still accurate about where *their* numbers came from.
 
-### 2026-10-11 17:10 ET · Claude Code
-- **Changed:** S00–S03 migrated to the unified session schema (`type: session`, int `session_number`), so `DnD.base`'s Sessions view lists all eight notes. S00 also lost its stale `session_number: "02"` and "Session 02"/"S02" aliases (leftovers from its rename) and gained `title`/`campaign`; the generator's comment about that mismatch was removed. The 15 loose root PNGs moved to `06-Media/` with `git mv`; every embed uses the bare filename and each name is unique, so links still resolve. Public Session Index regenerated: no content change.
-- **Commit:** `3a4c779`
-- **Next:** Taylor asks Adam whether Bebo thaws in S05 or S06.
-- **Watch out:** 5 of the moved images (2 ChatGPT, 3 Gemini) aren't embedded anywhere; kept, not deleted.
-
-> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-11 17:10 ET.
+> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-11 17:25 ET.
