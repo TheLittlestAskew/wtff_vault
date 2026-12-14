@@ -2,7 +2,7 @@
 
 > Roll trends and stats across sessions, from the D&D Beyond roll archive (Supabase view `wtff_session_rolls`, project `Rectrix_Caedere`).
 
-**Status:** live. 67 digital rolls archived through S11 (S01–S07 pulled 2026-10-11; S08 added 2026-10-19; S10 added 2026-12-13 and S11 added 2026-12-14 from the pre-fetched files; S09 still pending). Only rolls made on D&D Beyond's dice roller are counted; physical dice never reach the archive, so these numbers cover a small part of the table. Each session note's **DDB Roll Archive** table has the roll-by-roll detail.
+**Status:** live. 67 digital rolls archived through S11 (S01–S07 pulled 2026-10-11; S08 added 2026-10-19; S10 added 2026-12-13 and S11 added 2026-12-13 from the pre-fetched files; S09 still pending). Only rolls made on D&D Beyond's dice roller are counted; physical dice never reach the archive, so these numbers cover a small part of the table. Each session note's **DDB Roll Archive** table has the roll-by-roll detail.
 
 ## Per-Character Totals
 Avg d20 uses the die kept (the higher die on advantage), before modifiers.
