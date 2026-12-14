@@ -36,6 +36,11 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 
 ## Log
 <!-- newest first · one entry per logical task/session · timestamp · source · changed · commit · next -->
+### 2026-12-13 23:45 ET · Claude Code
+- **Changed:** S11 Convo 2 propagation (automated). Hub trackers (Dashboard, Loot, 63 quotes, Profanity 10, Open Threads +12, Location Index, 4 House Rules), Bruin journal + full POV page, Eliza (back in-world), Emren (provisional coin), Tobias, Artie, Zarna, Bebo, Aiph (Tree Trimmers), Nero (Identify: fey + imbued necromancy), Orin, Derek, Pyre Stone / Cardona / The Burn / The Uprooters, Spell_Usage, Roll_Statistics (S11: 5 rolls), `_Campaign_Setup.md` Decisions Log, Vault Sync Status. No new pages; no Pending Input resolved.
+- **Commit:** `8e34208` (+ date fix `77e3be8`)
+- **Next:** Taylor reviews S11 open flags: title, spellings (Emren, Pyre Stone, Cindervale Inn, Tree Trimmers, Veil Orphanage), Emren's class, physical-dice players.
+- **Watch out:** Not pushed (this run has no push permission; the watcher's publish step pushes). Website `ARC` entry not done (separate repo). Also committed the pre-existing `keyterms_extra.json` change (+Hans, Pyre Stone, Toddy) via `git add -A`.
 ### 2026-12-13 23:10 ET · Claude Code
 - **Changed:** S11 Convo 1 (automated). Applied the approved `_pipeline/S11/spellcheck.md` (53/53 rows, 158 replacements) to the local corrected transcript; wrote `01-Sessions/Session 11 — Aggressive Friendship.md`, the spell-check log and `_pipeline/S11/handoff.md`. `_Campaign_Setup.md`: Lydia back as Eliza Duskbloom, Emren provisional, S11 physical-dice evidence and spellings. DDB archive: 5 rolls, all match the transcript. Moved the three oldest log entries to `handoff-archive/2026-10.md`.
 - **Commit:** `4eb2637`
@@ -122,9 +127,4 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 - **Next:** Let the other S08 Phase B run finish, then confirm exactly one `01-Sessions/Session 08 — …` note, `Spell_Check_Logs/101826_Spell_Check_Log.md`, and `_pipeline/S08/handoff.md` exist. If it stalled, re-run Phase B once, alone.
 - **Watch out:** in the corrected transcript, line 868 still read "Lou" (approved row 53) and line 650 is capitalised "Whistles", which the script's lowercase regex misses. The watcher appears to have launched Phase B twice; worth checking before S09.
 
-### 2026-10-12 00:10 ET · Claude Code
-- **Changed:** no vault change. Closed the "check the transcription watcher config" Next Steps item: Taylor says the 2026-08-02 misfiled SITL audio was most likely her own manual drop, not the watcher.
-- **Commit:** —
-- **Next:** Taylor asks Adam whether Bebo thaws in S05 or S06.
-
-> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-12 00:10 ET.
+> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-19 11:25 ET.
