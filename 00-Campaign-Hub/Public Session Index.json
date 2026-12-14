@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-16T04:49:45.946Z",
+  "generated_at": "2026-12-14T03:23:31.489Z",
   "first_published_session": "01",
   "map": {
     "party": "rhusatatiam",
@@ -242,6 +242,12 @@
             "title": "Hey, Guys, Derek's Okay",
             "date": "11/15/2026",
             "href": "/where-the-flowers-forget/session.html?n=09"
+          },
+          {
+            "n": "10",
+            "title": "We're Having a Hot Spring Episode",
+            "date": "11/29/2026",
+            "href": "/where-the-flowers-forget/session.html?n=10"
           }
         ]
       },
@@ -312,6 +318,10 @@
     {
       "n": "09",
       "d": "2026-11-15"
+    },
+    {
+      "n": "10",
+      "d": "2026-11-29"
     }
   ],
   "sessions": [
@@ -413,6 +423,17 @@
       "at": "rhusatatiam",
       "f": "01-Sessions/Session%2009%20%E2%80%94%20Hey,%20Guys,%20Derek's%20Okay.md",
       "href": "/where-the-flowers-forget/session.html?n=09"
+    },
+    {
+      "n": "10",
+      "t": "We're Having a Hot Spring Episode",
+      "d": "2026-11-29",
+      "lbl": "November 29, 2026",
+      "lbl_short": "Nov 29, 2026",
+      "lbl_us": "11/29/2026",
+      "at": "rhusatatiam",
+      "f": "01-Sessions/Session%2010%20%E2%80%94%20We're%20Having%20a%20Hot%20Spring%20Episode.md",
+      "href": "/where-the-flowers-forget/session.html?n=10"
     }
   ]
 }
