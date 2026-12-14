@@ -17,7 +17,7 @@
 | **obsidian-5e-statblocks** | Library | Rendering monster/NPC statblocks | Obsidian plugin | ~2026-06-15 | Free | — |
 | **obsidian-local-rest-api** | Library | Local HTTP access into the vault | Obsidian plugin | ~2026-06-15 | Free | Paired with `mcp-tools` |
 | **mcp-tools** | MCP | Exposes the vault to Claude as MCP tools | Obsidian plugin | ~2026-06-15 | Free | Depends on `obsidian-local-rest-api` |
-| **AssemblyAI** | Service | mp3 → session transcript | api.assemblyai.com | 2026-10-10 | Paid | S07 transcript header reports model `universal-2` (was `3-5-pro`) |
+| **AssemblyAI** | Service | mp3 → session transcript | api.assemblyai.com | 2026-12-13 | Paid | S07 transcript header reports model `universal-2` (was `3-5-pro`) |
 | **WTFF Pipeline Watcher** | Task | Watches for new session audio and starts the transcribe→spellcheck→toast flow | Task Scheduler → `start-watcher-hidden.vbs` | ~2026-09-20 | Free | State: Running. ⚠️ 72h `ExecutionTimeLimit` was the cause of a past timeout |
 | **chokidar** | Library | Filesystem watching inside `wtff_pipeline_watch.js` | `Workflows/scripts` `chokidar@^5.0.0` | 2026-09-02 | Free | — |
 | **BurntToast** | Library | Windows toast notifications with Review/Approve buttons | PowerShell module, `wtff_notify.ps1` | ~2026-08-31 | Free | — |
@@ -30,7 +30,7 @@
 | **Python 3** | CLI | Ad-hoc correction scripts in `_pipeline/` | local install | ~2026-07-26 | Free | e.g. `S04/apply_corrections.py` |
 | **git** | CLI | Version control, handoff motion | `C:\Program Files\Git` | 2026-11-29 | Free | — |
 | **GitHub** | Service | Remote host for `TheLittlestAskew/wtff_vault` | github.com | 2026-09-21 | Free | — |
-| **Claude Code** | App | Transcription review, session notes, the WTFF map, handoffs | CLI / IDE extension | 2026-11-29 | Paid | Map went live 2026-09-01: 27 towns, 16×12 grid |
+| **Claude Code** | App | Transcription review, session notes, the WTFF map, handoffs | CLI / IDE extension | 2026-12-13 | Paid | Map went live 2026-09-01: 27 towns, 16×12 grid |
 | **septentrion-sync** | Skill | Feeds handoff state to the vault + SystemHorizon heartbeat | `~/.claude/skills/septentrion-sync` | 2026-09-02 | Free | In both `REPOS` and `TOOLS_REPOS` |
 | **/handoff** | Skill | Banking work, friction log | `~/.claude/skills/handoff` | 2026-11-29 | Free | — |
 | **/lithotripsy** | Skill | Pain-day work mode dial for pipeline sessions | `~/.claude/skills/lithotripsy` | 2026-11-29 | Free | — |
