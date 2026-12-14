@@ -10,6 +10,8 @@ sub_class:
 
 > **Status (S09, 11/15/2026): written out; no longer with Group K.** Evan is no longer in the campaign. Per Adam [00:05:33], Bebo and [[Nyx]] "told you all that they were leaving and that they had to go do something important" (off screen; the characters have already had that conversation). They may return later. Bebo's S07 bag of holding (the party bank) is not mentioned in S09; what happened to it is [Unknown/Ambiguous].
 
+> **S10 update (11/29/2026):** the bag question is answered. Adam: "Bebo. Did leave the bag of holding. Yes. There are. There's the gold and there's also the goggles of night in there," and "it did have a note from Bebo that we can read at their point in time." Aiph handed the bag to the party; [[Artie (Art) Veyr|Artie]] holds it. The note is unread.
+
 > **Name discrepancy (S01):** Bebo states the acronym **"Botanical *Engineering* Balance Operator"** in play; the roster reads **"Botanical *Energy* Balance Operator."** Both preserved — DM/player to settle.
 
 ## Description / Appearance
@@ -79,6 +81,7 @@ sub_class:
 | Used cooking grease (small wooden bowl) | Consumed (joints, snail, bag threads) | [[Session 07 — Omission of Truth]] |
 | Small light sphere that explodes with "healing dust" (gift from [[Derek]]) | Held | [[Session 06 — The Art of Staying Cool]] |
 | Pebble (thrown into the illusory hole and thrown back out) | Held | [[Session 04 — Four Blooms, Five Petals]] |
+| **Bag of holding** (party bank), with the party gold, the goggles of night and **a note from Bebo** | **Left for the party** when Bebo departed; now held by [[Artie (Art) Veyr\|Artie]] | [[Session 10 — We're Having a Hot Spring Episode]] |
 
 ## Bebo Battery Procedure
 [[Nyx]] transferred caretaking responsibilities for Bebo’s battery changes to [[Zarna Morganach|Zarna]] (primary) and [[Isla ‘Bruin’ Kaplan|Bruin]] (physical muscle) in [[Session 02 — It Follows Me, So I Followed It]]. Nyx gave Zarna her caretaker notebook with written instructions. The spare Heliolite supply is described as "not very large."
@@ -110,6 +113,7 @@ sub_class:
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 10 — We're Having a Hot Spring Episode]] | *(Absent; referenced.)* The party learns Bebo **left its bag of holding** with the gold, the goggles of night and a note to be read later; Artie holds it. Artie finds **Heliolite** mixed into the coal of [[The Verdant Blossom]] ("a rock that powered a former friend of yours"). Zarna asks Aiph whether they will replace Bebo (an interview, "group L or M"). |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | **Written out (off screen).** Before Group K boards [[The Verdant Blossom]], Bebo and [[Nyx]] leave on "urgent things to attend to" ("they had to go do something important"; Adam [00:05:33]). May return later. Not present in S09. |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. Floated grease against the dome (readied action; whether it was Bebo or Artie who prepared Grease is unclear, F8). Adam: Bebo "froze" "two sessions ago" (supports the S06 recap; F41). At the riverbank swore at Aiph, politely; pondered at length, then gave conditional agreement ("Why not both?"). Festival: top hat and cuffs; Nyx's "I would die for you"; **released [[Bloom]]** on a greenhouse tree with Nyx; met and danced near [[Sage]] ("Bebo believes Bebo was once specific"); goodbye to Nyx by sending stone ("will also live for Nyx"). |
 | [[Session 07 — Omission of Truth]] | Joint crossover at the [[Hearthread Hall]]; unfrozen. Checked its snail (Arcana nat 20); read Eliza's exit as abnormal (Insight 18). Objected to Aiph's request ("Omission of truth is still not truth"). Ordered used cooking grease; greased its joints. **Unveiled a knitted bag of holding**, adopted as the party bank (600 gold, the emerald). Began extracting the centipede eyeball's iris for goggles of night. Messaged [[Nyx]] by sending stone; Nyx named the snail **[[Bloom]]** and Bebo engraved a wood-chip tag. Showed Nyx dungeon spoils. Stayed at the table with Zarna and Nyx to the end. |
@@ -163,3 +167,4 @@ sub_class:
 - [[Bloom]]
 - [[Sage]]
 - [[Session 08 — There Is Another You]]
+- [[Session 10 — We're Having a Hot Spring Episode]]

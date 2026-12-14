@@ -16,6 +16,189 @@
 
 ---
 
+## Session 10 — We're Having a Hot Spring Episode (11/29/2026)
+
+_Regular WtFF session (Adam only; Lydia appears absent). "The attacker" is the unnamed Genasi from S09 (species per Adam only). Quotes copied verbatim from the session note's Quote Board, in order of occurrence; split-label lines are attributed by context as in the note._
+
+**The attacker ([[Adam]]) · [Important to Story]**
+> "well, I didn't mean to make such a mess. Anyway, toodles."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Funny]**
+> "I did tell you all that this is a dangerous job, didn't I?"
+
+**[[Tobias Wolfe\|Tobias]] · [Poignant]**
+> "pleasure to meet you. Pleasure to survive whatever this was. But those loud, loud idiots in the other car are my friends, and I need to go make sure that they're alive."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "this is my new friend, Emren. Emren, this is the idiots."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Funny]**
+> "I'm sure you're a lovely person, but this is personal. Or personal. Sorry, this is business. Business."
+
+**[[Artie (Art) Veyr\|Artie]] · [Funny]**
+> "Rude."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "There isn't anything that I am noticing missing. You're sure she pulled something out of the bag?"
+
+**[[Adam]] (DM) · [Important to Story]**
+> "It happened so fast that you didn't really get a glimpse of what it was. But she had a handful of something before she disappeared."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "He's also, I think, made of rock, which must mean he's tough."
+
+**[[Emren]] · [Banter]**
+> "No, I think right now, company is probably the safer bet."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "He's, like, twirling the edge of his mustache. He's the BBEG. He's the BBEG."
+
+**[[Zarna Morganach\|Zarna]] (Rachel; the last word falls on Seth's label) · [Serious]**
+> "So we can make the inference this was an extremely targeted" / "attack."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "It appears whatever sort of magic has this version of Eliza, whatever sort of magic brought her here has drained a lot from her."
+
+**[[Adam]] (DM) · [Poignant]**
+> "a rock that powered a former friend of yours."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "Hey, I'm a. I'm an orphan. Leave me alone."
+
+**[[Emren]] · [Banter]**
+> "Should you really be stealing from the train?"
+
+**[[Zarna Morganach\|Zarna]] · [Funny]**
+> "Don't. We can't have a klepto in the group. Well, we can't have two kleptos in the group."
+
+**[[Zarna Morganach\|Zarna]] · [Banter]**
+> "Leave the books. There will be other books we can get legally."
+
+**[[Tobias Wolfe\|Tobias]] · [Serious]**
+> "These are books that specifically deal with my magic type."
+
+**[[Adam]] (DM) · [Important to Story]**
+> "In the cover of all them is a stamp that says, from the library of the Verdant Blossom."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "Oh, okay, I'll do. I'll treat it like I treat the food."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "These two groups are already the most unique we've ever had in all the iterations from A to where we are now."
+
+**[[Adam]] (DM) / [[Aiphrumfite ‘Aiph‘\|Aiph]] · [DM Quip]**
+> "She pauses because she's about to say the word rails, and she goes. The rails. The. No, off. Off the. We're already on the road less traveled"
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Funny]**
+> "Mags would kill me if I just skipped all protocol, you know"
+
+**[[Adam]] (DM) · [DM Quip]**
+> "We're gonna have to look up new idioms. Okay, We. We cannot keep saying derail."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "I will flip another train every session."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "We're having a hot spring episode."
+
+**[[Emren]] & [[Tobias Wolfe\|Tobias]] · [Banter]**
+> "That was a lot of questions." / "That's just the tip of the iceberg."
+
+**Toddy · [Important to Story]**
+> "Welcome to the Scoria Baths here in Pyrostone Artemesia, known for its restorative properties. It is one gold piece per hour."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "Great thing to have when you're entering a place called the Burn."
+
+**[[Zarna Morganach\|Zarna]] · [Funny]**
+> "At least Tobias can't freeze me now."
+
+**[[Artie (Art) Veyr\|Artie]] · [Funny]**
+> "And Artie's gonna say, so I guess our plans have been overturned"
+
+**[[Emren]] · [Important to Story]**
+> "It's kind of hard to tell because of the fact that my eyes are kind of like gemstones."
+
+**[[Artie (Art) Veyr\|Artie]] (to [[Orin]]) · [Funny]**
+> "Fuck off."
+
+**[[Zarna Morganach\|Zarna]] · [Funny]**
+> "do I need to get, like, a pet or something? I feel like I'm kind of left out of the group here."
+
+**[[Emren]] · [Important to Story]**
+> "I'm really good with potions and herbs and plants."
+
+**[[Tobias Wolfe\|Tobias]] · [Poignant]**
+> "Isn't that. Isn't that the best part, though? Not knowing what's gonna happen next?"
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Banter]**
+> "I like this, like, idea that you and I have completely different feelings about life."
+
+**[[Emren]] · [Serious]**
+> "kind of prefer to know what's happening, and surprises aren't really my deal."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Poignant]**
+> "The train derailing could be the beginning of something amazing you don't even know is happening yet."
+
+**[[Artie (Art) Veyr\|Artie]] · [Funny]**
+> "It's like love the train. Just had attachment issues."
+
+**[[Tobias Wolfe\|Tobias]] · [Poignant]**
+> "My adrenaline spiked. It felt. I felt alive. It was exciting."
+
+**[[Zarna Morganach\|Zarna]] · [Funny]**
+> "He is. He is the train conductor of his own train wreck."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "Look at me. Look at me. I am the conductor now."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "You guys actually didn't ask for the name of the conductor and his name is Hans because I just did a word scramble with Hanks."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Serious]**
+> "She's got her reasons and it's the Uprooters. Like this kind of just comes with the territory."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "That could be why their relationship has hit a plateau"
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] & [[Tobias Wolfe\|Tobias]] · [Banter]**
+> "I can read." / "Expected. We didn't doubt that."
+
+**[[Emren]] · [Serious]**
+> "The last time I voluntarily went out of my comfort zone, it didn't really end great for me."
+
+**[[Emren]] · [Funny]**
+> "You guys are not making a compelling argument for me to want to hang out with you much longer"
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "Our team Grandma."
+
+**[[Adam]] (DM) · [Important to Story]**
+> "Artie, there is pretty well known magic that can like actually transform somebody into an elf."
+
+**[[Artie (Art) Veyr\|Artie]] & [[Zarna Morganach\|Zarna]] · [Funny]**
+> "Okay, I'm gonna keep that to myself." / "Good. Keep it to yourself."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "I'm just like handing people grenades and I'm like, if you want to use that, go."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Funny]**
+> "Still alive and literally nothing else."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "The Burn gets the. Gives the vibe that God hasn't created the map for it yet."
+
+**[[Tobias Wolfe\|Tobias]] · [Poignant]**
+> "I want to paint it."
+
+**[[Artie (Art) Veyr\|Artie]] · [Important to Story]**
+> "The most interesting stories often begin with an unexpected encounter. So why not see where this one leads?"
+
+**[[Emren]] · [Poignant]**
+> "I appreciate everyone's hospitality. I look to Tobias and I say, I appreciate the assistance you gave back at the train."
+
+---
+
 ## Session 09 — Hey, Guys, Derek's Okay (11/15/2026)
 
 _Regular WtFF session (Adam only). Old Eliza is Lydia's character (Eliza Duskbloom's ancestor); bartender Tobias is the Goliath NPC, not the PC. One line Adam may have voiced as Aiph is left on Adam (unconfirmed)._

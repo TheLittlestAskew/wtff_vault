@@ -11,7 +11,7 @@ sub_class:
 
 # Aiphrumfite "Aiph"
 
-> WtFF-side recruiter NPC for [[The Uprooters]]; voiced by [[Adam]] (the WtFF DM). This page **is** WtFF canon (unlike the crossover WtFR cards). Transcript STT variants "Am from Fright / Aeth / Eeth / Eighth / Ava / Eiff / 8th" all normalize to **Aiphrumfite / Aiph**.
+> WtFF-side recruiter NPC for [[The Uprooters]]; voiced by [[Adam]] (the WtFF DM). This page **is** WtFF canon (unlike the crossover WtFR cards). Transcript STT variants "Am from Fright / Aeth / Eeth / Eighth / Ava / Eiff / 8th" all normalize to **Aiphrumfite / Aiph**. **S10 adds Eve / Ave / Aeve** (and "Amadin," 55%), per the approved S10 spell-check.
 
 ## Description / Appearance
 - *(S01)* A chaotic, tinkering, alchemist-presenting figure who stumbles in carrying an overflowing duffel of oddments. Constantly tinkering and mixing as she talks.
@@ -20,6 +20,7 @@ sub_class:
 - *(S05)* Waited at the dungeon's surface in a **pull-out chair under a tent she conjured**, notepad and brush in hand, staring at the trapdoor.
 - *(S08)* At the festival: **"beautiful curly red hair flowing all the way down,"** a **deep green sequined dress with a long slit** [01:51:53]; an untouched drink; watching the dancers, "it looks like she wants to smile but just can't."
 - *(S08)* After the dome, **covered in Mags's blood** ("covered in my. In Mags's blood"); left to clean up.
+- *(S10)* A **"translucent film"** covers her eyes when she checks for invisible creatures.
 
 ## Backstory
 - *(S01)* Shares a long, fraught, intimate history with the WtFR recruiter [[Margaret “Mags” HoneyThatcher|Mags]] — they reference a past fight ("the last time we had a fight and someone convinced you otherwise") and claim together to "know the last hero to ever exist." Details [Unknown/Ambiguous].
@@ -50,11 +51,17 @@ sub_class:
 - *(S09)* **Goes completely silent, then needs a moment** when she sees old Eliza ("I need a moment"; walks into the engine room). Confides in Artie privately: "This whole process is like way more fucked than it normally is."
 - *(S09)* **Keeps going:** "I've already done a scan of the area. The Eliza we know is nowhere near here... whatever this is, is tied to her... So we continue with the mission. We'll figure it out." Then heads for a drink (a shot, then a pitcher).
 - *(S09)* Gently checks Bruin: "bruin, not very kind."
+- *(S10)* **Wry after the wreck:** "I did tell you all that this is a dangerous job, didn't I?"
+- *(S10)* **Business first:** sent Emren away from the debrief ("I'm sure you're a lovely person, but this is personal. Or personal. Sorry, this is business").
+- *(S10)* **Says nothing is missing** from her bag after the attacker reached in ("There isn't anything that I am noticing missing. You're sure she pulled something out of the bag?"); "that is another issue for another day."
+- *(S10)* **Bends rules but keeps an interview:** on replacing Bebo, "I don't see there being any problem that we bend the rules a little bit... I would need to conduct some sort of interview, at least. Mags would kill me if I just skipped all protocol." Almost says "rails" ("We're already on the road less traveled").
+- *(S10)* Takes charge of the walk ("conductor, why don't you lead the way? I will bring up the rear. Uprooters, I would appreciate if you all sort of formed a perimeter"); "needs a drink and she needs to contact Mags."
 
 ## Abilities & Class Features
 - *(S01)* Demonstrated magic: floated the brawling candidates Tessil Goldpetal & Pella Bramblewine apart and ejected them. Class/abilities otherwise [Unknown/Ambiguous].
 - *(S08)* Inside the dome: held Lute frozen (failed WIS save), **removed the knife and healed Mags's wound with green magic**; conjured a daisy or daffodil petal as a drink garnish. No spell named. Her Insight lost to Lute's nat 20.
 - *(S09)* Casts a **magical bubble of quiet** (silence) against the engine noise to talk privately with Artie; "already done a scan of the area" for Eliza. No spell named. Per the bartender, only "mistress Aiph" can stop the train (she stopped it at the platform).
+- *(S10)* **Heals with "a dark green magic"** (Artie, 15); **sees the invisible** through the "translucent film" ("There's nobody invisible in this area right now"); **monitors old Eliza magically.** No spell names given.
 
 ## Inventory / Loot
 | Item | Status | Session Acquired |
@@ -67,6 +74,9 @@ sub_class:
 | Ring ("in the center of the diamond is a blooming flower") | Given Away to [[Margaret “Mags” HoneyThatcher\|Mags]] | [[Session 08 — There Is Another You]] |
 | Items for Group K (to help them and to communicate with her) | Promised, not yet given | [[Session 08 — There Is Another You]] |
 | Notebook / book (writing in it on the lounge couch) | Carried | Seen [[Session 09 — Hey, Guys, Derek's Okay]] |
+| Her own bag of holding | Carried; the attacker reached in and took "a handful of something" (Bruin saw); Aiph says nothing is missing | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Map | Carried; used to find [[Pyre Stone]] | Seen [[Session 10 — We're Having a Hot Spring Episode]] |
+| Bebo's bag of holding (left with her for the party) | Given to the party; [[Artie (Art) Veyr\|Artie]] holds it | [[Session 10 — We're Having a Hot Spring Episode]] |
 
 > *Do not infer properties of Aiph's items beyond what was shown.*
 
@@ -87,10 +97,17 @@ sub_class:
 - **↔ Old Eliza (S09):** Her former companion of 100+ years ago, who does not remember her. Old Eliza healed Aiph (14) after the green beam and helped her up. See [[Eliza Duskbloom#Old Eliza (S09)|Old Eliza (S09)]].
 - **↔ [[Artie (Art) Veyr|Artie]] (S09):** Confided in him alone in the engine room ("you're pretty smart fellow").
 - **↔ [[Emren]] (S09):** Per the bartender, her name is "somebody you expected to question you recently" for Emren; they do not interact on screen.
+- **↔ Group K (S10):** "These two groups are already the most unique we've ever had in all the iterations from A to where we are now." The party discusses her honesty for the first time (Tobias: "Are we 100 sure that Aiph is being 100 truthful"; Bruin: "She's got her reasons"); player banter, not a finding.
+- **↔ [[Isla 'Bruin' Kaplan|Bruin]] (S10):** Bruin told her she saw the attacker take something; Aiph checked and asked "You're sure?"
+- **↔ [[Zarna Morganach|Zarna]] (S10):** Candid with her about replacing Bebo ("Mags and I haven't had a discussion quite yet about group L or M").
+- **↔ [[Emren]] (S10):** Excluded him from the debrief ("unfortunately you're not a part of this group"); he overheard her talk with Zarna anyway.
+- **↔ Old Eliza (S10):** Caught her when she tipped over; "whatever sort of magic brought her here has drained a lot from her"; keeps her in her room and monitors her magically.
+- **↔ [[Margaret “Mags” HoneyThatcher|Mags]] (S10):** Went to contact Mags from [[Pyre Stone]]. "Mags would kill me if I just skipped all protocol."
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 10 — We're Having a Hot Spring Episode]] | Down at the top of the session; the Genasi attacker reached into her bag and evaporated. Woke against the overturned booth, **healed Artie 15** with dark green magic, checked for invisible creatures (none). Sent Emren away; heard Zarna's description and Bruin's account; searched her bag to the shoulder: **"There isn't anything that I am noticing missing."** Chose the walk to [[Pyre Stone]] over camping; split the party to search the wreck; caught old Eliza and had Bruin carry her; gave Bebo's bag of holding to the party. Led the walk with [[Hans]]; told Zarna a Bebo replacement would need an interview. In Pyre Stone lodged the passengers at the Cindervale Inn, took old Eliza to her room to monitor her, and went for a drink and to contact Mags. |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]] with Group K for [[The Burn]]. Stopped the train at the platform (per the bartender). Recognized old Eliza ("eliza," "How are you here?"; "I haven't seen you in forever") and explained her to the party; "I need a moment." In the engine room, inside a silence bubble, told Artie her history with old Eliza and Mags. "I've already done a scan of the area. The Eliza we know is nowhere near here... So we continue with the mission." Drank in the bar car. In the attack, **a massive dark green beam hit her in the face and she fell**; old Eliza healed her for 14 and helped her up. Alive, in the wrecked bar car, as the session ends mid-combat. |
 | [[Session 08 — There Is Another You]] | Inside Mags's bramble dome with Mags and Lux: held Lute, removed the knife, healed Mags; "There is another you" (Mags to Lute); released Lute. Split the groups. At the riverbank: the "our business our business" agreement; Mags's expulsion threat disclosed; **the pivot to [[The Burn]]**, "the really only remaining dungeon that I know of, not created by either Mags nor I"; undecided whether she travels with them; items promised; the dragon heart left with the party ("We, all of us now are uprooters"). At the Festivus of Warmth: watched from the bar; conjured a petal garnish for Dolm's drink; parted from Mags ("we will always be one"), kissed her, and left her a ring. |
 | [[Session 07 — Omission of Truth]] | Back at the [[Hearthread Hall]], asked Group K not to tell Mags's group that something showed up in her dungeon and killed what she put there; declared them Uprooters. Waited at the bar watching the entrance, checking a wrist device. Argued with Mags in front of both groups ("We are not in control anymore"; Mags: "the whole house falls"); both referenced an unnamed "he" who is "getting stronger." Took Lute's weapons handover alongside Mags. Received and read the in-world letter "To Aiph, from Nana." **Witnessed Lux stab Mags** while holding Mags's hand. Session ends; Mags's condition unknown. |
@@ -102,6 +119,15 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Co-ran the [[The Uprooters]] interview gauntlet at the [[Hearthread Hall]]; ejected brawling candidates; revealed his history with Mags upstairs; selected the WtFF party as **Group K**. |
 
 ## Key Quotes
+> **[[Session 10 — We're Having a Hot Spring Episode]]**
+> "I did tell you all that this is a dangerous job, didn't I?"
+>
+> "There isn't anything that I am noticing missing. You're sure she pulled something out of the bag?"
+>
+> "These two groups are already the most unique we've ever had in all the iterations from A to where we are now."
+>
+> "Mags would kill me if I just skipped all protocol, you know"
+
 > **[[Session 09 — Hey, Guys, Derek's Okay]]**
 > "Well, so this is Eliza, who used to be a very, very good friend of mine who doesn't appear to remember that, which is very concerning."
 >
@@ -165,4 +191,6 @@ sub_class:
 - [[The Burn]]
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
+- [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Pyre Stone]]
 - [[The Verdant Blossom]]

@@ -8,6 +8,33 @@
 
 ---
 
+## Session 10 — We're Having a Hot Spring Episode (11/29/2026)
+
+> From the wreck of [[The Verdant Blossom]] to Pyre Stone (spelling unconfirmed). **Resolves the S09 open question:** [[BE-BO (Botanical Energy Balance Operator)|Bebo]] left the party its **bag of holding** (party bank) with the party gold, the **goggles of night** and **a note**; Aiph handed it over and **Artie holds it** ("for the sake of brevity," Adam). Will plans to fill in the D&D Beyond party inventory after the session. The S07 contents (600 gold, the emerald, scales) are not restated item by item. ⚠️ Seth says Tobias "kept the emerald and the sapphire" (F28), which conflicts with S07's emerald deposited in the bag; both preserved.
+
+| Character/Owner | Item/Artifact | State/Context |
+|---|---|---|
+| [[Artie (Art) Veyr\|Artie]] | Bebo's bag of holding (party bank) | **Changed hands.** Left by Bebo; given to the party by Aiph; Artie holds it. Held. Session 10. |
+| Party (bag of holding) | Party gold | Inside the bag; **5 gp drawn** for the Scoria Baths. Each player marks off their own gold (Adam). Stored. |
+| Party (bag of holding) | Goggles of night | Left by Bebo ("for night vision," Rachel); S07 "in progress." Stored. Session 10. |
+| Party (bag of holding) | Note from Bebo | NEW. To be read "at their point in time." Contents unknown. Stored. Session 10. |
+| [[Artie (Art) Veyr\|Artie]] (bag of holding) | 11 pieces of **Heliolite**, marked **impure** | NEW. From the coal car of the wreck; identified by Artie's Identify. Properties per Adam's "quick hit" only (full breakdown pending). Stored. Session 10. |
+| [[Tobias Wolfe\|Tobias]] | Healing potions (both) | Taken back from Artie's bag ("Both, baby"). Held. |
+| [[Tobias Wolfe\|Tobias]] | Second conductor's hat; a conductor's uniform | NEW. From the conductor's compartment. Hat worn in the hot spring. Held. Session 10. |
+| [[Tobias Wolfe\|Tobias]] | Five library books ("from the library of the Verdant Blossom") | NEW. On "my magic type"; Zarna held them briefly, all five returned; "checked out" with his Uprooter coin (no price inside). Held. Session 10. |
+| [[Tobias Wolfe\|Tobias]] | Uprooter coin | Used to "check out" the books. Held. |
+| [[Tobias Wolfe\|Tobias]] | Bottle of (Dwarven) fire whiskey | "I got at the last tavern"; shared in the spring, kept cold with frost. Partly consumed. |
+| [[Tobias Wolfe\|Tobias]] | The emerald and the sapphire | Player-stated (Seth, F28); conflicts with S07's emerald in the bag. Held (per Seth). |
+| [[Aiphrumfite ‘Aiph‘\|Aiph]] | Her own bag of holding | The attacker took "a handful of something" (Bruin saw); Aiph: "There isn't anything that I am noticing missing." Contents unknown. |
+| [[Aiphrumfite ‘Aiph‘\|Aiph]] | Map | Used to find Pyre Stone. Carried. |
+| Group K | Uprooter coins | Cover food, beverage and lodging at the Cindervale Inn only. Held. |
+| [[Emren]] | Backpack | Kept within reach at the spring. Pre-existing. |
+| Toddy | Big staff | Leaned against the Scoria Baths desk. NPC item. |
+
+> *Do not infer additional properties of these items beyond what was shown.*
+
+---
+
 ## Session 09 — Hey, Guys, Derek's Okay (11/15/2026)
 
 > Aboard [[The Verdant Blossom]] and in its wreck; no loot from the fight (combat unresolved). Earlier holdings are not re-listed. ⚠️ [[BE-BO (Botanical Energy Balance Operator)|Bebo]] left the party off screen; what happened to its **bag of holding (the party bank: 600 gold, the emerald, scales)** is not stated in S09 ([Unknown/Ambiguous]). Aiph's S08 promised items are not mentioned.

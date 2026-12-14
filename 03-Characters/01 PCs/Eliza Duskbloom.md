@@ -77,6 +77,7 @@ sub_class:
 **Appearance:**
 - *(S09)* Very old elf; **uses her staff to sit**; clothes "similar" to Eliza's, "She just doesn't have all the trinkets" (Lydia).
 - *(S09)* Smells "similar but distinctly different" from Eliza to Bruin (Adam: like pizza with "different toppings").
+- *(S10)* "Eliza's the smallest" of the party (Taylor). While unconscious her skin is **"very cold."**
 
 **Personality:**
 - *(S09)* Tart and unbothered: "child, stop moving me"; "honey, I. I don't know any of these people from Adam"; "I'm gonna say this one more time and hopefully it'll get through yalls brain. I have no idea who any of you people are."
@@ -85,6 +86,8 @@ sub_class:
 
 **S09 events:** Jumped onto the train at the last second ("I jumped on the train"). Dex saves 19 (derailment, success) and 20 (attacker's Con save, success). **Cure Wounds on Aiph for 14** and helped her up; **Spare the Dying on Zarna**; Insight 12 to see who else was struggling. Initiative 16. Lydia switched to physical dice when D&D Beyond failed [02:01:07]. Ends the session in the wrecked bar car.
 
+**S10 events (Lydia appears absent; old Eliza unconscious all session):** Found still "sitting there unconscious" in the flipped bar car, cold to the touch but breathing (Artie, Perception 17); tipped over when Artie nudged her and Aiph caught her. Aiph: "It appears whatever sort of magic has this version of Eliza, whatever sort of magic brought her here has drained a lot from her." Carried by [[Isla 'Bruin' Kaplan|Bruin]] to [[Pyre Stone]]; Aiph "will set her up in her in Aiph's room and monitor her magically." Adam kept the session short "without Eliza" so she would not miss things. ⚠️ Adam also said "Bruin and Eliza will see her at least go in the bag" as the attacker struck [00:04:55], though she is then found unconscious where she sat; both kept, not reconciled.
+
 **Inventory:** staff.
 
 **Relationships:** [[Aiphrumfite ‘Aiph‘|Aiph]] (former companion; does not remember her; healed her). [[Isla 'Bruin' Kaplan|Bruin]] (hostile sniff; the staff). [[Zarna Morganach|Zarna]] (steered by the arm; Spare the Dying). [[Margaret “Mags” HoneyThatcher|Mags]] (named by Aiph as a former best friend; no interaction).
@@ -92,6 +95,7 @@ sub_class:
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 10 — We're Having a Hot Spring Episode]] | **Still missing;** no news. *(Old Eliza, unconscious all session, was carried to [[Pyre Stone]] and is in Aiph's care; see the Old Eliza section.)* |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | **Missing.** Did not board [[The Verdant Blossom]]; her ancestor old Eliza boarded in her place. [[Orin]] found her guest-cabin room empty, a staff member turning the bed. Aiph: "The Eliza we know is nowhere near here... whatever this is, is tied to her." Artie wore her face (Disguise Self) briefly. See [[#Old Eliza (S09)]]. |
 | [[Session 08 — There Is Another You]] | *(Lydia back.)* Joint crossover in [[Rhusatatiam]]; no combat. Outside the dome with the party at the stab; went with Aiph to the riverbank and agreed (thumbs up) to keep "our business our business." Festival: green corset dress, hair down with her flowers; spotted a shy Air Genasi (Perception 16) and led the dance. Tearful goodbye with [[Lute]]. Whether her S07 exit upstairs was addressed is not stated. |
 | [[Session 07 — Omission of Truth]] | *(Player absent; DM-run briefly.)* At the start of the session at the Common Fire ([[Hearthread Hall]]), **bolted up and ran upstairs without a word.** Bebo (Insight 18): "It's very clear something happened." Cause [Unknown/Ambiguous]. Did not return in the session; Lute's search for her (Perception 8) found Tobias instead. |
@@ -103,6 +107,9 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Interviewed; both recruiters felt they knew her. Watched Lute’s inner-voice moment. Selected into the WtFF party (Group K). |
 
 ## Key Quotes
+> **[[Session 10 — We're Having a Hot Spring Episode]]** *(Aiph, of old Eliza)*
+> "It appears whatever sort of magic has this version of Eliza, whatever sort of magic brought her here has drained a lot from her." — *Important to story*
+
 > **[[Session 09 — Hey, Guys, Derek's Okay]]** *(old Eliza)*
 > "I'm Eliza." — *Funny*
 >
@@ -125,3 +132,4 @@ sub_class:
 - [[Lute]]
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
+- [[Session 10 — We're Having a Hot Spring Episode]]

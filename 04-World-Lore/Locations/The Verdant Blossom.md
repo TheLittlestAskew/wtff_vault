@@ -31,6 +31,11 @@ Cars named by [[Aiphrumfite 'Aiph'|Aiph]] during her walkthrough:
 - **Engine room** — "the end where the engine is"; loud and hot.
 - **Emergency brake** — pulled by Tobias at the platform; per the bartender only "mistress Aiph" can stop the train.
 
+*Added from [[Session 10 — We're Having a Hot Spring Episode|S10]] (searching the wreck):*
+- **Coal / boiler car** ("the extra cart") — ripped off the bar car but not overturned; engine intact, coal spilled. **Heliolite** is mixed into the coal: per Adam's "quick hit," mixed with coal it "vastly improves the speed" of fast trains like this one (full breakdown pending).
+- **[[Derek]]'s workshop car** — crates and a desk with papers; looks like a jeweler's shop. Found hastily emptied.
+- **Conductor's compartment** — at the front; small; a seat, a chair, a small table; door normally locked, found ajar. Spare uniforms and another conductor's hat behind the seat.
+- **Library books** — stamped inside the cover "from the library of the Verdant Blossom"; no price.
 DM art: `06-Media/Verdant_Blossom_Interior.png`.
 
 ## Inhabitants
@@ -38,6 +43,7 @@ DM art: `06-Media/Verdant_Blossom_Interior.png`.
 - **[[Derek]]** — manic tinkerer from [[The Bloom]]; train staff at the staff & storage workbench.
 - **Unnamed elderly human dining-car server.**
 - **[[Tobias (Goliath Bartender)|Tobias]]** *(S09)* — Goliath bartender; **died in the S09 derailment**.
+- **[[Hans]]** *(S10)* — the conductor (named by Adam at the hot spring; first-seen). Survived; led the passengers to [[Pyre Stone]].
 
 ## History
 [Unknown/Ambiguous — first appearance this session.]
@@ -45,9 +51,12 @@ DM art: `06-Media/Verdant_Blossom_Interior.png`.
 ## Current State (S09)
 **Wrecked.** Attacked and derailed about midday on the way from [[Rhusatatiam]] to [[The Burn]]: the parlor car "flips over three times and lands on the ground"; the bar car "slides over" onto its side. The two cars lie ~50 m apart (Adam; Seth said "50ft"). Most passengers are dead. [[Derek]] is alive at the back of the train.
 
+**S10 update:** most of the train is still on the rails; one car "slightly off"; the bar car on its side; the library car upright "just off the track." The damage "was mostly centered on that main car that Aiph was in" (Zarna infers a targeted attack). About 13 survivors, with [[Hans]], walked the tracks to [[Pyre Stone]]. The train will be repaired or replaced; Group K waits in Pyre Stone to continue to [[The Burn]].
+
 ## Events
 | Session | Event |
 |---|---|
+| [[Session 10 — We're Having a Hot Spring Episode]] | The wreck searched: Heliolite in the coal (Artie takes 11 impure pieces); [[Derek]]'s workshop car emptied; Tobias takes a spare conductor's hat, a uniform and five library books. Conductor [[Hans]] gathers the survivors and leads them to [[Pyre Stone]]. |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Group K (with [[Aiphrumfite ‘Aiph‘\|Aiph]]) boards at the [[Rhusatatiam]] platform for [[The Burn]], "the fifth day of Ven." Old Eliza jumps on at the last second; **Tobias pulls the emergency brake** (Zarna and one other fall prone). Engine room: Aiph's silence bubble; Artie's Disguise Self. Parlor car: Tobias and [[Emren]] meet over books. Bar car: Irish coffee, mead, old Eliza. **The train is attacked and derails**; a dark green beam strikes Aiph through a window; a blue attacker crawls into the bar car. Bartender Tobias and most passengers die. Session ends mid-combat in the wreck. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; the recap says only "the train"; identified as this train from S03, flagged.)* Overnight ride back toward [[Rhusatatiam]]. Bruin rested; Artie led Bebo and Zarna to the **staff car** to meet [[Derek]] again (gifts of explosives; Zarna's "Explosive Field-Testers" offer); Eliza journaled in the **"Observatory car"** (recap's word; presumably the observation car, not asserted); Tobias confided in Aiph; Artie found a fairy-tale book about the dungeon dragon and tried Identify on its heart; Aiph and Mags exchanged messages. Group K's train got a head start on Group J's. |
 | [[Session 03 — Raise a Glass to Provisional Trust]] | Group K rode the train from [[Rhusatatiam]] to [[Sunroute Crossing|Sunroot Crossing]]. [[Aiphrumfite 'Aiph'|Aiph]] handed out six Uprooter tokens and granted ~2 hours of free time; the party split into pods across the cars (dining, conservatory, staff, lounge). Bruin & Aiph had the "scent / shifting" conversation in the lounge; the party met [[Constance]] and [[Derek]]. |
@@ -55,6 +64,7 @@ DM art: `06-Media/Verdant_Blossom_Interior.png`.
 ## Connections
 - Route: [[Rhusatatiam]] ↔ [[Sunroute Crossing|Sunroot Crossing]] (cf. [[The Petal Line]]).
 - *(S09)* Route: [[Rhusatatiam]] → [[The Burn]] (derailed en route).
+- *(S10)* The nearest stop ahead: [[Pyre Stone]], a few hours' walk up the tracks.
 
 ## Related
 - [[Campaign Dashboard]]

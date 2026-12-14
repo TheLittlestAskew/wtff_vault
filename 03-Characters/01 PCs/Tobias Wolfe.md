@@ -19,6 +19,8 @@ sub_class: Frost Sorcery
 - *(S05)* **Left-handed** [00:11:02].
 - *(S08)* Festival clothes **"his friend's parents bought him"** [01:39:29]; a **marigold crown** [02:46:54].
 - *(S09)* **His breath shows like cold air** every time he breathes; still wears the **sapphire pendant** [01:42:02]–[01:42:38].
+- *(S10)* Adam: "wildly hot" ("this, like, shirtless hot guy in the spring with a cap on"); the image Seth shared shows "a crap ton of tattoos" (Rachel).
+- *(S10)* **Now wears the conductor's hat** (a spare from the conductor's compartment of [[The Verdant Blossom]]), in the hot spring too.
 
 ## Backstory
 - *(S01)* His **village thought him strange**; he never felt the communal belonging others did — a self-described outsider / **"odd duck."**
@@ -50,6 +52,10 @@ sub_class: Frost Sorcery
 - *(S08, Seth OOC)* Created as "an outsider in a place that only like values" (cut off [01:15:37]; nothing inferred).
 - *(S09)* **"He's never been outside of his tiny town"** before (Seth, explaining his panic at the platform) [00:11:23].
 - *(S09, player-stated, Seth OOC after play [02:58:52]–[02:59:41])* Tobias **is gay**. Seth also described an earlier, unrecorded in-character talk with [[Aiphrumfite ‘Aiph‘|Aiph]] about "very complicated feelings for my best friend," with "oddly romantic sketches." *Player statement; not played on screen. Who the best friend is is not stated.*
+- *(S10)* "grew up in a very small town... This is his first time out" (Seth, at the spring).
+- *(S10)* "The old man who taught me to be a jeweler" (name garbled in the transcript, F16); [[Derek]]'s emptied workshop car reminded him of that workshop.
+- *(S10)* "You definitely sound like Roan and Clara. They didn't like surprises" ("Roan" ≤50% first-seen; no link to WtFR's Rowan asserted).
+- *(S10)* "I have a friend who wants to be an apothecary."
 
 ## Personality
 - *(S01)* **Naive, gentle**; an artist who wants to "see it all… live it all" and to **"find home."**
@@ -87,6 +93,14 @@ sub_class: Frost Sorcery
 - *(S09)* **Studies so he can talk with his friends** ("My friend in there is an archaeologist and the other guy is a wizard"); "I'm not like Artie. I didn't go to school for magic. It just kind of happened."
 - *(S09)* **Panics on a bad roll:** pulled the train's emergency brake when an old woman boarded in Eliza's place.
 - *(S09)* "I have a nasty habit of surviving things I shouldn't survive."
+- *(S10)* **"Hey, I'm a. I'm an orphan. Leave me alone."** (searching the train for "Anything valuable").
+- *(S10)* **Takes things and treats the Uprooter coin as payment:** took both healing potions back from Artie ("Both, baby"), the spare hat and a uniform, and five library books; "I'll treat it like I treat the food," setting his coin down for each book.
+- *(S10)* **Wants books on "my magic type."**
+- *(S10)* Seth: "attractive. He just doesn't know he's attractive."
+- *(S10)* **"felt alive" in the derailment:** "My adrenaline spiked. It felt. I felt alive. It was exciting." Loves not knowing what comes next.
+- *(S10)* **Frosts the whiskey bottle** each time it comes back to him ("Don't want hot whiskey"); Seth called it "cryomancy" (no spell name confirmed, F22).
+- *(S10)* **"I want to paint it"** (the Burn's capital, read aloud from the vault page).
+- *(S10)* **Openly questions Aiph:** "Are we 100 sure that Aiph is being 100 truthful with us about things?" (player-voiced banter at the spring; not a finding).
 
 ## Inventory / Loot
 | Item | Status | Session Acquired |
@@ -120,6 +134,12 @@ sub_class: Frost Sorcery
 | A book about the magic of the elements (history of how elemental magic began) | Held (taken from the [[The Verdant Blossom]] parlor car) | [[Session 09 — Hey, Guys, Derek's Okay]] |
 | **The Age of Harmony** (book "about the beginning of the age in which you live currently"; title ≤55% first-seen) | Held (parlor car) | [[Session 09 — Hey, Guys, Derek's Okay]] |
 | Books gathered in the wreck ("art books, history books, magic books"; titles [Unknown/Ambiguous], to be messaged to Adam) | Held | [[Session 09 — Hey, Guys, Derek's Okay]] |
+| Healing potions (both; taken back from Artie's bag) | Held | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Second conductor's hat and a conductor's uniform (from the conductor's compartment) | Hat worn; uniform held | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Five library books on "my magic type," stamped "from the library of the Verdant Blossom" ("checked out" with his Uprooter coin; all five returned to him by Zarna) | Held | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Bottle of Dwarven fire whiskey ("I got at the last tavern") | Shared at the hot spring; partly drunk | [[Session 10 — We're Having a Hot Spring Episode]] |
+| The emerald and the sapphire (Seth: "kept the emerald and the sapphire because he likes shiny things"; ⚠️ conflicts with S07's emerald deposited in Bebo's bag, F28) | Held (player-stated) | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Condition: exhaustion −1 and a long rest's benefit; no sleep needed for 8 hours (Scoria Baths d12 of 10) | Condition | [[Session 10 — We're Having a Hot Spring Episode]] |
 
 ## Relationships
 - **↔ [[Nero]]:** his white-fox companion, who fetched him food during the mingling. Nero served as perimeter lookout outside the tavern (S02); detected Lute approaching at Perception 17.
@@ -159,10 +179,16 @@ sub_class: Frost Sorcery
 - **↔ [[Tobias (Goliath Bartender)|Bartender Tobias]] (S09):** The Goliath bartender remembered him ("You are the one with the coin. You survived"), shared his name, and twice called him "Uprooter." Tobias: "Tobias, you take the space you deserve, my friend." The bartender died in the derailment.
 - **↔ [[Zarna Morganach|Zarna]] (S09):** To Emren: "an owlbear in a china shop. But, like, she's honestly really, really nice"; "she usually stands between me and whatever's attacking me." He believes she "grew up on the road... with a traveling antiquities kind of show" (hedged: "I'm not 100. Sure.").
 - **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S09):** Read (Insight 19) that Aiph "very clearly recognizes" old Eliza and is stunned, not alarmed.
+- **↔ [[Emren]] (S10):** "pleasure to meet you. Pleasure to survive whatever this was"; introduced him to the party ("this is my new friend, Emren. Emren, this is the idiots") and to Aiph ("He's a good guy"); invited him everywhere and peppered him with questions ("That's just the tip of the iceberg"); promised to "respect your privacy." Emren thanked him for "the assistance you gave back at the train."
+- **↔ [[Zarna Morganach|Zarna]] (S10):** She called him a klepto and held the books until he "paid"; his Insight read her as "genuine." "She's our big lady. Tobias loves her." Zarna: "He is the train conductor of his own train wreck."
+- **↔ [[Artie (Art) Veyr|Artie]] (S10):** Apologized to the unconscious Artie and took the potions back; jabbed him as "the guy who knew the woman who stabbed Mags before the rest of us did" (Will: "that's not how it happened"); at the end, **tipped his hat and shook Artie's hand** when Emren didn't.
+- **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S10):** Recapped the theft ("she stole something from Aiph and just was like see y' all later") and asked whether Aiph is "100 truthful"; "Aiph is in love with Mags. So I'm assuming they're communicating constantly" (banter).
+- **↔ [[Hans]] (S10):** Wears the conductor's spare hat: "Look at me. Look at me. I am the conductor now."
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 10 — We're Having a Hot Spring Episode]] | Out of the library car with Emren under Pass without Trace (Stealth 35). Took both healing potions back from the unconscious Artie. Introduced Emren to the party and Aiph. Cast Dancing Lights down the train; spotted the survivors and the conductor (Perception 19). Searched the front of the train: [[Derek]]'s workshop car emptied (Investigation 22, natural 20); the conductor's compartment (20): **took a spare hat and a uniform**. Insight 24 on Zarna over the **five library books**, which he "checked out" with his Uprooter coin. Walked to [[Pyre Stone]]. At the Scoria Baths: d12 of 10 (exhaustion −1, long rest), Nature 18; wore the hat in the water, shared his fire whiskey (frosting the bottle), asked about Emren, Aiph and the Burn (his first time out); tipped his hat and **shook Artie's hand**. A DDB-only "dex" check of 20 has no matching moment on air (F30). |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]] for [[The Burn]]. **Panicked on a roll of 1 and pulled the emergency brake** when an old woman boarded in Eliza's place. Insight 19 on Aiph and old Eliza ("Too early in the morning for growling"). Breakfast with the Goliath bartender, also named Tobias, who called him "Uprooter." In the parlor car found a book on elemental magic (Investigation 22) and **the Age of Harmony** (14); met [[Emren]] (the pink-grass bookmark; names exchanged). Failed the derailment Dex save (9) for 15 bludgeoning ("I'm almost dead"); the parlor car flipped three times. Round 1: lost control on an 11 (a rail and a table froze, "And that's it"), put [[Nero]] on his head, found the exit, **drank his healing potion**. Round 2: gathered books (Investigation 19). Ends ~50 m from the rest of the party, with Emren. |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. At the stab, gripped the bar and kept from freezing the whole tavern; failed CON save (8): **his lower legs froze in place** and a catapulted table flew over his head. Sent [[Nero]] behind the bar. Perception 22: Auriron's prayer is a Primordial dialect he can't place. Vetoed fire in the tavern. Zarna chipped him free. At the riverbank: "Are all relationships that traumatic?"; read Mags as assessing them (Aiph agreed); agreed to keep "our business our business." Festival clothes, marigold crown; slow-danced with [[Lute]] and talked about the parts of themselves they can't control; painted matching wrist symbols and gave her a flower from his crown. |
 | [[Session 07 — Omission of Truth]] | Joint crossover at the [[Hearthread Hall]]. Recapped the dungeon ("The dragon killed what she put in and then the creepy crawler killed the dragon"); pledged to keep Aiph's secret. Ordered a round; fire whiskey (Insight 15 on the dwarf's grease reaction); hands went cold mid-drink (CON 19). Apologized to Bebo again. Put the emerald in Bebo's bag, kept the sapphire; claimed the dragon heart ("That is mine"; ~80%, F66). Reunited with [[Lute]]; received her drawing via Artie. Read the Aiph/Mags argument as heated (Insight 24). Introduced himself to [[Nyx]], left a sketch for Lute with her, and went into [[Rhusatatiam]] to sell his art, [[Nero]] jumping onto him. |
@@ -174,6 +200,19 @@ sub_class: Frost Sorcery
 | [[Session 01 — Winds in the East]] | Interviewed; tracked down food (Nero fetched a bowl) and sketched the room. The WtFF party’s strongest perceiver — and the **only** WtFF PC to read the charged look between the recruiters at the split. Selected into Group K. |
 
 ## Key Quotes
+> **[[Session 10 — We're Having a Hot Spring Episode]]**
+> "pleasure to meet you. Pleasure to survive whatever this was. But those loud, loud idiots in the other car are my friends, and I need to go make sure that they're alive." — *Poignant*
+>
+> "this is my new friend, Emren. Emren, this is the idiots." — *Funny*
+>
+> "Hey, I'm a. I'm an orphan. Leave me alone." — *Funny*
+>
+> "Isn't that. Isn't that the best part, though? Not knowing what's gonna happen next?" — *Poignant*
+>
+> "Look at me. Look at me. I am the conductor now." — *Funny*
+>
+> "I want to paint it." — *Poignant*
+
 > **[[Session 09 — Hey, Guys, Derek's Okay]]**
 > "Yeah, I have a nasty habit of surviving things I shouldn't survive." — *Poignant*
 >
@@ -233,4 +272,7 @@ sub_class: Frost Sorcery
 - [[Nero]]
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
+- [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Pyre Stone]]
+- [[Hans]]
 - [[Emren]]

@@ -32,8 +32,13 @@
 | Old Eliza | Spare the Dying | Cantrip | [[Session 09 — Hey, Guys, Derek's Okay]] | Round 2, on the downed [[Zarna Morganach\|Zarna]]. Adam's homebrew for that state is in [[House Rules & Rulings]]. |
 | [[Artie (Art) Veyr\|Artie]] | Message | Cantrip | [[Session 09 — Hey, Guys, Derek's Okay]] | Round 2, at 1 HP after a natural 20 death save, to [[Derek]] at the back of the train; Derek replied "what the is happening?" ("Derek's okay"). |
 | [[Zarna Morganach\|Zarna]] | Cure Wounds (2d8+2) | 1st level | [[Session 09 — Hey, Guys, Derek's Okay]] | Round 2, on herself after rising at 1 HP: **15** ("16 total") [02:33:12]. |
+| [[Emren]] | Pass without Trace | 2nd level | [[Session 10 — We're Having a Hot Spring Episode]] | On himself and [[Tobias Wolfe\|Tobias]] to leave the library car unseen (+10 Stealth: 35 and 18); "An hour with concentration" (Justin). Still up for the walk (Stealth 20). |
+| [[Tobias Wolfe\|Tobias]] | Dancing Lights | Cantrip | [[Session 10 — We're Having a Hot Spring Episode]] | "those four little bird lights," walking down the wrecked train. |
+| [[Artie (Art) Veyr\|Artie]] | Identify | 1st level | [[Session 10 — We're Having a Hot Spring Episode]] | On the glowing rock in the coal car: **Heliolite**, "a rock that powered a former friend of yours." |
 
 ---
+
+> **S10 ([[Session 10 — We're Having a Hot Spring Episode]]):** three named spells (above). Not logged as named spells: [[Aiphrumfite ‘Aiph‘|Aiph]]'s heal of Artie for 15 with "a dark green magic" and the "translucent film" over her eyes that shows "There's nobody invisible in this area right now" (no spell named); her magical monitoring of old Eliza; Tobias frosting the whiskey bottle (Seth: "cryomancy," not a 5e spell name; left verbatim, F22); the attacker "evaporates into the air" (no spell named). The Scoria Baths' d12 effects are a location effect (see [[House Rules & Rulings]]).
 
 > **S09 ([[Session 09 — Hey, Guys, Derek's Okay]]):** five named spells (above). Not logged as named spells: Zarna's **Lay on Hands** for 3 on Artie (a class feature); [[Aiphrumfite ‘Aiph‘|Aiph]]'s **magical bubble of quiet** in the engine room (no spell named) and her "scan of the area"; Tobias's frost freezing a rail and a table on an 11 (loss of control, not a cast); the **dark green beam** that struck Aiph and the attacker's **ice-like blast** (enemy effects, no spell named; the beam is not tied to the attacker by Adam). Adam ruled Identify cannot target a person (see [[House Rules & Rulings]]).
 

@@ -6,17 +6,17 @@
 | Speaker | Campaign Total | Most Common |
 |---|---|---|
 | [[Aiphrumfite ‘Aiph’\|Aiph]] / [[Adam]] (IC) | Several (S01) + 6 (S05) + 1 (S08) + 3 (S09) | fuck / fucking / God |
-| [[Adam]] (OOC) | Several (S01) + 3 (S02 062826) + 2 (S04) + 1 (S05) + 4 (S07) + 1 (S08) + 17 (S09; mixed DM narration / OOC) | fuck / shit / gosh / hell / God |
+| [[Adam]] (OOC) | Several (S01) + 3 (S02 062826) + 2 (S04) + 1 (S05) + 4 (S07) + 1 (S08) + 17 (S09; mixed DM narration / OOC) + 2 (S10; narration / label) | fuck / shit / gosh / hell / God |
 | [[Adam]] (DM — roleplay / narrator) | 2 (S02 pre-campaign) | fucked up / the fuck |
 | [[Margaret “Mags” HoneyThatcher\|Mags]] (IC) | 3 (1 S01 + 2 S02 062826) + 1 (S08) | fucking / shitless / fuck / pissed |
 | [[Alec]] (DM, OOC) | 1 (S02 062826) | shit |
-| [[Artie (Art) Veyr\|Artie]] / Will (OOC) | 2 (1 S01 + 1 S02 062826) + 4 (S05; 1 IC) + 3 (S09) | fuck / God |
-| [[Tobias Wolfe\|Tobias]] / Seth (OOC) | 1 (S02 062826) + 3 (S04) + 20 (S05; mixed IC/OOC) + 2 (S07) + 7 (S08) + 14 (S09; mixed IC/OOC) | God / fuck / hell / Jesus |
+| [[Artie (Art) Veyr\|Artie]] / Will (OOC) | 2 (1 S01 + 1 S02 062826) + 4 (S05; 1 IC) + 3 (S09) + 2 (S10; 1 IC) | fuck / God |
+| [[Tobias Wolfe\|Tobias]] / Seth (OOC) | 1 (S02 062826) + 3 (S04) + 20 (S05; mixed IC/OOC) + 2 (S07) + 7 (S08) + 14 (S09; mixed IC/OOC) + 3 (S10; mixed IC/OOC) | God / fuck / hell / Jesus |
 | [[Tobias Wolfe\|Tobias]] (IC) | 1 (S02 062826) + 1 (S07) | ass |
 | Aldin Forgehill (NPC, S01) | 1 (S01) | fucking |
-| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] (OOC / table) | 4 (S03) + 8 (S04; 2 of them IC) + 4 (S05) + 2 (S07) + 5 (S08) + 9 (S09) | God / damn / shit / hell |
+| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] (OOC / table) | 4 (S03) + 8 (S04; 2 of them IC) + 4 (S05) + 2 (S07) + 5 (S08) + 9 (S09) + 4 (S10) | God / damn / shit / hell |
 | [[Adam]] (DM — roleplay / narrator) | 2 (S02 pre-campaign) + 3 (S03) + 2 (S04) + 4 (S05) | God / heck / "smart asses" |
-| Rachel / [[Zarna Morganach\|Zarna]] (OOC / table) | 6 (S04) + 16 (S05; mixed IC/OOC) + 6 (S07) + 6 (S08) + 8 (S09) | shit / hell / God / damn |
+| Rachel / [[Zarna Morganach\|Zarna]] (OOC / table) | 6 (S04) + 16 (S05; mixed IC/OOC) + 6 (S07) + 6 (S08) + 8 (S09) + 4 (S10) | shit / hell / God / damn |
 | Justin / [[Emren]] (table) | 2 (S09) | hell / God |
 | Lydia / old Eliza (OOC) | 1 (S09) | God |
 | Evan / [[BE-BO (Botanical Energy Balance Operator)\|Bebo]] (table) | 2 (S05) + 2 (S08) | Lord / damn / BS |
@@ -31,6 +31,30 @@ _Counts marked “Several” are not exactly enumerable from the transcript; tot
 **Per-session header format:** `## Session [##] — [Title] ([MM/DD/YYYY])`
 
 **Per-session columns:** Speaker · Curse Word · Frequency · Context
+
+---
+
+## Session 10 — We're Having a Hot Spring Episode (11/29/2026)
+
+_Regular WtFF session (Adam only; Lydia appears absent, so no row for her). Counts cover the whole recording (no profanity falls in the omitted personal passages). Split-label words are listed under the label they fall on. Copied from the session note's Profanity Record._
+
+| Speaker | Curse Word | Frequency | Context |
+|---|---|---|---|
+| Will / [[Artie (Art) Veyr\|Artie]] | "fucking" / "fuck" | 2 | "I fucking died three times here"; "Fuck off." (to [[Orin]], IC). |
+| Rachel / [[Zarna Morganach\|Zarna]] | "shit" | 1 | "Zarna didn't see shit." |
+| Rachel / [[Zarna Morganach\|Zarna]] | "clusterfuck" | 1 | "the pardon my French clusterfuck that has been since the beginning." |
+| Rachel / [[Zarna Morganach\|Zarna]] | "crap" | 1 | "a crap ton of tattoos" (Tobias's art). |
+| Rachel / [[Zarna Morganach\|Zarna]] | "God" | 1 | "Oh, my God. The freaking Constitution." |
+| Seth / [[Tobias Wolfe\|Tobias]] | "shits" | 1 | "for shits and giggles." |
+| Seth / [[Tobias Wolfe\|Tobias]] | "hell" | 1 | "check out the hell out of it." |
+| Seth / [[Tobias Wolfe\|Tobias]] | "ass" | 1 | "kick Artie's ass." |
+| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] | "God" ("Oh, my God" / "Oh, God" / "Oh God") | 4 | Reactions (one at [00:04:34] is on Taylor's label mid-sentence of Rachel's). |
+| [[Adam]] (DM) | "ass" | 1 | "Artie's standing up buck ass naked." |
+| [[Adam]] (DM) label | "God" | 1 | "Oh my God. Amazing Polar Express nod." (likely another speaker on Adam's label). |
+
+_Not counted: Adam's "God hasn't created the map for it yet" [02:11:14] (descriptive, not an exclamation)._
+
+**Session 10 total:** 15.
 
 ---
 

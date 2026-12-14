@@ -17,6 +17,7 @@ sub_class:
 - *(S04)* **"A giant half orc," not stealthy;** fights with a **maul ("a giant hammer")**.
 - *(S08)* For the festival: **a skirt thrown over her normal outfit**; hair **usually in a ponytail, now down with a couple of braids** [01:38:42]; "**a very tall person**" [02:47:45].
 - *(S09)* "a very, very tall female, half orc... a large hammer and a small sword in her hip... the glasses that she's wearing" (Rachel, describing her for Justin) [00:58:51]; **so tall she hits her head on the railing above the window** of the train.
+- *(S10)* **The tallest of the party,** "close to 7ft" (Rachel).
 
 ## Backstory
 - *(S01)* Only learned of [[The Uprooters]] **that morning, from a flyer**.
@@ -26,6 +27,7 @@ sub_class:
 - *(S05)* Has a **mentor she "still kind of work[s] for"**; **a traveling museum** that goes from place to place was her home; she traveled as a young adult; she **focuses on old weaponry** [01:55:20]–[01:56:41].
 - *(S05)* Has met a few others who study the era of Heroes, none notable (Adam) [01:56:41]. Adam calls her "a glorified museum curator" [02:17:19].
 - *(S09, Tobias's belief only)* [[Tobias Wolfe|Tobias]] believes she "grew up on the road... with a traveling antiquities kind of show," hedged ("I'm not 100. Sure.") [01:47:22]. *Not confirmed by Zarna; cf. the S05 traveling museum.*
+- *(S10)* **Has been to [[The Burn]]:** "Zarna has been to the Burn. Yes, a couple times" (Adam).
 
 ## Personality
 - *(S01)* **Studious, curious, principled** — frames good and evil around the question of whether doing evil to do good can really be good.
@@ -49,6 +51,10 @@ sub_class:
 - *(S09)* **Carries her people:** threw the downed Artie over her shoulder in a firefighter carry ("I got you, buddy").
 - *(S09)* **Reads the odds plainly:** the attacker is "something that the full party could kill if it was the full party." / "But it is not the full party."
 - *(S09)* Tobias calls her "an owlbear in a china shop. But, like, she's honestly really, really nice."
+- *(S10)* **Insists on paying:** "We can't have a klepto in the group. Well, we can't have two kleptos in the group"; "Leave the books. There will be other books we can get legally." Held Tobias's books until he "paid" with his coin.
+- *(S10)* **Drags Emren to the hot spring by the hand.**
+- *(S10)* **Wants a pet:** "do I need to get, like, a pet or something? I feel like I'm kind of left out of the group here."
+- *(S10)* **Reads the scene:** infers "an extremely targeted attack" from the damage centered on Aiph's car; asks Aiph directly about replacing Bebo.
 
 ## Abilities & Class Features
 - *(S04)* **Languages:** Common and Orc.
@@ -71,6 +77,8 @@ sub_class:
 | Healing potion (lifted from Artie by [[Tobias Wolfe\|Tobias]] and given to her) | Held (pocketed, not drunk) | [[Session 04 — Four Blooms, Five Petals]] |
 | Mug of mead (festival) | Consumed (assumed; flagged) | [[Session 08 — There Is Another You]] |
 | Large hammer, small sword (at her hip), glasses | Equipped (re-described) | Seen [[Session 09 — Hey, Guys, Derek's Okay]] |
+| Condition: resistance to cold damage for 24 hours (Scoria Baths d12 of 6; d4 of 2, first read as lightning) | Condition | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Healing potion (from Tobias, row above) | Back with [[Tobias Wolfe\|Tobias]] (Tobias: "I gave Zarna my health potion and then I gave it back. So I'm taking them") | [[Session 10 — We're Having a Hot Spring Episode]] |
 
 ## Relationships
 - **↔ [[Nyx]]:** tried (and failed) to identify the symbol on Nyx’s chest during the interviews (S01); *(S02)* succeeded at Religion nat 20/21 — saw deity of justice illumination; accepted Bebo caretaker notebook from Nyx.
@@ -96,10 +104,15 @@ sub_class:
 - **↔ [[Artie (Art) Veyr|Artie]] (S09):** Carried him out of death (Athletics 23, Lay on Hands 3); he tried to return the favor and couldn't (Athletics 5), ending half on top of him.
 - **↔ Old Eliza (S09):** Steered her to the booth by the arm; old Eliza: "child, stop moving me." Old Eliza later cast Spare the Dying on her. See [[Eliza Duskbloom#Old Eliza (S09)|Old Eliza (S09)]].
 - **↔ [[Emren]] (S09):** Squeezed into his booth; he called her "pushy for an archaeologist" (to Tobias).
+- **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S10):** At the rear of the walk asked whether they would replace Bebo; Aiph was candid (an interview; "Mags would kill me if I just skipped all protocol"). At the spring: "I would hope by this point she would tell us if something was going wrong."
+- **↔ [[Tobias Wolfe|Tobias]] (S10):** The books standoff (her Insight 17: all five handed over); "He is the train conductor of his own train wreck."
+- **↔ [[Emren]] (S10):** Pulled him into the spring by the hand ("resigned acceptance").
+- **↔ [[Hans]] (S10):** First to reach the conductor among the survivors; Hans named them "The Uprooters."
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 10 — We're Having a Hot Spring Episode]] | Natural 1 on Perception as the attacker reached into Aiph's bag (saw nothing); rolled privately to describe the attacker ("She was a water Genasi... a vest... a belt across her chest, a white blouse," player-stated). Went down the train with Tobias and Emren (Perception 7); found conductor [[Hans]] and inferred a targeted attack. Took and returned Tobias's five library books (Insight 17). Rolled the travel d20 (2) and d6 (1). On the walk asked Aiph about replacing Bebo. Dragged Emren to the Scoria Baths; d12 of 6 (cold resistance, 24 h), Nature 14; asked whether she needs a pet. |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]. Fell prone at the emergency stop (Dex 5, 1 bludgeoning). Ordered mead; dragged old Eliza into [[Emren]]'s booth. Failed the derailment Dex save (13, advantage) for 15. Round 1: **lifted Artie (Athletics 23) and used Lay on Hands for 3**. Round 2: failed a Dex save (15, 2 bludgeoning) and the attacker's Con save (13) and dropped; stabilized by old Eliza's Spare the Dying; rose on her half-orc feature, **Cure Wounds on herself for 15** ("16 total"), read the attacker (Insight 14). Ruled no second ability check that turn. "we should probably get out of here and try to find our other two people." Still up at the end (Dex 12). |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. **Attacked Mags's bramble dome** (7; Rachel: it "looked like it was a nat 20, but it said it was a 2"): the blow glanced off and the bark re-formed (each scrape bruised Mags, unseen). "We've already frozen a tavern"; "didn't she just stab her?" Chipped Tobias free. At the riverbank agreed to keep "our business our business." Festival: a skirt over her outfit, hair down with braids; watched from the edge with a mug of mead. |
 | [[Session 07 — Omission of Truth]] | Joint crossover at the [[Hearthread Hall]]. Agreed with Bebo that omission isn't truth but saw no choice. Asked for the bottle of red. Spotted Aiph at the bar watching the entrance and checking a wrist device (Perception 12). Recognized Bebo's bag of holding (Arcana 17); kept her exploding ball bearings out of it. Absorbed in Bebo's goggle-crafting; a run of low Perception rolls kept her from noticing [[Nyx]] until an 18. Read the Aiph/Mags argument as tense (Insight 12). Showed Nyx the giant curved rib. Stayed at the table with Bebo and Nyx to the end. |
@@ -111,6 +124,15 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Interviewed; tried to read Nyx’s chest symbol (failed). Read the Mags/Aiph eye-contact moment successfully. Selected into Group K. |
 
 ## Key Quotes
+> **[[Session 10 — We're Having a Hot Spring Episode]]**
+> "Don't. We can't have a klepto in the group. Well, we can't have two kleptos in the group." — *Funny*
+>
+> "At least Tobias can't freeze me now." — *Funny*
+>
+> "do I need to get, like, a pet or something? I feel like I'm kind of left out of the group here." — *Funny*
+>
+> "He is. He is the train conductor of his own train wreck." — *Funny*
+
 > **[[Session 09 — Hey, Guys, Derek's Okay]]**
 > "But it is not the full party." — *Serious*
 
@@ -135,3 +157,5 @@ sub_class:
 - [[The Uprooters]]
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
+- [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Pyre Stone]]

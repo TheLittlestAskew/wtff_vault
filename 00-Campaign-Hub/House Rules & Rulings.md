@@ -49,6 +49,11 @@
 **Session:** [[Session 09 — Hey, Guys, Derek's Okay]] [02:07:12]–[02:07:28]
 **Context:** Zarna lifting Artie (23) in a firefighter carry. (Artie's later attempt to lift Zarna failed on a 5; how that squares with this ruling is not stated.)
 
+### Combat — Stabilized at 0 HP still rolls a d20 for a chance to pop back up (homebrew)
+**Ruling:** A character who is stabilized at 0 HP still rolls a d20 on their turn for a chance to "pop back up." Adam: "That's a little bit of home brewery for Me." ⚠️ Adam said "hit the NAT one"; likely a natural 20 was meant. Not corrected; confirm with Adam.
+**Session:** [[Session 10 — We're Having a Hot Spring Episode]] [00:02:40]
+**Context:** Re-posting initiative at the top of the session; [[Artie (Art) Veyr|Artie]] was stabilized at 0 from S09.
+
 ## Spellcasting
 
 ### Spellcasting — Identify can't target a person
@@ -73,6 +78,16 @@
 **Session:** [[Session 04 — Four Blooms, Five Petals]] [02:29:13]
 **Context:** The party leveled from 1 to 2 at the end of S04, mid-fight, before "phase two" ("between now and our next part of this fight, you may all level up to level two" [02:29:00]).
 
+### Resting — Scoria Baths: d12 restorative effects
+**Ruling:** Each bather at the Scoria Baths in [[Pyre Stone]] rolls a d12 for a restorative effect. Results seen this session (others on the table not stated):
+- **10:** exhaustion −1; "you do not need to sleep for the next eight hours. You can consider a long rest right now." ([[Tobias Wolfe|Tobias]]; [[Artie (Art) Veyr|Artie]] "the same")
+- **9:** for 24 hours, a creature you heal with a spell or feature regains an additional 2d4 HP ([[Emren]])
+- **6:** resistance to one damage type for 24 hours, chosen by a d4 (Zarna's 2 = **cold**; first read as lightning) ([[Zarna Morganach|Zarna]])
+- **1:** regain 2d4+2 HP and gain 10 temporary HP lasting 24 hours ([[Isla 'Bruin' Kaplan|Bruin]]: 6 HP)
+A Nature check (18+) tells you the spring "lies somewhere in the middle, if not a little bit above average" among Artemesia's hot springs, and the effects "will carry with you" a long while.
+**Session:** [[Session 10 — We're Having a Hot Spring Episode]] [01:33:45]–[01:37:50]
+**Context:** One hour at the baths (1 gp per hour) in the early evening.
+
 ## Exploration
 
 ### Exploration — Teaching Druidic answers needs no roll
@@ -89,6 +104,11 @@
 **Ruling:** Harvesting the dragon and the insectoid needed no rolls for the basic parts, but Adam warned that this is "a very specific thing that none of you have ever seen before," so harvested parts won't necessarily give the outcomes the players expect. A dragon-tooth hammer for Zarna is OK "afterwards" ("I'd be okay with that afterwards").
 **Session:** [[Session 05 — The Bloody Truth]] [01:00:28], [02:30:28]
 **Context:** Post-fight harvest in Layer 5; later crafting talk at the inn.
+
+### Exploration — Elf-transformation magic is "pretty well known"
+**Ruling:** On an Arcana check (19), Adam: "there is pretty well known magic that can like actually transform somebody into an elf." Lore ruling only; no spell named.
+**Session:** [[Session 10 — We're Having a Hot Spring Episode]] [02:08:31]
+**Context:** Tobias complaining that elves live for thousands of years. Artie: "Okay, I'm gonna keep that to myself."
 
 ## Social
 
@@ -133,3 +153,8 @@
 **Ruling:** Bruin may know Sylvan even though D&D Beyond won't let it be selected.
 **Session:** [[Session 04 — Four Blooms, Five Petals]] [00:08:29]
 **Context:** Languages check at the riddle pillars (Bruin: Common, sign language, Druidic, Sylvan).
+
+### Other — Each player marks off their own gold
+**Ruling:** Each player marks off their own gold when the party spends from the shared pool.
+**Session:** [[Session 10 — We're Having a Hot Spring Episode]] [01:32:46]
+**Context:** Paying the Scoria Baths (5 gp drawn from the bag of holding).

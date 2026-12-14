@@ -26,6 +26,7 @@ first_appearance: "[[Session 01 — Winds in the East]]"
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 10 — We're Having a Hot Spring Episode]] | With Tobias out of the library car and along the wrecked train. At the Scoria Baths in [[Pyre Stone]] floated in the middle of the spring "like a cloud" ("Where I go, he goes," Tobias). |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]: sniffed the Goliath bartender's hand and hid; ate Tobias's breakfast. [[Emren]] (Nature 16) found him "a little different than foxes that you've seen before." In the derailment Tobias clutched him; afterward whistled onto Tobias's head. Alive, in the wrecked parlor car. |
 | [[Session 08 — There Is Another You]] | Sent behind the bar by [[Tobias Wolfe\|Tobias]] when Mags's brambles erupted; later jumped onto Tobias's shoulders. |
 | [[Session 07 — Omission of Truth]] | With [[Tobias Wolfe\|Tobias]] at the [[Hearthread Hall]]; jumped up onto him as he left to find somewhere in [[Rhusatatiam]] to sell his art. |

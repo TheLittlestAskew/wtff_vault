@@ -15,6 +15,45 @@ tags:
 
 ---
 
+> [!quote]- Session 10 — We're Having a Hot Spring Episode (11/29/2026)
+> *[[Session 10 — We're Having a Hot Spring Episode|The handful, and the hot water]]*
+>
+> She took something. I saw it.
+>
+> The blue woman walked right over to where Aiph was lying and put her hand in Aiph's bag, and when it came out it wasn't empty. I couldn't tell what. It was too fast. Then she looked around at the mess like she was embarrassed by it, said she didn't mean to make such a mess, said goodbye like we'd shared a pot of tea, and turned into air. Gone. I wanted her. I didn't get her.
+>
+> Aiph woke up slow, leaned on the broken booth and reminded us she had told us this was a dangerous job. Then she pushed something dark green out of her hands into the wizard and he came back. She put a film over her eyes and looked for anyone hiding. Nobody.
+>
+> The cold one walked in with the stone man and called the rest of us idiots. Fair. Aiph sent the stone man away so we could talk business. I told her what I saw. She put her whole arm into that bag, down to the shoulder, felt around, and said nothing was missing. She asked if I was sure. I am sure. She had a handful of something.
+>
+> Maybe Aiph's lying. I don't care. She has her reasons. That's what this work is.
+>
+> We split up to check the cars. Too many smells in there, blood and smoke and coal and people, and I couldn't pick one thread out of it. I looked for the blue woman's smell, or whatever's been wrong on the air lately, and got nothing. The old woman was sitting where we left her, cold to the touch, not waking. Aiph put her hands on her and said whatever magic brought her here has taken a lot out of her. Aiph asked if I could carry her. Yes. She weighs nothing. She's the smallest of all of us now.
+>
+> The wizard found green-glowing rocks in the coal. He says it's the same stuff that used to make the machine go. He also has the machine's bag now. It left it for us, with our gold in it, and the goggles it was building, and a note we'll read later. I don't want to read it yet.
+>
+> The cold one came out of the front of the train wearing the conductor's hat. Of course he did.
+>
+> We walked the tracks for a few hours with the passengers and the man in the fancy hat leading. Nothing came for us. I was ready the whole way anyway.
+>
+> The town at the end of the tracks has a bridge you cross to get in. Aiph pointed out the inn, said the coin feeds and beds us there, then took the old woman to her room to watch over her and went off to find a drink and send word to Mags. Good. Somebody should tell Mags.
+>
+> The tall one wanted the hot spring. She dragged the stone man by the hand. He let her.
+>
+> The water was the best thing that has happened to me in days. It went into every cut and bruise, and I felt my body put itself back together, and then a little extra on top, like a second skin of warmth that hasn't worn off. I know springs. There are a lot of them out here, some barely more than warm baths and some so full of magic they change you. This one sits above the middle. It'll stay with us a while.
+>
+> The cold one passed around his whiskey and frosted the bottle every time it came back to him, so it stayed cold. The fox floated in the middle of the pool like a cloud. The wizard's bird landed on the wizard's head and he swore at it. The tall one looked at me and asked if she needs a pet, because I'm already part animal. Pets for everyone, then.
+>
+> The stone man kept his feet in the water and never put the rest of him in. He watched everything, the way I used to. He was mixing medicines before this, checking that what came into the shop was clean. He's going to the Burn to work with an old friend. He says he likes to know what's coming and the last time he walked out of his comfort zone, it went badly. I told him that sounds like life. I told him a train going off the rails might be the start of something good he can't see yet. I meant it, mostly.
+>
+> I should carry healing potions. I can't mend anybody. If the rest of them go down, that's it.
+>
+> The wizard stood straight up out of the water with nothing on and held out his hand to the stone man. I told the stone man he doesn't have to do hand stuff. I don't do hand stuff either. He nodded at the wizard instead, thanked us, thanked the cold one for getting him out of the train, and went to sleep. The cold one tipped his hat and shook the wizard's hand for him.
+>
+> *She took something, and nobody else saw it. I'm keeping that.*
+
+---
+
 > [!quote]- Session 09 — Hey, Guys, Derek's Okay (11/15/2026)
 > *[[Session 09 — Hey, Guys, Derek's Okay|The wrong Eliza, and the train]]*
 >

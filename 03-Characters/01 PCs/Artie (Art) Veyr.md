@@ -15,6 +15,7 @@ sub_class:
 - *(S05)* **Eyes are gold** (Will, answering Evan) [02:22:23].
 - *(S05)* Under **detect magic** his lens flares and **his eyes glow greenish** [00:21:13].
 - *(S08)* For the festival, robes that are **"already pretty expensive"** [01:40:17].
+- *(S10)* **Height:** "like 6, 2, 6 3" (Will).
 
 ## Backstory
 - *(S01)* Studied the arcane **at school and with tutors**.
@@ -25,6 +26,8 @@ sub_class:
 - *(S05)* **"You've been into visions before"** (Adam, on Artie's Arcana read of the emerald vision) [02:35:41].
 - *(S08)* **"comes from, you know, more well off family"** [01:40:17].
 - *(S08)* **Worked with [[Lute]] for six months "several years ago"** and knew Lux: "I only worked with her for six months, you know, several years ago"; primarily with Lute, "but occasionally Lux would come out," and to bring her back "It required me to just clock her in the back of the head, and she would go back to normal" [00:56:51]–[00:57:34]. On his roll of 1 against the table's Insight, Adam: "you're getting no deception at all from Artie... He believes what he says to be true." *(Answers the S07 open question F65 from Artie's own statement.)*
+- *(S10)* **Has been to [[The Burn]]** (Adam: "Artie has also been to the Burn").
+- *(S10)* "I've met multiple elves who have gone 100 years, and they're like, I'm done with this."
 
 ## Personality
 - *(S01)* **Calm, composed, intensely observant**; a truth-seeker ("if I have to do a couple bad things to find that answer…").
@@ -45,6 +48,10 @@ sub_class:
 - *(S09)* **Tests with disguise:** walked out wearing the Eliza they know's face (Disguise Self) to see how old Eliza would react; dropped it when Zarna asked "Artie, is that you?"
 - *(S09)* **Writes urgently** in his notebook at the bar car table; doesn't drink.
 - *(S09)* **Checks on his friend first:** after rising on a natural 20 he used Message on [[Derek]] at the back of the train ("Oh, guys, Derek's okay. Don't worry.").
+- *(S10)* **Loves loot** (Seth, OOC: "Artie likes loot, but he loves Lux").
+- *(S10)* **Bold with newcomers:** stood up naked in the hot spring to offer Emren a handshake: "The most interesting stories often begin with an unexpected encounter. So why not see where this one leads?"
+- *(S10)* **Keeps knowledge close:** on learning that elf-transformation magic is "pretty well known" (Arcana 19): "Okay, I'm gonna keep that to myself."
+- *(S10)* "So I guess our plans have been overturned." Swore at [[Orin]] for landing on his head ("Fuck off.").
 
 ## Abilities & Class Features
 - *(S04)* **Languages:** Common, Elvish, Giant.
@@ -77,6 +84,10 @@ sub_class:
 | Book with an obscure fairy tale about the "Cherry-Blossom looking Dragon" (found on the train; title not stated) | Held (kept? not stated) | [[Session 06 — The Art of Staying Cool]] |
 | Sapphire and emerald (from the test chest) | Given Away: sapphire to [[Tobias Wolfe\|Tobias]]; emerald placed in Tobias's hand for the vision experiment | [[Session 05 — The Bloody Truth]] |
 | Notebook (writing urgently at the bar car table) | Carried | Seen [[Session 09 — Hey, Guys, Derek's Okay]] |
+| Bebo's bag of holding (party bank: party gold, goggles of night, Bebo's note) | **Held** ("for the sake of brevity... Artie has it right now"); 5 gp drawn for the Scoria Baths | [[Session 10 — We're Having a Hot Spring Episode]] |
+| 11 pieces of **Heliolite**, marked impure (from the coal car) | Stored in the bag of holding | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Party healing potions | **Both taken back by [[Tobias Wolfe\|Tobias]]** from his bag while he was down | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Condition: exhaustion −1 and a long rest's benefit; no sleep needed for 8 hours (Scoria Baths d12 of 10) | Condition | [[Session 10 — We're Having a Hot Spring Episode]] |
 
 ## Relationships
 - **↔ [[BE-BO (Botanical Energy Balance Operator)|Bebo]]:** stared at Bebo’s dancing, "fascinated, or… scared."
@@ -102,10 +113,15 @@ sub_class:
 - **↔ [[Derek]] (S09):** "my friend Derek"; Messaged him from the wreck; Derek replied "what the is happening?" (expletive dropped by STT).
 - **↔ [[Zarna Morganach|Zarna]] (S09):** She carried him out of death; he tried to carry her and couldn't.
 - **↔ [[Emren]] (S09):** Shared the bar car table; Emren shook his hand on the way out.
+- **↔ [[Emren]] (S10):** Offered the naked handshake; Emren gave "a full upper body nod" instead. Tobias shook Artie's hand for him.
+- **↔ [[Tobias Wolfe|Tobias]] (S10):** Tobias took the potions back while Artie lay unconscious, and needled him about knowing "the woman who stabbed Mags" (Will: "that's not how it happened").
+- **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S10):** Healed by Aiph's "dark green magic" for 15 at the top of the session; handed Bebo's bag of holding.
+- **↔ [[BE-BO (Botanical Energy Balance Operator)|Bebo]] (S10):** Now carries Bebo's bag, its note and the Heliolite that once powered Bebo ("a rock that powered a former friend of yours").
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 10 — We're Having a Hot Spring Episode]] | Stable at 0 HP at the top of the session; **healed 15 by Aiph**. [[Orin]] surveyed the wreck (Perception 7). Searched the cars with Aiph and Bruin (Perception 17, 17): the library car empty, old Eliza breathing. In the coal car (Investigation 25) found a faint-green rock and **cast Identify: Heliolite**; took 11 impure pieces. Asked whether Bebo left the bag: yes, and **Artie holds the bag of holding** (gold, goggles of night, Bebo's note). At the Scoria Baths drew 5 gp from the bag; d12 of 10 (exhaustion −1, long rest). Arcana 19: elf-transformation magic is "pretty well known" (kept it to himself). Stood up naked to offer Emren a handshake. |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]. [[Orin]] searched the platform and street (11) and later Eliza's room (Animal Handling 21: empty). Read old Eliza's arrival as **conjuration, not time magic** (Arcana 19); an elf could feasibly be that old (Arcana 14). Followed Aiph into the engine room (Perception 1) and heard her history with old Eliza; **cast Disguise Self as the Eliza they know** and walked out. Failed the derailment Dex save (17, advantage) for 15 and **dropped**; failed his first death save (3); lifted by Zarna and brought back with Lay on Hands. Dropped again by the attacker's blast (Con 9); **rose on a natural 20 death save** and **Messaged [[Derek]]** ("Derek's okay"); failed to lift Zarna (Athletics 5). Round 3: Dex 4; "can't stay up" as the session ends. |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. Came downstairs into the stab's aftermath; questioned by [[Auriron]]. Readied an action at the dome (Grease attribution unclear, F8); did nothing when it opened. At the riverbank said he worked with [[Lute]] for six months several years ago and knew Lux ("clock her in the back of the head"); rolled a 1, and Adam ruled no deception (he believes it). Agreed to keep "our business our business." Festival: his already-expensive robes; looked for someone he'd met before and couldn't find him; watched Lute and Tobias dance from an upper level; said goodbye to no one. |
 | [[Session 07 — Omission of Truth]] | Joint crossover at the [[Hearthread Hall]]. Writing in his book at the start, still stunned his magic failed (the S06 Identify). Recognized Bebo's bag of holding (Arcana 22) and gave Bebo the party's 600 gold. Noticed Eliza missing. Told [[Kidu]] that [[Dolm]] was three blocks down following a bug. Caught [[Lute]] slipping a drawing into his bag (Perception nat 20); passed it to Tobias. Read the Aiph/Mags argument as tense (Insight 4; attribution tangle F49). Prompted "Tobias, show the heart." Bolted out of the tavern toward Lux; Bruin saw him run out. End-of-session whereabouts [Unknown/Ambiguous]. |
@@ -117,6 +133,15 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Interviewed first ("why the fuck do I have to go first?"); gave his reason for joining (magic misbehaving). Selected into Group K. |
 
 ## Key Quotes
+> **[[Session 10 — We're Having a Hot Spring Episode]]**
+> "So I guess our plans have been overturned" — *Funny*
+>
+> "It's like love the train. Just had attachment issues." — *Funny*
+>
+> "Okay, I'm gonna keep that to myself." — *Funny*
+>
+> "The most interesting stories often begin with an unexpected encounter. So why not see where this one leads?" — *Important to Story*
+
 > **[[Session 09 — Hey, Guys, Derek's Okay]]**
 > "I would have just messaged the back of the train asking if my friend Derek's okay." — *Funny*
 >
@@ -141,4 +166,6 @@ sub_class:
 - [[Lute]]
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
+- [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Pyre Stone]]
 - [[Derek]]

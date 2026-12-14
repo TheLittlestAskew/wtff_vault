@@ -20,3 +20,9 @@ Long before [Zelkova City] stood as it does now, the Burn was a raging, unending
 **From play: the journey ([[Session 09 — Hey, Guys, Derek's Okay|S09]], 11/15/2026):**
 - Group K boarded [[The Verdant Blossom]] in [[Rhusatatiam]] bound for the Burn on "the fifth day of Ven." Adam: the trip "should take most of the day to get to the Burn in the capital" [01:15:41]. ⚠ Whether "the capital" means the Burn's capital (cf. Zelkova City above) or something else is unclear (F15); not asserted.
 - The train was **attacked and derailed** about midday, in open country short of the Burn. The party has not arrived. Aiph: "So we continue with the mission."
+
+**From play: Pyre Stone ([[Session 10 — We're Having a Hot Spring Episode|S10]], 11/29/2026):**
+- The party walked to [[Pyre Stone]] "en route to the Burn" and waits there to "take the train from there all the way to the Burn" (Aiph).
+- Adam: "Zarna has been to the Burn. Yes, a couple times. Artie has also been to the Burn." Tobias has not (his "first time out").
+- Adam: the Burn "gives the vibe that God hasn't created the map for it yet." Rachel read this page's description of Zelkova City aloud (OOC); Tobias: "I want to paint it."
+- Emren was heading to the Burn to join an older friend for "more potion related work." The Scoria Baths' cold resistance is a "Great thing to have when you're entering a place called the Burn" (Adam).
