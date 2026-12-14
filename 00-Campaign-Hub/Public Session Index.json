@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T03:23:31.489Z",
+  "generated_at": "2026-12-14T04:34:17.164Z",
   "first_published_session": "01",
   "map": {
     "party": "rhusatatiam",
@@ -248,6 +248,12 @@
             "title": "We're Having a Hot Spring Episode",
             "date": "11/29/2026",
             "href": "/where-the-flowers-forget/session.html?n=10"
+          },
+          {
+            "n": "11",
+            "title": "Aggressive Friendship",
+            "date": "12/13/2026",
+            "href": "/where-the-flowers-forget/session.html?n=11"
           }
         ]
       },
@@ -322,6 +328,10 @@
     {
       "n": "10",
       "d": "2026-11-29"
+    },
+    {
+      "n": "11",
+      "d": "2026-12-13"
     }
   ],
   "sessions": [
@@ -434,6 +444,17 @@
       "at": "rhusatatiam",
       "f": "01-Sessions/Session%2010%20%E2%80%94%20We're%20Having%20a%20Hot%20Spring%20Episode.md",
       "href": "/where-the-flowers-forget/session.html?n=10"
+    },
+    {
+      "n": "11",
+      "t": "Aggressive Friendship",
+      "d": "2026-12-13",
+      "lbl": "December 13, 2026",
+      "lbl_short": "Dec 13, 2026",
+      "lbl_us": "12/13/2026",
+      "at": "rhusatatiam",
+      "f": "01-Sessions/Session%2011%20%E2%80%94%20Aggressive%20Friendship.md",
+      "href": "/where-the-flowers-forget/session.html?n=11"
     }
   ]
 }
