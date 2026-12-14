@@ -36,6 +36,12 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 
 ## Log
 <!-- newest first · one entry per logical task/session · timestamp · source · changed · commit · next -->
+### 2026-12-13 23:10 ET · Claude Code
+- **Changed:** S11 Convo 1 (automated). Applied the approved `_pipeline/S11/spellcheck.md` (53/53 rows, 158 replacements) to the local corrected transcript; wrote `01-Sessions/Session 11 — Aggressive Friendship.md`, the spell-check log and `_pipeline/S11/handoff.md`. `_Campaign_Setup.md`: Lydia back as Eliza Duskbloom, Emren provisional, S11 physical-dice evidence and spellings. DDB archive: 5 rolls, all match the transcript. Moved the three oldest log entries to `handoff-archive/2026-10.md`.
+- **Commit:** `4eb2637`
+- **Next:** Run Convo 2 propagation from `_pipeline/S11/handoff.md`.
+- **Friction:** gen-fail: node, python and PowerShell were blocked in this run, so the table was applied as ~150 single line-anchored edits (same workaround as S09).
+- **Watch out:** Not pushed (push = publish; the watcher / `Publish-WTFF.cmd` does it). Not committed (not mine): `Workflows/scripts/wtff_transcribe/keyterms_extra.json`. Title is the run's pick from Rachel's on-air "Aggressive friendship"; Taylor to confirm.
 ### 2026-12-13 21:30 ET · Claude Code
 - **Changed:** S10 approved and published. Phase B applied all 64 corrections (182 replacements) and wrote `01-Sessions/Session 10 — We're Having a Hot Spring Episode.md`; Convo 2 created Hans, Toddy and Pyre Stone pages and updated 26 hub, PC, NPC, lore and mechanics pages; site index regenerated (S01-S10). Phase B and Convo 2 ran as Claude Code subagents because headless `claude -p` is logged out.
 - **Commit:** `80862f6` (sync), `330d5ba` (publish), pushed to main
@@ -121,21 +127,4 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 - **Commit:** —
 - **Next:** Taylor asks Adam whether Bebo thaws in S05 or S06.
 
-### 2026-10-11 18:40 ET · Claude Code
-- **Changed:** Pipeline now uses the live roll archive: Project/Convo 1/Convo 2 instructions, both automation prompts, the handoff template, Section Breakdown, `_Campaign_Setup.md`, READMEs and Structure Guide say `wtff_session_rolls` is live, query it read-only, and add the `#### DDB Roll Archive` table (the `ddb_sessions` registry write stays off for WtFF). `Roll_Statistics.md` filled from the 52 archived rolls. Every DDB game ID, user ID and character ID removed from tracked files (sync script uses 0 placeholders and errors explicitly if unset; party-sync doc points to the gitignored `ddb_party.json`). Old values remain in git history; Taylor accepted that, so the DDB-ID item is **closed**, not open.
-- **Commit:** `bb75707`
-- **Next:** Taylor asks Adam whether Bebo thaws in S05 or S06.
-
-### 2026-10-11 17:55 ET · Claude Code
-- **Changed:** Cross-referenced all 52 WtFF DDB-archive rolls (`wtff_session_rolls` view, which already existed) into the session notes. Each note with rolls (S01–S05, S07) has a `#### DDB Roll Archive` table under its Full Roll Log, with est. audio time from a per-session recording-start offset. 41 match logged rows; 7 fill gaps in place (S04 Bebo Dex save 9, orb d4 1, two Savage Attacks rerolls; S05 the unattributed Dex save "20" is Bruin's, "Investigation or Nature" = Nature; S07 Bruin Perception 13); 2 disagree and are flagged, not overwritten (S04 OA 19 vs 20; S05 Perception 13 vs 12); 2 are new (S02 Bruin nat 20 Medicine; S05 a set-aside 13 damage roll). S02's four Artie rolls predate the recording. No rolls exist for S00 or S06. Stale "not wired" lines removed from the notes and Vault Sync Status, along with the DDB game ID in those lines.
-- **Commit:** `b0c4603`
-- **Next:** Update the pipeline instructions (`Project_Instructions.md`, `Convo_1_Instructions.md`, `Convo_2_Instructions.md`, `convo1_phaseB_apply.md`, `convo2_propagate.md`, `Convo2_Handoff_Template.md`, `05-Mechanics/Roll_Statistics.md`): they still say the view doesn't exist and tell future runs NOT to query it.
-- **Watch out:** The DDB game ID still appears in ~15 other tracked files (workflow docs, Dashboard, `_pipeline/` handoffs). Taylor's rule is no DDB IDs in this public repo; scrubbing them needs her call (history keeps them either way).
-
-### 2026-10-11 17:25 ET · Claude Code
-- **Changed:** no vault change. Supabase `Rectrix_Caedere` `ddb_campaigns` row 4 was already `status: active` with a real `game_id` (last synced 2026-09-21); only its stale note ("Future campaign — paused…") was updated to "Active campaign (started June 2026)." (Taylor approved). `ddb_rolls` holds 52 WtFF rolls, 2026-06-16 → 2026-09-21.
-- **Commit:** —
-- **Next:** Taylor asks Adam whether Bebo thaws in S05 or S06.
-- **Watch out:** All 8 session notes say `rolls_source: transcript (… DDB roll archive not yet wired)`, but the archive IS wired and has rolls. Not changed: the notes' roll tables came from transcripts, so the field is still accurate about where *their* numbers came from.
-
-> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-11 17:25 ET.
+> Older entries archived to `handoff-archive/2026-07.md`, `handoff-archive/2026-08.md`, `handoff-archive/2026-09.md`, `handoff-archive/2026-10.md` - everything before 2026-10-12 00:10 ET.
