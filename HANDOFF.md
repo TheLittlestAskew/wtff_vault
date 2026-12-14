@@ -10,7 +10,7 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 
 ## Next Steps
 
-- [ ] 🛑 **S10 (2026-11-29) is stuck at transcription: AssemblyAI balance is negative.** Top up the account, then re-trigger `10 112926 WTFF.mp3` (restart the watcher and re-add the file). See the 2026-11-29 22:53 log entry.
+- [ ] **S10 (2026-11-29) is awaiting your spell-check review.** Transcribed 2026-12-13 (143 min, 7 speakers; the balance issue is cleared). Phase A proposed 64 corrections, 10 of them at 60% or below, with 27 flags. Review `_pipeline/S10/spellcheck.md` and `flags.md`, then run `Workflows/scripts/Approve-WTFF.cmd` for Phase B (corrections + note) and Convo 2. ⚠️ Headless `claude -p` failed with an expired OAuth session, so run `claude` once in a terminal to log in again before approving.
 - [x] ✅ **DONE 2026-10-20: merged `lithotripsy/wtff-pipeline-guards` (fast-forward to `90e42ae`) and restarted the WTFF Pipeline Watcher.** Adds the approve lock, the Convo 2 gate, pre-fetched DDB rolls and headless git permissions (see the 15:58 log entry).
 - [x] ✅ **DONE 2026-10-10 — S07 fully published.** Re-transcribed with 12 speakers (`7b82324`), Phase A rerun approved, corrected transcript rebuilt (`62f38fc`), note "Omission of Truth" approved by Taylor (`bf5561e`), Convo 2 propagated (`0bfa8a0`), index regenerated + pushed (`2e187ab`), site ARC entry added (rectrixcaedere `6654194`). ⚠️ Still open: Artie/Lux shared past (F65) unconfirmed; ~15 [Unknown/Ambiguous] items in the note's Continuity Flags. ⚑ Future joint sessions: put `12sp` in the mp3 filename.
 - [x] ✅ **DONE 2026-08-24 — deleted `Session_Sources/Transcripts/Raw_Unedited/04-080226_raw_transcript.md`** — its header names its audio `080226 SITL Recording.mp3`, and the **authoritative copy already exists** at `sitl_vault/.../21-080226_raw_transcript.md` (byte-for-byte the same dialogue, with proper nouns already corrected: `Velkynvelve` not "Belkin Valve", `Gracklstugh` not "Gracklestug"), plus a fully-processed `sitl_vault/_pipeline/S21/`, corrected transcript, and session note. Deleting it loses nothing. Command: `Remove-Item "Session_Sources\Transcripts\Raw_Unedited\04-080226_raw_transcript.md"`. **Do not run `Approve-WTFF.cmd` against it** — applying its corrections would import published Forgotten Realms lore into WtFF canon. Evidence: `_pipeline/S04/flags_SITL-080226-WRONGCAMPAIGN.md` #1.
@@ -36,6 +36,12 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 
 ## Log
 <!-- newest first · one entry per logical task/session · timestamp · source · changed · commit · next -->
+### 2026-12-13 20:13 ET · Claude Code
+- **Changed:** no tracked change. S10 transcribed (`10-112926_raw_transcript.md`, gitignored; 143 min, 96.3% confidence) and Phase A spell-check written to `_pipeline/S10/` (64 proposed, 10 at or under 60%, 27 flags). `_pipeline/status.json` now shows S10 awaiting review.
+- **Commit:** — (handoff-only, on branch `lithotripsy/s10-transcribe-notes`)
+- **Next:** Taylor reviews `_pipeline/S10/spellcheck.md` and `flags.md`, then runs `Approve-WTFF.cmd`.
+- **Friction:** gen-fail: the headless `claude -p` Phase A failed with an expired OAuth session; reran Phase A in a Claude Code subagent.
+- **Watch out:** `untitled.mp3` in Recordings is the 08-02 SITL misfile, not a WtFF session; skipped on purpose. Key flags: Lydia likely absent, Justin split across speaker labels C/G, "Pyre Stone" spelling unconfirmed.
 ### 2026-11-29 22:53 ET · Claude Code
 - **Changed:** no change. Diagnosed the S10 pipeline failure (recording `10 112926 WTFF.mp3`): upload succeeded, then AssemblyAI rejected the job with HTTP 400 "Your current account balance is negative." Nothing after transcription ran; `_pipeline/status.json` shows transcribe = failed, everything else pending.
 - **Commit:** — (latest on main is `513c632`, an Obsidian backup)
