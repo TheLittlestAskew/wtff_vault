@@ -21,10 +21,12 @@ Aiph and Mags share a fraught, intimate, and lethal history ("I love you. But I 
 ## Members
 **Group K (WtFF party, under [[Aiphrumfite ‘Aiph‘|Aiph]]):** [[Tobias Wolfe|Tobias]], [[Artie (Art) Veyr|Artie]], [[Isla 'Bruin' Kaplan|Bruin]], [[Zarna Morganach|Zarna]], [[BE-BO (Botanical Energy Balance Operator)|Bebo]], [[Eliza Duskbloom|Eliza]].
 *(S09 roster change)* Bebo left with [[Nyx]] on urgent business (off screen); Eliza is missing and her ancestor old Eliza travels with the group; [[Emren]] joins the party (whether he is an Uprooter is not stated). Party in the field at the end of S09: Bruin, Artie, Tobias, Zarna, old Eliza, Emren.
+*(S11 roster change)* **Eliza Duskbloom is back** (old Eliza swapped out). **[[Emren]] holds an Uprooter coin provisionally:** Aiph, "I don't have official capacity to make you an Uprooter. So this is not a formal job offer... for the time being, I'm not going to stop you." Not a formal recruitment.
 
 **Group J (WtFR party, under [[Margaret “Mags” HoneyThatcher|Mags]] — crossover ref only):** [[Lute]], [[Nyx]], [[Rowan]], [[Kidu]], [[Auriron]], [[Dolm]].
 
 Rejected/absent candidates this session: Bram Hollowbarrel, Marnie Willowstep, Tessil Goldpetal, Pella Bramblewine, Aldin (Alden) Forgehill, Tovin Redfoot, Elaria Thorne, Garrek Timberlane.
+*(S11)* **Garrek Timberlane** (the S01 no-show) sent [[Emren]] to Aiph with a note and "apologies for missing his previous... appointment." Aiph: "there are a lot of people that don't show up for an Uprooter interview. Not many of them come back. Give Garrek my regards." Who Garrek is to Emren is not stated. Spelling 85% (STT "Garrick"). No page.
 
 ## Territory
 [Unknown/Ambiguous] — first encountered operating in the [[Rhus Valley]]. The unifying railway, the [[The Petal Line]], and the theme *"A hero stands alone. A railway requires everyone"* frame the org's collective ethos.
@@ -48,10 +50,15 @@ The six WtFF PCs are now Aiph's provisional recruits (Group K). Aiph specificall
 - **What the attacker took (S10):** she reached into Aiph's bag and came out with "a handful of something" (Bruin saw); Aiph says nothing is missing. Aiph: "There are factions of Genasi across Artemesia." Zarna infers the attack targeted Aiph's car.
 - **Groups L and M (S10):** Aiph: "Mags and I haven't had a discussion quite yet about group L or M"; "These two groups are already the most unique we've ever had in all the iterations from A to where we are now." A replacement for Bebo would need "some sort of interview, at least. Mags would kill me if I just skipped all protocol."
 - **The name is known (S10):** conductor [[Hans]]: "You are Aiph's compatriots... What is it you are called? The Uprooters." The Uprooter coin covers food, drink and lodging at the Cindervale Inn in [[Pyre Stone]] (and, per Tobias, library books).
+- **The coin (S11):** "the U and the P for Uprooters." Aiph gave one to [[Emren]] without "official capacity" to recruit him.
+- **The Tree Trimmers (S11):** Aiph: "Mags and I are a lot older than we seem, given our heritage. We were around for the Age of Heroes for a large portion of it. We traveled around with a group called the Tree Trimmers"; five members (Aiph, Mags, old Eliza, two unnamed others). Name ≤60%. Whether the Tree Trimmers relate to the Uprooters' founding is not stated.
+- **The plan has broken (S11):** Aiph: "none of this is happening according to the plan Mags and I had... we need more knowledge and we need more strength from all of you." She asks Group K to keep Eliza's swaps from Mags and Group J for now.
+- **The Burn's dungeon (S11):** "another dungeon that has not been delved into since the age of heroes" (Aiph).
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | In [[Pyre Stone]], Aiph reveals she and Mags were in the Age of Heroes with the **Tree Trimmers**; asks Group K to keep Eliza's swaps within the group. **Emren** (sent by Garrek Timberlane) is interviewed and given a coin, "not a formal job offer"; Aiph later: "I think he'll be a good fit." The train to [[The Burn]] should be fixed "sometime tomorrow." |
 | [[Session 10 — We're Having a Hot Spring Episode]] | After the wreck, Aiph leads Group K and the survivors to [[Pyre Stone]]; says nothing is missing from her bag; is open to replacing Bebo with an interview; goes to contact Mags. The party openly discusses whether Aiph is being truthful (player talk). |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | First session after the groups split. Group K rides [[The Verdant Blossom]] toward [[The Burn]] with Aiph; Bebo has left, Eliza is replaced by old Eliza, and Emren joins. The bartender calls Tobias "Uprooter." The train is attacked and derails; Aiph is struck down and healed; combat ongoing. Above table, Adam: no more forced crossovers with Group J. |
 | [[Session 08 — There Is Another You]] | Mags survived the stab. Aiph split the groups and took Group K to the riverbank: the "our business our business" agreement, the pivot to [[The Burn]], the dragon heart left with the party, items promised. At the Festivus of Warmth the recruiters parted ("we will always be one"). Billed as the groups' last joint evening for an unknown stretch: Group J goes "all the way across the continent," Group K the other way. |

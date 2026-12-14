@@ -56,6 +56,7 @@ Played by: Taylor (Me)
 - *(S08, Taylor OOC)* "Bruin's lived enough of this kind of life as a woman in this kind of, like..." [02:17:25] *(sentence unfinished; kept verbatim, nothing inferred).*
 - *(S08, DM framing, above-table)* Adam, explaining what Aiph means: whatever is in "the crater" in the center is "ruining Artemesia... That's what's causing the shifters to be feeling like the world itself changing" [01:06:00]. *Recorded as DM clarification, not as something Bruin knows in-world; kept out of her journal.*
 - *(S09, Taylor OOC joke)* "Bruin does have a brother. He's just missing" [01:54:59], said while joking about a new character. Consistent with the player-written origin above (Wren); **OOC framing, not new canon.**
+- *(S11)* Recognizes a teacher testing a student on sight: "Given who Bruin is and how she grew up in her training, you immediately recognize this as, like, teacher, student, like, Artie testing him" (Adam) [02:33:36]. Ties to her training with [[Calder Wynn]] without naming him.
 
 ## Personality
 - *(S01)* **Skittish, terse, keeps to the edges**; waits for a cue before she sits.
@@ -98,6 +99,11 @@ Played by: Taylor (Me)
 - *(S10)* **Doesn't do handshakes:** to Emren, "you don't have to do hand. Like put your hands in things. I don't."
 - *(S10)* **Optimist about disaster:** "The train derailing could be the beginning of something amazing you don't even know is happening yet"; to Emren's wish for no surprises, "That just sounds like life."
 - *(S10)* **Hunts by smell:** after the fight she searched the wreck for the attacker's scent and "the weirdness" on the air ("Bruin is just looking around for that one lady," Taylor); the mix of blood, smoke and coal overwhelmed her.
+- *(S11)* **Identifies people by smell:** sniffed the returned Eliza ("Smell the same every time. I don't understand"); Tobias: "It's how Bruin identifies people."
+- *(S11)* **Blunt, then sorry:** told Eliza about bartender Tobias's death flatly ("Tobias... Died"), then "I'm so sorry."
+- *(S11)* **Default friendship:** on Emren, "I think you could assume friendship until something else happens" (her S03 "assume trust" ethos); and "just because we're the team doesn't put us in charge of that kind of thing."
+- *(S11)* **Wants to borrow an animal's eyes, not own one:** practicing seeing through an animal's eyes; "I don't think I'm going to actually, like, get a familiar."
+- *(S11)* **Waits out a lesson:** read Artie's punch as a teacher testing a student and held back.
 
 ## Abilities & Class Features
 - *(S04)* **Languages:** Common, sign language, Druidic, Sylvan. Sylvan allowed by Adam although D&D Beyond won't select it [00:08:20]–[00:08:42]. Read the Layer 1 riddle pillars in Druidic and taught the answers.
@@ -106,6 +112,11 @@ Played by: Taylor (Me)
 - *(S09)* **Danger Sense:** Dex save at advantage when the train was attacked (still failed).
 - *(S09)* **Longtooth shifting** activated mid-combat for the first time on screen: +8 damage on her reckless greataxe hit (21 total) and 4 temporary HP.
 - *(S10)* **Nature (hot springs):** knew that Artemesia has "loads of hot springs," from the merely restorative to "intense magical restoration," and that the Scoria Baths sit "somewhere in the middle, if not a little bit above average" (natural 20).
+
+## Inner Life & Turning Point (S11/121326)
+Eliza comes back, and Bruin's first move is the one she always makes: she walks over and smells her. "Same as always. Same as every time." The scent that told her in S09 that someone had taken Eliza's place now tells her Eliza is home, and she says out loud that she doesn't understand it. Eliza's account (years of waking in a small house, weak, an old woman in her place) turns S09's wrongness into a pattern: "Two people, one bed. I'll have to learn what that smells like." Catching Eliza up, Bruin is the witness again ("I was the only one awake through all of this"), and her bluntness about bartender Tobias's death lands hard enough that she apologizes on the spot. On Emren she holds her S03 line, "assume friendship until something else happens," and draws a boundary for the group: being the team "doesn't put us in charge" of who joins.
+
+The turning point is quieter and about herself. When Tobias sees through Nero, Bruin announces she can't do that yet but will, without being able to say how she knows. She stays behind to practice reaching into an animal's eyes, clear that she wants to borrow one, not keep one. Then she walks into the Ashen Garden as Artie punches Tobias and the shrine ices over. She freezes for a second, hurries in, reads Artie's face, and recognizes something from her own upbringing: a teacher hitting a student to see what comes out. So she does what she was taught to do and waits, through the ice rain and Nero's blast, until the lesson is over. *(Built from the session note and its journal entry; Adam's framing of her training is DM narration, kept here and in Backstory as such.)*
 
 ## Inner Life & Turning Point (S10/112926)
 The fight ends with Bruin as the only one who sees it clearly: the attacker's hand goes into Aiph's bag and comes out holding "a handful of something" before she says "toodles" and evaporates. When Aiph pushes her arm in to the shoulder and says nothing is missing, then asks "You're sure?", Bruin is sure, and says so. It is the first time her senses and the recruiter's word point different ways (S09 put old Eliza's smell on Bruin's nose; S10 puts the theft on her eyes). She does not turn on Aiph. At the spring, when Tobias asks whether Aiph is being "100 truthful," Bruin answers for the job, not the person: "She's got her reasons and it's the Uprooters." The journal keeps the private half: *She took something, and nobody else saw it. I'm keeping that.*
@@ -153,7 +164,8 @@ Bruin came to the [[Hearthread Hall]] meaning to be "a draft under a door" — i
 | Bag of 43 gold (arm-wrestling winnings; fell from the table she broke) | Held | [[Session 08 — There Is Another You]] |
 | Sailor's dress coat (festival wear; source [Unknown/Ambiguous]) | Held | First recorded [[Session 08 — There Is Another You]] |
 | Broken bottle of liquor (from the wrecked bar; poured on her wounds, partly drunk) | Used | [[Session 09 — Hey, Guys, Derek's Okay]] |
-| 10 temporary HP and a 6 HP heal (Scoria Baths d12 of 1; temporary HP lasts 24 hours) | Condition (S10) | [[Session 10 — We're Having a Hot Spring Episode]]
+| 10 temporary HP and a 6 HP heal (Scoria Baths d12 of 1; temporary HP lasts 24 hours) | Condition (S10) | [[Session 10 — We're Having a Hot Spring Episode]] |
+| *(S11)* No new items. | — | [[Session 11 — Aggressive Friendship]] |
 
 ## Relationships
 - **↔ [[Aiphrumfite ‘Aiph’|Aiph]]:** Aiph specifically wanted her for [[The Uprooters]] — partly the shared “scent,” partly “the energy they gave” — and selected her into **Group K**. Aiph reassured Bruin’s hesitation in S02 (“you’ve already passed the test”). *(S03)* Deepened, wary trust. In their private train scene Aiph confided that Bruin's scent is the world *shifting*, that Mags is shifting too, and that **violence is coming — part of why she chose Bruin.** Bruin set a boundary re Mags; Aiph could only promise to *try* to intercede. *(S07)* Bruin reads Aiph's "don't tell them" as embarrassment ("something got in that she wasn't supposed to let in") and goes along with silence. When Bruin stood to leave and sought her eye, Aiph clocked her, tried to play it off, and **looked away quickly** (Perception 15). *(S05)* Bruin recounted the fight for Aiph; asked whether the unknown creatures were what killed earlier groups (Adam: "That's a really good question, Bruin"; no answer). Aiph downed Bruin's untouched shot and left for the night. *(S08)* Gave Aiph the first, easiest yes to "keep our business our business" ("Agreed"); asked how to take a dome down next time ("The dome looks physical, but it's more magical than anything"). Aiph credited Bruin and Zarna's hacking for the bruise on Mags's arm.
@@ -174,10 +186,15 @@ Bruin came to the [[Hearthread Hall]] meaning to be "a draft under a door" — i
 - **↔ [[Emren]] (S10):** At the spring: "I like this, like, idea that you and I have completely different feelings about life"; told him the derailment could be the start of something amazing; "You don't have to do hand stuff." Told him Aiph is "kind of the group leader."
 - **↔ [[Zarna Morganach|Zarna]] (S10):** Zarna asks whether she needs a pet, since Bruin is "already part animal."
 - **↔ [[Tobias Wolfe|Tobias]] (S10):** "I can read." / "Expected. We didn't doubt that." Shared his frosted fire whiskey in the spring.
+- **↔ [[Eliza Duskbloom|Eliza]] (S11):** Sniffed her on her return ("Smell the same every time. I don't understand"); told her about the attacker ("She was upset that we weren't all dead. And then she dipped") and, too bluntly, about bartender Tobias's death, then apologized.
+- **↔ [[Tobias Wolfe|Tobias]] (S11):** He explains her to the table ("It's how Bruin identifies people"). At the shrine she arrived as Artie punched him, read it as a lesson (Insight 18, advantage) and waited rather than intervene.
+- **↔ [[Artie (Art) Veyr|Artie]] (S11):** Artie sniffed Eliza to copy her ("I have no idea"). She recognized his punch as a teacher testing a student.
+- **↔ [[Emren]] (S11):** "you could assume friendship until something else happens"; the team isn't "in charge of that kind of thing."
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | Left the Scoria Baths and dressed for dinner at the Cindervale Inn, [[Pyre Stone]]. Smelled the returned Eliza ("Smell the same every time"). Caught Eliza up on the derailment, the attacker and bartender Tobias's death ("I'm so sorry"); counted [[Derek]] alive (no body). "Assume friendship" on Emren. Announced she will be able to see through an animal's eyes; stayed at the inn practicing. Reached the Ashen Garden shrine as Artie punched Tobias and the shrine froze; froze "for a sec," hurried over ("What is happening?"), read it as teacher and student (**Insight 18 at advantage**, DDB ✓) and waited through Nero's ice blast. Above table (not in-world): Taylor says the animal-eyes ability comes "on our very next level." |
 | [[Session 10 — We're Having a Hot Spring Episode]] | At the top of the session saw the attacker go into Aiph's bag and come out with "a handful of something" (Perception 15); told Aiph, who found nothing missing. Searched the wreck with Aiph and Artie; overwhelmed by the smells (Perception 5) and found no trace of the attacker or "the weirdness" (3). Carried the unconscious old Eliza. Walked the tracks to [[Pyre Stone]]. At the Scoria Baths rolled a 1 on the d12 (healed 6, plus 10 temporary HP for 24 hours) and a natural 20 on Nature. Talked with Emren about surprises; defended Aiph to Tobias; declined handshakes on Emren's behalf. |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Boarded [[The Verdant Blossom]] in [[Rhusatatiam]] for [[The Burn]]; Bebo gone. Saw nobody on the platform (Perception 16) when an old woman boarded in Eliza's place. Kept her feet at the emergency stop (Dex 18). Smelled old Eliza as "similar but distinctly different" (Nature 10), told her "you smell wrong," growled, and took a staff to the head. Re-sniffed the party (Nature, advantage, 11). Irish coffee from the Goliath bartender. Failed the derailment Dex save (Danger Sense advantage) for 15 bludgeoning. In the wrecked bar car: poured liquor on her wounds, drank, **raged**, searched for the attacker. Passed the attacker's Con save (20). Rallied the group ("this is going to take all of us"), **activated Longtooth shifting**, and hit the attacker with a reckless greataxe (25 to hit, **21 damage**). Session ends mid-combat. |
 | [[Session 08 — There Is Another You]] | Joint crossover session in [[Rhusatatiam]]; no combat. At the stab, asked whether Lux smells different (Alec: "I think there is a different smell"). Knocked on Mags's bramble dome ("like you're knocking on a tree"); asked for someone to set it on fire. Pointed at her nose at Mags on the way out; Mags nodded. At the riverbank agreed to keep "our business our business," shushed the table while Bebo thought, and asked how to take a dome down (dispel it). At the Festivus of Warmth in the main greenhouse: a sailor's dress coat and flowers in her hair; **beat an unbeaten Goliath at arm-wrestling while raging** (Athletics nat 20, 26), broke the table, left a flower on it, and took a bag of **43 gold**. No goodbyes to make. |
@@ -191,6 +208,15 @@ Bruin came to the [[Hearthread Hall]] meaning to be "a draft under a door" — i
 | [[Session 01 — Winds in the East]] | The **scent reveal** to Mags; lowered her bear pelt. Selected by Aiph into the WtFF party (Group K). Eased outside during the mingling to breathe and listen. |
 
 ## Key Quotes
+> **[[Session 11 — Aggressive Friendship]]**
+> "Smell the same every time. I don't understand." — *Funny*
+>
+> "And to be fair, I was the only one awake through all of this." — *Funny*
+>
+> "I think. I think you could assume friendship until something else happens." — *Banter*
+>
+> "I cannot yet see through an animal's eyes, but I will be able to too." — *Important to story*
+
 > **[[Session 10 — We're Having a Hot Spring Episode]]**
 > "She's got her reasons and it's the Uprooters. Like this kind of just comes with the territory." — *Serious*
 >
@@ -251,6 +277,7 @@ Bruin came to the [[Hearthread Hall]] meaning to be "a draft under a door" — i
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
 - [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Session 11 — Aggressive Friendship]]
 - [[Pyre Stone]]
 - [[The Burn]]
 - [[The Verdant Blossom]]

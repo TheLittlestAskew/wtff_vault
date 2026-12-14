@@ -43,6 +43,7 @@ location: "[[The Verdant Blossom]] — staff & storage car"
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | *(Referenced only.)* Still not seen. Bruin: "we didn't see his body, so I'm confident he's alive"; Artie: "He was alive at that time." Whereabouts unknown. |
 | [[Session 10 — We're Having a Hot Spring Episode]] | *(Not seen.)* Artie: "Don't forget Derek. He's in the last car." Tobias, Zarna and Emren found his workshop car of the wrecked [[The Verdant Blossom]] **hastily emptied**: "somebody very quickly gathered a bunch of stuff up in this cart and is no longer here." Crates and a desk with papers; it looked to Tobias like a jeweler's shop. Zarna: "Hopefully that means he's alive." **Whereabouts unknown.** |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | *(Off screen; by Message only.)* Aboard [[The Verdant Blossom]] at the back of the train when it was attacked and derailed. Replied to Artie's Message: "what the is happening?" **Alive** ("Derek's okay"). The session's title comes from Artie's line. |
 | [[Session 06 — The Art of Staying Cool]] | *(No recording; per the written recap.)* Met Artie, Bebo and Zarna again in the staff car of the overnight train (the recap calls him "the artificer from [[The Bloom]]"). Overjoyed Artie used his explosive; Zarna offered the group as "Explosive Field-Testers." Gifted explosive ball-bearings (Zarna), explosive ink with an activator quill (Artie) and a healing-dust light sphere (Bebo). |

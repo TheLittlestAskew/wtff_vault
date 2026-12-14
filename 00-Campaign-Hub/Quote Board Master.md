@@ -16,6 +16,201 @@
 
 ---
 
+## Session 11 — Aggressive Friendship (12/13/2026)
+
+_Regular WtFF session (Adam only; all seven present). Quotes copied verbatim from the session note's Quote Board, in order of occurrence; split-label lines are attributed by context as in the note. OOC lines are marked with the player's first name._
+
+**[[Adam]] (DM, OOC) & Taylor (OOC) · [DM Quip]**
+> "Are we Group K or Group J? Why am I mixing this up? You guys gotta name yourselves, okay?" / "that has to happen organically."
+
+**[[Eliza Duskbloom\|Eliza]] · [Serious]**
+> "I woke up and I was so tired and I couldn't even just function."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "Mags and I are a lot older than we seem, given our heritage. We were around for the Age of Heroes for a large portion of it. We traveled around with a group called the Tree Trimmers,"
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "There were five of us. Me, Mags, Eliza, and two others. And we have not seen Eliza in a very, very long time. We thought we lost her."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Serious]**
+> "But this could either be incredibly dangerous or unbelievably important"
+
+**[[Eliza Duskbloom\|Eliza]] · [Important to Story]**
+> "All I know is each time that I wake up, I am in this small house"
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "The nature of time, chronomancy. I wouldn't begin to know the first thing about it."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Funny]**
+> "This is so far beyond my bailiwick."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Poignant]**
+> "It's different when we're talking about stories, but we were there, and it was bad."
+
+**[[Eliza Duskbloom\|Eliza]] · [Poignant]**
+> "But there's got to be a reason I'm going there in the first place."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Serious]**
+> "I mean, so much in our world happens without reason. If there was reason behind everything happening, what's the reason for all the horrible things that happen?"
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "obviously, none of this is happening according to the plan Mags and I had."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] & [[Emren]] · [Banter]**
+> "Is there a reason that you've stuck around?" / "There are many. Long night."
+
+**[[Emren]] & [[Aiphrumfite ‘Aiph‘\|Aiph]] · [Banter]**
+> "You want the practical answer or you want the philosophical answer?" / "I'm a bit of both kind of gal."
+
+**[[Emren]] · [Important to Story]**
+> "There are some people that I'm not particularly fond of that make my presence up north a little problematic at the moment. That's the practical. Philosophically trying to figure out if those people have a point."
+
+**[[Emren]] · [Serious]**
+> "I think there's a middle ground. Neither good nor evil, just every day."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Funny]**
+> "Tobias likes a lot of people."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "I don't have official capacity to make you an Uprooter. So this is not a formal job offer."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Important to Story]**
+> "there are a lot of people that don't show up for an Uprooter interview. Not many of them come back. Give Garrek my regards."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "We also didn't discuss the pure bullshit that elves live for thousands of years."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Funny]**
+> "You'll thank me one day for this."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Funny]**
+> "Smell the same every time. I don't understand."
+
+**[[Tobias Wolfe\|Tobias]] · [Banter]**
+> "It's how Bruin identifies people."
+
+**Rachel / [[Zarna Morganach\|Zarna]] · [Funny]**
+> "Okay. We find out he is a zombie."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Funny]**
+> "And to be fair, I was the only one awake through all of this."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Banter]**
+> "I think. I think you could assume friendship until something else happens."
+
+**Rachel (OOC) · [Funny]**
+> "The title. Aggressive friendship."
+
+**[[Eliza Duskbloom\|Eliza]] · [Funny]**
+> "Kidnapping and spying on people is not how we make friends."
+
+**[[Isla 'Bruin' Kaplan\|Bruin]] · [Important to Story]**
+> "I cannot yet see through an animal's eyes, but I will be able to too."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "Holy. Holy art gods. That worked."
+
+**[[Zarna Morganach\|Zarna]] · [Banter]**
+> "Maybe you really are a good teacher."
+
+**[[Tobias Wolfe\|Tobias]] · [Poignant]**
+> "It was my mind and his mind, and, like, we're close, but that was super close."
+
+**[[Tobias Wolfe\|Tobias]] · [Serious]**
+> "Then I panic. Then the room freezes. And the longer I stay in the room, or the more panicked I am, the thicker the ice gets."
+
+**[[Tobias Wolfe\|Tobias]] · [Banter]**
+> "I've heard legends of foxes that have nine tails."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "It's. It's an. It's a gnomish game with a stick and a round ball."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "This is also one of my favorite things about. About Will is that he always asks the questions I'd never even consider."
+
+**[[Adam]] (DM) · [Important to Story]**
+> "Not only is this a fey creature, there appears to be some sort of strange necromantic magic attached to Nero. Very, very powerful necromantic magic."
+
+**[[Adam]] (DM) · [Important to Story]**
+> "is both not normal and also had to be imbued by something or someone. Meaning it's not tied to the Find Familiar spell that you know."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "So why did you need to touch my friend?"
+
+**[[Artie (Art) Veyr\|Artie]] · [Funny]**
+> "It's. It's weird. Magic's weird."
+
+**[[Tobias Wolfe\|Tobias]] (his letter) · [Poignant]**
+> "P.S. how is Rowan doing? And just I miss him and Clara."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Poignant]**
+> "I mean, not really, but. We press on."
+
+**[[Aiphrumfite ‘Aiph‘\|Aiph]] · [Poignant]**
+> "I just think he needs other people."
+
+**[[Zarna Morganach\|Zarna]] · [Funny]**
+> "Well, I guess we have to kind of put up with us now, so"
+
+**[[Adam]] (DM) · [Important to Story]**
+> "She's very, very out of it."
+
+**[[Tobias Wolfe\|Tobias]] (to [[Nero]]) · [Poignant]**
+> "If. If it becomes too much, you tell me, and we never do it again. All right?"
+
+**[[Artie (Art) Veyr\|Artie]] · [Banter]**
+> "Well, you asked me to teach you."
+
+**[[Tobias Wolfe\|Tobias]] · [Serious]**
+> "I don't know how my magic works either."
+
+**[[Tobias Wolfe\|Tobias]] · [Important to Story]**
+> "I see the image in my head, like, on a. Like paint on a canvas. It appears to me when I need it, and I create it into existence."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "look at that. I made ice in the Burn"
+
+**[[Artie (Art) Veyr\|Artie]] · [Funny]**
+> "Are you telekinetic and you didn't tell me?"
+
+**[[Artie (Art) Veyr\|Artie]] · [Funny]**
+> "And one, that makes me really jealous."
+
+**[[Tobias Wolfe\|Tobias]] · [Funny]**
+> "So where you spent years and years and years and years and years studying, it just kind of happens for me."
+
+**[[Tobias Wolfe\|Tobias]] · [Important to Story]**
+> "When my emotions go off the rails, off the track, it kind of. It kind of gets a little icy."
+
+**[[Adam]] (DM, OOC) & Rachel (OOC) · [DM Quip]**
+> "This is when you find out that Art is actually the villain." / "No, he's still working with Lux."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "So you do no. Zero points of damage doubled. We'll say you do one."
+
+**[[Adam]] (DM) · [Important to Story]**
+> "you immediately recognize this as, like, teacher, student, like, Artie testing him."
+
+**[[Artie (Art) Veyr\|Artie]] · [Important to Story]**
+> "do it through Nero."
+
+**[[Adam]] (DM) · [DM Quip]**
+> "you know that moment in Hercules where Hades gets hit by like the ice Titan and it's just like this."
+
+**[[Tobias Wolfe\|Tobias]] (Seth; "gods." falls on Adam's label) · [Important to Story]**
+> "He looks at. He looks at Nero and says, we're" / "gods."
+
+**[[Adam]] (DM, OOC) · [DM Quip]**
+> "If we're doing achievements, Will gets an achievement for the first PvP moment of the campaign."
+
+**Seth (OOC) · [Funny]**
+> "He has no strength at all."
+
+**Seth (OOC) · [Funny]**
+> "The magic is weird. Magic is weird."
+
+---
+
 ## Session 10 — We're Having a Hot Spring Episode (11/29/2026)
 
 _Regular WtFF session (Adam only; Lydia appears absent). "The attacker" is the unnamed Genasi from S09 (species per Adam only). Quotes copied verbatim from the session note's Quote Board, in order of occurrence; split-label lines are attributed by context as in the note._

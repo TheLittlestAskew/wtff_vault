@@ -10,6 +10,13 @@ first_appearance: "[[Session 01 — Winds in the East]]"
 
 ## Description / Appearance
 - *(S01)* A **white fox** whose fur is stained with **blue paint** (matching [[Tobias Wolfe|Tobias]]'s cobalt paint). Rides on Tobias's shoulders.
+- *(S11)* Makes **"that wolf squeak sound or fox squeak sound"**; **"barks in a really cute way"** after his ice blast (Adam).
+
+## Nature (S11)
+- *(S11)* **Artie's Identify** (Adam ruled it can target a familiar): "this is some type of fey creature instead of a beast. And it appears to have all of the properties that any familiar would... there appears to be some sort of strange necromantic magic attached to Nero. Very, very powerful necromantic magic," "like if you walk into a room with like a Geiger counter."
+- *(S11)* **Arcana 12** (Adam's add-on to Identify): the necromantic magic "is both not normal and also had to be imbued by something or someone. Meaning it's not tied to the Find Familiar spell that you know." *(Revises S02's "innate Find Familiar" read; both kept.)*
+- *(S11)* **Type:** fey per Identify; Seth (above table) suggested celestial, and Adam allowed "it could be celestial." Both recorded; not resolved. Seth: "Is Nero part dragon or something?" / Adam: "We'll find out on the next episode."
+- *(S11)* **Shares senses with Tobias** (Tobias saw through his eyes for the first time) and **can channel Tobias's ice**: on "do it through Nero," "a blast of ice comes out of Nero's mouth."
 
 ## Behavior
 - *(S01)* "Chuckles"; fetches food for Tobias.
@@ -26,6 +33,7 @@ first_appearance: "[[Session 01 — Winds in the East]]"
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | At dinner at the Cindervale Inn, [[Pyre Stone]]: **Tobias saw through his eyes for the first time**; Nero's head snapped around and he squeaked as Tobias fell out of his seat. **Artie cast Identify on him** (fey; imbued "very, very powerful necromantic magic," not tied to Find Familiar). At the Ashen Garden shrine Tobias couldn't reach him (13); after Artie's punch and "do it through Nero," **Nero blasted Artie with ice** from the base of the tree (Artie's fist frozen; no damage) and barked. Tobias: "we're gods." ⚠️ Adam said "Artie's eyes... go completely white" just before the blast (likely Nero's; F19, kept as said). |
 | [[Session 10 — We're Having a Hot Spring Episode]] | With Tobias out of the library car and along the wrecked train. At the Scoria Baths in [[Pyre Stone]] floated in the middle of the spring "like a cloud" ("Where I go, he goes," Tobias). |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]: sniffed the Goliath bartender's hand and hid; ate Tobias's breakfast. [[Emren]] (Nature 16) found him "a little different than foxes that you've seen before." In the derailment Tobias clutched him; afterward whistled onto Tobias's head. Alive, in the wrecked parlor car. |
 | [[Session 08 — There Is Another You]] | Sent behind the bar by [[Tobias Wolfe\|Tobias]] when Mags's brambles erupted; later jumped onto Tobias's shoulders. |
@@ -39,3 +47,4 @@ first_appearance: "[[Session 01 — Winds in the East]]"
 ## Related
 - [[Campaign Dashboard]]
 - [[Tobias Wolfe]]
+- [[Session 11 — Aggressive Friendship]]

@@ -56,6 +56,9 @@ sub_class: Frost Sorcery
 - *(S10)* "The old man who taught me to be a jeweler" (name garbled in the transcript, F16); [[Derek]]'s emptied workshop car reminded him of that workshop.
 - *(S10)* "You definitely sound like Roan and Clara. They didn't like surprises" ("Roan" ≤50% first-seen; no link to WtFR's Rowan asserted).
 - *(S10)* "I have a friend who wants to be an apothecary."
+- *(S11)* **An orphanage in [[Cardona]]: "The Veil Orphanage"** (≤50%; may be "Vale"; no link to Headmistress Vale asserted). He sends it a letter about his adventures and **10 gold**.
+- *(S11)* **Childhood friends Rowan and Clara:** "P.S. how is Rowan doing? And just I miss him and Clara"; at the shrine he reminisces to Nero about "afternoons with Clara and Rowan." This Rowan is **not** the WtFR PC (S10's "Roan" ≤50% likely the same name; not merged).
+- *(S11, Seth)* "He has not had many people he can trust, and Artie was one of the few."
 
 ## Personality
 - *(S01)* **Naive, gentle**; an artist who wants to "see it all… live it all" and to **"find home."**
@@ -101,6 +104,12 @@ sub_class: Frost Sorcery
 - *(S10)* **Frosts the whiskey bottle** each time it comes back to him ("Don't want hot whiskey"); Seth called it "cryomancy" (no spell name confirmed, F22).
 - *(S10)* **"I want to paint it"** (the Burn's capital, read aloud from the vault page).
 - *(S10)* **Openly questions Aiph:** "Are we 100 sure that Aiph is being 100 truthful with us about things?" (player-voiced banter at the spring; not a finding).
+- *(S11)* **Casts in Primordial,** not Common ("Tobias doesn't cast in Common. He casts in Primordial"); can cast in other languages; translated Artie's spell papers.
+- *(S11)* **His magic is image and creation:** "I see the image in my head... Like paint on a canvas. It appears to me when I need it, and I create it into existence." "I don't know how my magic works either."
+- *(S11)* **Emotion sets off the ice:** "When my emotions go off the rails, off the track, it kind of. It kind of gets a little icy. If I'm scared, if I'm angry... even too happy or excited. Ice or snow appears."
+- *(S11)* **"I kind of don't like people."**
+- *(S11)* **Protective of [[Nero]]:** "If it becomes too much, you tell me, and we never do it again"; "So why did you need to touch my friend?"
+- *(S11)* Teases Artie (his nudity; "Why do I get the feeling I'm your guinea pig?"); "the pure bullshit that elves live for thousands of years."
 
 ## Inventory / Loot
 | Item | Status | Session Acquired |
@@ -140,6 +149,9 @@ sub_class: Frost Sorcery
 | Bottle of Dwarven fire whiskey ("I got at the last tavern") | Shared at the hot spring; partly drunk | [[Session 10 — We're Having a Hot Spring Episode]] |
 | The emerald and the sapphire (Seth: "kept the emerald and the sapphire because he likes shiny things"; ⚠️ conflicts with S07's emerald deposited in Bebo's bag, F28) | Held (player-stated) | [[Session 10 — We're Having a Hot Spring Episode]] |
 | Condition: exhaustion −1 and a long rest's benefit; no sleep needed for 8 hours (Scoria Baths d12 of 10) | Condition | [[Session 10 — We're Having a Hot Spring Episode]] |
+| A letter and **10 gold** (sent to the Veil Orphanage, [[Cardona]], from the refuge's letter tent) | Given Away | [[Session 11 — Aggressive Friendship]] |
+| Bottle of fire whiskey | About half the bottle gone | [[Session 11 — Aggressive Friendship]] |
+| Condition: 1 damage from Artie's punch (blood from a nostril) | Condition | [[Session 11 — Aggressive Friendship]] |
 
 ## Relationships
 - **↔ [[Nero]]:** his white-fox companion, who fetched him food during the mingling. Nero served as perimeter lookout outside the tavern (S02); detected Lute approaching at Perception 17.
@@ -184,10 +196,16 @@ sub_class: Frost Sorcery
 - **↔ [[Artie (Art) Veyr|Artie]] (S10):** Apologized to the unconscious Artie and took the potions back; jabbed him as "the guy who knew the woman who stabbed Mags before the rest of us did" (Will: "that's not how it happened"); at the end, **tipped his hat and shook Artie's hand** when Emren didn't.
 - **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S10):** Recapped the theft ("she stole something from Aiph and just was like see y' all later") and asked whether Aiph is "100 truthful"; "Aiph is in love with Mags. So I'm assuming they're communicating constantly" (banter).
 - **↔ [[Hans]] (S10):** Wears the conductor's spare hat: "Look at me. Look at me. I am the conductor now."
+- **↔ [[Nero]] (S11):** Saw through Nero's eyes for the first time ("It was my mind and his mind, and, like, we're close, but that was super close"); couldn't reach him at the shrine (13); then, told "do it through Nero," channeled his ice through Nero's mouth at Artie. "we're gods."
+- **↔ [[Artie (Art) Veyr|Artie]] (S11):** Teacher and student. Artie's advice let him see through Nero; Artie's third Mage Hand paper worked for him; Artie lifted a rock test out of him, then **punched him** (nat 20, 1 damage) to provoke his magic. Tobias froze the shrine and Nero blasted Artie. Seth: Artie "was one of the few people he thought he could trust." Artie: "that makes me really jealous."
+- **↔ [[Emren]] (S11):** Speaks up for him: "He didn't take off after the train derailed. He made sure Nero and I were okay"; "you kind of kidnapped him" (to the party).
+- **↔ [[Isla 'Bruin' Kaplan|Bruin]] (S11):** "It's how Bruin identifies people." She arrived at the shrine mid-lesson and waited.
+- **↔ Rowan and Clara (S11, backstory):** His childhood friends; asks after Rowan in his letter and misses them both.
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | Dressed for dinner at the Cindervale Inn; asked where to send a letter (refugee row). With Artie's coaching **saw through [[Nero]]'s eyes** (d20 + Charisma 23), panicked and fell out of his seat. Artie cast Identify on Nero (fey; imbued necromantic magic). At the refuge sent a letter and **10 gold** to the Veil Orphanage, [[Cardona]]. At the Ashen Garden shrine failed to reach Nero (13); Artie's **three Mage Hand versions**: nothing (21), nothing (20), then **it works** (24). **Lifted a rock with ice by intention** (23, advantage; no words, no focus): "I made ice in the Burn." Artie punched him (nat 20, 1 damage); **Con save natural 2 (8): the shrine froze over**, Artie's feet stuck. Ice burst from his hands and fell as rain (Insight 10). On "do it through Nero," rolled d20 + spellcasting + d4 = **26**: **Nero blasted Artie with ice** (no damage; Artie's fist frozen). "we're gods." |
 | [[Session 10 — We're Having a Hot Spring Episode]] | Out of the library car with Emren under Pass without Trace (Stealth 35). Took both healing potions back from the unconscious Artie. Introduced Emren to the party and Aiph. Cast Dancing Lights down the train; spotted the survivors and the conductor (Perception 19). Searched the front of the train: [[Derek]]'s workshop car emptied (Investigation 22, natural 20); the conductor's compartment (20): **took a spare hat and a uniform**. Insight 24 on Zarna over the **five library books**, which he "checked out" with his Uprooter coin. Walked to [[Pyre Stone]]. At the Scoria Baths: d12 of 10 (exhaustion −1, long rest), Nature 18; wore the hat in the water, shared his fire whiskey (frosting the bottle), asked about Emren, Aiph and the Burn (his first time out); tipped his hat and **shook Artie's hand**. A DDB-only "dex" check of 20 has no matching moment on air (F30). |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]] for [[The Burn]]. **Panicked on a roll of 1 and pulled the emergency brake** when an old woman boarded in Eliza's place. Insight 19 on Aiph and old Eliza ("Too early in the morning for growling"). Breakfast with the Goliath bartender, also named Tobias, who called him "Uprooter." In the parlor car found a book on elemental magic (Investigation 22) and **the Age of Harmony** (14); met [[Emren]] (the pink-grass bookmark; names exchanged). Failed the derailment Dex save (9) for 15 bludgeoning ("I'm almost dead"); the parlor car flipped three times. Round 1: lost control on an 11 (a rail and a table froze, "And that's it"), put [[Nero]] on his head, found the exit, **drank his healing potion**. Round 2: gathered books (Investigation 19). Ends ~50 m from the rest of the party, with Emren. |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. At the stab, gripped the bar and kept from freezing the whole tavern; failed CON save (8): **his lower legs froze in place** and a catapulted table flew over his head. Sent [[Nero]] behind the bar. Perception 22: Auriron's prayer is a Primordial dialect he can't place. Vetoed fire in the tavern. Zarna chipped him free. At the riverbank: "Are all relationships that traumatic?"; read Mags as assessing them (Aiph agreed); agreed to keep "our business our business." Festival clothes, marigold crown; slow-danced with [[Lute]] and talked about the parts of themselves they can't control; painted matching wrist symbols and gave her a flower from his crown. |
@@ -200,6 +218,17 @@ sub_class: Frost Sorcery
 | [[Session 01 — Winds in the East]] | Interviewed; tracked down food (Nero fetched a bowl) and sketched the room. The WtFF party’s strongest perceiver — and the **only** WtFF PC to read the charged look between the recruiters at the split. Selected into Group K. |
 
 ## Key Quotes
+> **[[Session 11 — Aggressive Friendship]]**
+> "It was my mind and his mind, and, like, we're close, but that was super close." — *Poignant*
+>
+> "P.S. how is Rowan doing? And just I miss him and Clara." *(his letter)* — *Poignant*
+>
+> "I see the image in my head, like, on a. Like paint on a canvas. It appears to me when I need it, and I create it into existence." — *Important to story*
+>
+> "When my emotions go off the rails, off the track, it kind of. It kind of gets a little icy." — *Important to story*
+>
+> "He looks at. He looks at Nero and says, we're" / "gods." — *Important to story*
+
 > **[[Session 10 — We're Having a Hot Spring Episode]]**
 > "pleasure to meet you. Pleasure to survive whatever this was. But those loud, loud idiots in the other car are my friends, and I need to go make sure that they're alive." — *Poignant*
 >
@@ -273,6 +302,8 @@ sub_class: Frost Sorcery
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
 - [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Session 11 — Aggressive Friendship]]
 - [[Pyre Stone]]
+- [[Cardona]]
 - [[Hans]]
 - [[Emren]]

@@ -15,6 +15,41 @@ tags:
 
 ---
 
+> [!quote]- Session 11 — Aggressive Friendship (12/13/2026)
+> *[[Session 11 — Aggressive Friendship|The same smell, and the cold one's fox]]*
+>
+> We got out of the spring and got dressed, because the tall one says nobody serves you without pants. Fair.
+>
+> Eliza came down the stairs at the inn and she was Eliza. Ours. I went straight over and smelled her before anybody could stop me. Same as always. Same as every time. I don't understand it, and I said so. The wizard leaned over and took a sniff of her too, like he could learn it by copying me. He can't. The cold one told the table it's how I know people. He's right.
+>
+> She told us it's been happening to her for years. She wakes up somewhere else, in a small house, so weak she can barely get out of the bed, and her magic won't come. Outside it doesn't look like here. Nothing is overgrown there. Sometimes she's gone a day, sometimes a week, and it's coming more often than it used to. Her parents say an old woman shows up in her place while she's gone. Her things go with her. Aiph made her a tea and she says it helped.
+>
+> So the old woman and our Eliza trade places. Two people, one bed. I'll have to learn what that smells like.
+>
+> Nobody had told her about the train. So we told her. I told her about the woman in the wreck, the one who was upset we weren't all dead, and how she left before I could hit her. I was the only one awake through all of it. Then I told her about the man behind the bar, the other one with the cold one's name, and that he died, and the table went quiet. I'm sorry. I shouldn't have said it like that.
+>
+> We haven't seen Derek. We didn't see his body either, so I'm counting him alive.
+>
+> The stone man sat by himself with a book. The tall one says we offered him a place; the wizard says he already said yes. Being on the team doesn't put us in charge of who joins it. That's Aiph's call, not ours. I told the cold one I assume friendship until something else happens.
+>
+> Then the cold one wanted to see out of his fox. The wizard told him to close his eyes and just do it. And he did. The fox's head snapped around, and a breath later the cold one was on the floor. Too much, he said. Two minds too close together. I can't do that yet. I will. I said so, and they all looked at me like I'd grown a second head. I just know.
+>
+> The wizard asked to touch the fox. He laid his hand on its back and then snatched it away, the way you pull back from a stove. He said it's like his bird but different, and he couldn't say how. Magic's weird, he said. The cold one wanted to know why anybody needed to touch his friend.
+>
+> Then everybody scattered. The cold one went to send a letter. The tall one and Eliza went looking for Aiph, who had gone out. The wizard went after the cold one. I stayed and practiced: eyes shut, reaching for an animal, trying to look out of it. Nothing yet. I don't want a bird or a fox of my own. I want to be able to borrow one.
+>
+> When I walked into the garden with the big tree, the wizard was hitting the cold one in the face and telling him to do it again. Blood came out of the cold one's nose and the whole garden iced over in one breath. The wizard's feet stuck to the ground. I froze too, for a second. Then I went over fast.
+>
+> I looked at the wizard's face, and I know what that is. A teacher hitting a student to see what comes out of him. I grew up on it. So I waited.
+>
+> The cold one's hands filled up with ice before he even meant them to, and it shot straight up and came back down as rain, because this town is too warm to keep it. The wizard grabbed his wrist, told him to do it through the fox, and swung again. He missed. Then the fox opened its mouth and ice came out of it, right at the wizard, and his fist froze solid a hand's width from the cold one's face. The fox barked like a pup that had just learned a trick.
+>
+> The cold one looked at it and said, we're gods.
+>
+> *I waited. That's what you do while the teacher is still teaching.*
+
+---
+
 > [!quote]- Session 10 — We're Having a Hot Spring Episode (11/29/2026)
 > *[[Session 10 — We're Having a Hot Spring Episode|The handful, and the hot water]]*
 >

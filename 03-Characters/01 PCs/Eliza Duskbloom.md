@@ -8,7 +8,9 @@ sub_class:
 
 # Eliza Duskbloom
 
-> **Status (S09, 11/15/2026): missing in-world.** She did not board [[The Verdant Blossom]]; Aiph: "The Eliza we know is nowhere near here. I don't know where she is." Her ancestor, **old Eliza**, took her place, and **Lydia now plays old Eliza** (see [[#Old Eliza (S09)]] below). No page exists for old Eliza yet (Taylor to decide).
+> **Status (S11, 12/13/2026): back in-world; Lydia plays Eliza Duskbloom again ("young Eliza," Adam).** She woke in Aiph's room at the Cindervale Inn, [[Pyre Stone]], where old Eliza had been. The two swap places; Eliza says it has happened "for the past few years." Old Eliza is gone again (whereabouts unknown). See [[#Old Eliza (S09)]].
+>
+> *Previous status, kept for history:* **(S09, 11/15/2026): missing in-world.** She did not board [[The Verdant Blossom]]; Aiph: "The Eliza we know is nowhere near here. I don't know where she is." Her ancestor, **old Eliza**, took her place, and **Lydia now plays old Eliza** (see [[#Old Eliza (S09)]] below). No page exists for old Eliza yet (Taylor to decide).
 
 ## Description / Appearance
 - *(S01)* A **very young elf**; **curly brown hair** braided to one side.
@@ -19,6 +21,11 @@ sub_class:
 - *(S01)* **Forest-raised**, unused to people. Senses the world changing and wants answers.
 - *(S01)* **Both recruiters uncannily feel they “know” her** despite never having met; [[Margaret “Mags” HoneyThatcher|Mags]] pre-selected her by a silent look.
 - *(S02)* [[Aiphrumfite 'Aiph'|Aiph]] said Eliza “looks so familiar” during the Group K orientation. Eliza denied knowing her (Persuasion/Deception: 19 — Aiph narrowed eyes but let it go). The nature of their connection remains [Unknown/Ambiguous].
+- *(S11)* **She swaps places with old Eliza, and has "for the past few years":** a day to a week at a time ("Sometimes it's just for a day. Other times it could be for a week"), once every three or four months before and "more often than it used to" now. She wakes "so weak" in "this small house"; outside, "it doesn't look like it is here... Everything is overgrown here and it's not there." She can't get her magic to work there and has barely left the house.
+- *(S11)* **Her parents** say "that older woman... appears where I was"; they "maybe have an idea but... have been kind of hush about it."
+- *(S11)* **Her "trinkets and my bags" travel with her** when she swaps.
+- *(S11)* **Why she joined the Uprooters:** "A couple times. That's why I decided to join the Uprooters," "to maybe figure out why it's happening."
+- *(S11)* Aiph's **hypothesis** (not fact): "you're somehow time traveling and you're appearing in the Age of Heroes."
 
 ## Personality
 - *(S01)* **Extremely timid**; twists her fingers when unsure.
@@ -33,6 +40,9 @@ sub_class:
 - *(S05)* **Writes nonstop in her journal when shaken** (after the vision) [02:36:25].
 - *(S08)* **Chooses the shy one:** picked out a shy, frozen-in-indecision Air Genasi to dance with ("Would you like to dance with me?") and had to take the lead ("the I'm leading position") [02:03:27]–[02:04:33].
 - *(S08)* **Cries at goodbyes:** at Lute's farewell, "Always make sure you look for the good stuff and take care of yourself and stay alive" [02:48:46].
+- *(S11)* **Wary on returning;** afraid in the other place ("how afraid I've been").
+- *(S11)* **Wants to act:** "What if there's something I can help?"; "there's got to be a reason I'm going there in the first place."
+- *(S11)* **Calls out the party's methods:** "Kidnapping and spying on people is not how we make friends."
 
 ## Inventory / Loot
 | Item | Status | Session Acquired |
@@ -46,6 +56,7 @@ sub_class:
 | Journal (the vision written down) | Carried | Seen [[Session 05 — The Bloody Truth]] |
 | Share of the party gold pool (600 gp, tracked by [[Artie (Art) Veyr\|Artie]]) | Party funds | [[Session 05 — The Bloody Truth]] |
 | Green corset dress (festival wear) | Held | [[Session 08 — There Is Another You]] |
+| Aiph's tea canister ("a little ball canister... stuff to make tea"; to brew "If you transfer again") | Held | [[Session 11 — Aggressive Friendship]] |
 
 ## Relationships
 - **↔ [[Lute]]:** Lute declared the two of them “best friends” and compared trinkets (a cross-party WtFR↔WtFF bond); Eliza was alarmed watching Lute “talk to herself.” *(S02)* Gave Lute a butterfly trinket from her belt before going upstairs.
@@ -62,6 +73,10 @@ sub_class:
 - **↔ Air Genasi (unnamed; possibly "Echo," F19) (S08):** Her festival dance partner; shy, white-haired, finely dressed; she led, and they floated for a moment to keep from falling. Later joined near Bebo and [[Sage]].
 - **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S08):** Agreed (thumbs up) to keep "our business our business." Aiph watched her dance from the bar.
 - **↔ [[Constance]]:** *(S03)* Met the magic-shop owner in the conservatory car while harvesting carrots (identified the window-bed stalks, Nature 17; growth magically aided, Nature 13).
+- **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S11):** Aiph restored her with a "special brew," confided that she and Mags were in the Age of Heroes with old Eliza in the Tree Trimmers, gave her the tea canister, and asked her to keep it "within our current group." Eliza (Insight 18) sensed "actual, honest to goodness fear."
+- **↔ [[Zarna Morganach|Zarna]] (S11):** "Eliza, you're back where have you been?" Went together to find Aiph at the Pyrostone Market fire (Investigation 19 found her).
+- **↔ [[Isla 'Bruin' Kaplan|Bruin]] (S11):** Bruin smelled her on her return ("Smell the same every time") and told her about the derailment.
+- **↔ [[Emren]] (S11):** Noticed by him as "a younger woman that you have not met"; she objected to the party's "Kidnapping and spying."
 
 ## Old Eliza (S09)
 *Lydia's character from S09 on. Labeled "old Eliza" (Adam's own term [01:13:38]); her own name is given only as "Eliza" ("I'm Eliza."). Recorded here, not on a separate page, until Taylor decides whether she gets one.*
@@ -88,6 +103,8 @@ sub_class:
 
 **S10 events (Lydia appears absent; old Eliza unconscious all session):** Found still "sitting there unconscious" in the flipped bar car, cold to the touch but breathing (Artie, Perception 17); tipped over when Artie nudged her and Aiph caught her. Aiph: "It appears whatever sort of magic has this version of Eliza, whatever sort of magic brought her here has drained a lot from her." Carried by [[Isla 'Bruin' Kaplan|Bruin]] to [[Pyre Stone]]; Aiph "will set her up in her in Aiph's room and monitor her magically." Adam kept the session short "without Eliza" so she would not miss things. ⚠️ Adam also said "Bruin and Eliza will see her at least go in the bag" as the attacker struck [00:04:55], though she is then found unconscious where she sat; both kept, not reconciled.
 
+**S11 (swapped out):** Gone; Eliza Duskbloom wakes in Aiph's room where old Eliza had been. Aiph: "The woman that was here in place of you, her name is Eliza... She was once a very close friend of me and Mags"; "a rather important part of the group"; one of the five **Tree Trimmers** ("Me, Mags, Eliza, and two others... We thought we lost her"). Aiph never got to talk with her: "She was so exhausted"; the swap came with "no fanfare... no magic." Eliza's parents say an older woman appears in her place when she is gone. ⚠️ S09 framed old Eliza as our Eliza's ancestor ("great-great-something granddaughter"); S11 frames a swap. Both kept, not reconciled. Whereabouts [Unknown/Ambiguous].
+
 **Inventory:** staff.
 
 **Relationships:** [[Aiphrumfite ‘Aiph‘|Aiph]] (former companion; does not remember her; healed her). [[Isla 'Bruin' Kaplan|Bruin]] (hostile sniff; the staff). [[Zarna Morganach|Zarna]] (steered by the arm; Spare the Dying). [[Margaret “Mags” HoneyThatcher|Mags]] (named by Aiph as a former best friend; no interaction).
@@ -95,6 +112,7 @@ sub_class:
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | *(Lydia back as Eliza Duskbloom.)* **Returns:** wakes lightheaded in Aiph's room at the Cindervale Inn, [[Pyre Stone]]; Aiph's tea restores her magic ("crackling with potential," Adam). Tells Aiph about the swaps; hears about the Age of Heroes and the Tree Trimmers; **Insight 18** (DDB ✓) senses Aiph's fear; receives the tea canister; asked to keep it in the group. At dinner explains the swaps to the party and is caught up on the derailment. With Zarna, finds Aiph at the Pyrostone Market fire (Perception 11, Investigation 19, Perception 7; all DDB ✓); Zarna tells Aiph about Emren. |
 | [[Session 10 — We're Having a Hot Spring Episode]] | **Still missing;** no news. *(Old Eliza, unconscious all session, was carried to [[Pyre Stone]] and is in Aiph's care; see the Old Eliza section.)* |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | **Missing.** Did not board [[The Verdant Blossom]]; her ancestor old Eliza boarded in her place. [[Orin]] found her guest-cabin room empty, a staff member turning the bed. Aiph: "The Eliza we know is nowhere near here... whatever this is, is tied to her." Artie wore her face (Disguise Self) briefly. See [[#Old Eliza (S09)]]. |
 | [[Session 08 — There Is Another You]] | *(Lydia back.)* Joint crossover in [[Rhusatatiam]]; no combat. Outside the dome with the party at the stab; went with Aiph to the riverbank and agreed (thumbs up) to keep "our business our business." Festival: green corset dress, hair down with her flowers; spotted a shy Air Genasi (Perception 16) and led the dance. Tearful goodbye with [[Lute]]. Whether her S07 exit upstairs was addressed is not stated. |
@@ -107,6 +125,15 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Interviewed; both recruiters felt they knew her. Watched Lute’s inner-voice moment. Selected into the WtFF party (Group K). |
 
 ## Key Quotes
+> **[[Session 11 — Aggressive Friendship]]**
+> "I woke up and I was so tired and I couldn't even just function." — *Serious*
+>
+> "All I know is each time that I wake up, I am in this small house" — *Important to story*
+>
+> "But there's got to be a reason I'm going there in the first place." — *Poignant*
+>
+> "Kidnapping and spying on people is not how we make friends." — *Funny*
+
 > **[[Session 10 — We're Having a Hot Spring Episode]]** *(Aiph, of old Eliza)*
 > "It appears whatever sort of magic has this version of Eliza, whatever sort of magic brought her here has drained a lot from her." — *Important to story*
 
@@ -133,3 +160,5 @@ sub_class:
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
 - [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Session 11 — Aggressive Friendship]]
+- [[Pyre Stone]]

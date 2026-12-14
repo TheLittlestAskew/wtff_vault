@@ -6,15 +6,15 @@
 | Speaker | Campaign Total | Most Common |
 |---|---|---|
 | [[Aiphrumfite ‘Aiph’\|Aiph]] / [[Adam]] (IC) | Several (S01) + 6 (S05) + 1 (S08) + 3 (S09) | fuck / fucking / God |
-| [[Adam]] (OOC) | Several (S01) + 3 (S02 062826) + 2 (S04) + 1 (S05) + 4 (S07) + 1 (S08) + 17 (S09; mixed DM narration / OOC) + 2 (S10; narration / label) | fuck / shit / gosh / hell / God |
+| [[Adam]] (OOC) | Several (S01) + 3 (S02 062826) + 2 (S04) + 1 (S05) + 4 (S07) + 1 (S08) + 17 (S09; mixed DM narration / OOC) + 2 (S10; narration / label) + 1 (S11; label) | fuck / shit / gosh / hell / God |
 | [[Adam]] (DM — roleplay / narrator) | 2 (S02 pre-campaign) | fucked up / the fuck |
 | [[Margaret “Mags” HoneyThatcher\|Mags]] (IC) | 3 (1 S01 + 2 S02 062826) + 1 (S08) | fucking / shitless / fuck / pissed |
 | [[Alec]] (DM, OOC) | 1 (S02 062826) | shit |
-| [[Artie (Art) Veyr\|Artie]] / Will (OOC) | 2 (1 S01 + 1 S02 062826) + 4 (S05; 1 IC) + 3 (S09) + 2 (S10; 1 IC) | fuck / God |
-| [[Tobias Wolfe\|Tobias]] / Seth (OOC) | 1 (S02 062826) + 3 (S04) + 20 (S05; mixed IC/OOC) + 2 (S07) + 7 (S08) + 14 (S09; mixed IC/OOC) + 3 (S10; mixed IC/OOC) | God / fuck / hell / Jesus |
+| [[Artie (Art) Veyr\|Artie]] / Will (OOC) | 2 (1 S01 + 1 S02 062826) + 4 (S05; 1 IC) + 3 (S09) + 2 (S10; 1 IC) + 2 (S11; 1 IC, 1 label) | fuck / God / damn |
+| [[Tobias Wolfe\|Tobias]] / Seth (OOC) | 1 (S02 062826) + 3 (S04) + 20 (S05; mixed IC/OOC) + 2 (S07) + 7 (S08) + 14 (S09; mixed IC/OOC) + 3 (S10; mixed IC/OOC) + 6 (S11; mixed IC/OOC) | God / fuck / hell / Jesus |
 | [[Tobias Wolfe\|Tobias]] (IC) | 1 (S02 062826) + 1 (S07) | ass |
 | Aldin Forgehill (NPC, S01) | 1 (S01) | fucking |
-| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] (OOC / table) | 4 (S03) + 8 (S04; 2 of them IC) + 4 (S05) + 2 (S07) + 5 (S08) + 9 (S09) + 4 (S10) | God / damn / shit / hell |
+| Taylor / [[Isla 'Bruin' Kaplan\|Bruin]] (OOC / table) | 4 (S03) + 8 (S04; 2 of them IC) + 4 (S05) + 2 (S07) + 5 (S08) + 9 (S09) + 4 (S10) + 1 (S11) | God / damn / shit / hell |
 | [[Adam]] (DM — roleplay / narrator) | 2 (S02 pre-campaign) + 3 (S03) + 2 (S04) + 4 (S05) | God / heck / "smart asses" |
 | Rachel / [[Zarna Morganach\|Zarna]] (OOC / table) | 6 (S04) + 16 (S05; mixed IC/OOC) + 6 (S07) + 6 (S08) + 8 (S09) + 4 (S10) | shit / hell / God / damn |
 | Justin / [[Emren]] (table) | 2 (S09) | hell / God |
@@ -31,6 +31,27 @@ _Counts marked “Several” are not exactly enumerable from the transcript; tot
 **Per-session header format:** `## Session [##] — [Title] ([MM/DD/YYYY])`
 
 **Per-session columns:** Speaker · Curse Word · Frequency · Context
+
+---
+
+## Session 11 — Aggressive Friendship (12/13/2026)
+
+_Regular WtFF session (Adam only; all seven present). Counts exclude the omitted personal passages and the break's background ad audio. Split-label words are listed under the label they fall on. Copied from the session note's Profanity Record._
+
+| Speaker | Curse Word | Frequency | Context |
+|---|---|---|---|
+| Will / [[Artie (Art) Veyr\|Artie]] | "damn" | 1 | "ah, damn it" (Artie after the refused handshake). |
+| Will (label) | "shitty" | 1 | "I rolled so shitty" (sentence begins on Seth's label; likely Seth's). |
+| Seth / [[Tobias Wolfe\|Tobias]] | "bullshit" | 1 | "the pure bullshit that elves live for thousands of years." |
+| Seth / [[Tobias Wolfe\|Tobias]] | "God" ("Oh, God" / "Oh, God's") | 3 | Reacting to Artie's spell plan (×2); a low roll. |
+| Seth / [[Tobias Wolfe\|Tobias]] | "Jesus" | 1 | "I'm glad I have advantage. Jesus." |
+| Seth | "hell" | 1 | "Oh, hell" (OOC reaction). |
+| Taylor (label) | "hell" | 1 | "What the hell? Tobias" (the bartender's death). |
+| [[Adam]] (DM) label | "God" | 1 | "Oh my God." as play ends (speaker unclear). |
+
+_Not counted: "Holy art gods" [01:09:46] (in-world oath); "we're gods" (Tobias); "if I'm hell" [02:26:48] (garbled); truncated "Son of a." and "What the."_
+
+**Session 11 total:** 10.
 
 ---
 

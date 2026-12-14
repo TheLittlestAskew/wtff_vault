@@ -8,6 +8,29 @@
 
 ---
 
+## Session 11 — Aggressive Friendship (12/13/2026)
+
+> Social / downtime session in [[Pyre Stone]]; no combat loot. Earlier holdings (bag of holding contents, Heliolite, the S10 books) are not re-listed. Adam (above table): Bebo's letter is in the bag of holding, which Artie holds; its contents are still unknown.
+
+| Character/Owner | Item/Artifact | State/Context |
+|---|---|---|
+| [[Eliza Duskbloom\|Eliza]] | Aiph's tea canister ("a little ball canister... stuff to make tea") | NEW. Gift from [[Aiphrumfite ‘Aiph‘\|Aiph]]: "If you transfer again, try to make some of this." Its tea restored her this session. Held. Session 11. |
+| [[Eliza Duskbloom\|Eliza]] | Her "trinkets and my bags" | Travel with her when she swaps (Eliza). Held. |
+| [[Emren]] | Uprooter coin ("the U and the P for Uprooters") | NEW. From Aiph; "this is not a formal job offer." In his bag. Held. Session 11. |
+| [[Emren]] | Unknown flower ("really thin black stems... small red buds... really nice and warm to the touch") | NEW. From the Ashen Garden, growing in molten rock; in a small bag. Justin's inventory note: "Black stock flower from Lava Rocks" (≤55%). Unidentified; Adam to identify next session. Held. Session 11. |
+| [[Emren]] → Aiph | Note from Garrek Timberlane | Given to Aiph. Given Away. Session 11. |
+| [[Emren]] | Book; writing instrument and parchment | Pre-existing. Held. |
+| [[Tobias Wolfe\|Tobias]] | A letter and **10 gold** | Sent to the Veil Orphanage (≤50%), [[Cardona]], from the refuge's letter tent (~1 gold per letter). Given Away. Session 11. |
+| [[Tobias Wolfe\|Tobias]] | Fire whiskey | About half the bottle gone. Partly consumed. |
+| [[Artie (Art) Veyr\|Artie]] | Three spell papers (Mage Hand variants) | NEW. Written for Tobias's test. Used. Session 11. |
+| [[Artie (Art) Veyr\|Artie]] | A physical letter | Sent off with [[Orin]]; recipient unstated. Given Away. Session 11. |
+| [[Artie (Art) Veyr\|Artie]] (bag of holding) | Letter from Bebo | Confirmed in the bag (Adam, above table). Contents unknown. Stored. |
+| [[Aiphrumfite ‘Aiph‘\|Aiph]] | Notepad, quill and ink; a gold coin left at the bar | Writing alone; the drink she ordered went untouched. NPC items. |
+
+> *Do not infer additional properties of these items beyond what was shown.*
+
+---
+
 ## Session 10 — We're Having a Hot Spring Episode (11/29/2026)
 
 > From the wreck of [[The Verdant Blossom]] to Pyre Stone (spelling unconfirmed). **Resolves the S09 open question:** [[BE-BO (Botanical Energy Balance Operator)|Bebo]] left the party its **bag of holding** (party bank) with the party gold, the **goggles of night** and **a note**; Aiph handed it over and **Artie holds it** ("for the sake of brevity," Adam). Will plans to fill in the D&D Beyond party inventory after the session. The S07 contents (600 gold, the emerald, scales) are not restated item by item. ⚠️ Seth says Tobias "kept the emerald and the sapphire" (F28), which conflicts with S07's emerald deposited in the bag; both preserved.

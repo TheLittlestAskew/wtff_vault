@@ -54,7 +54,27 @@
 **Session:** [[Session 10 — We're Having a Hot Spring Episode]] [00:02:40]
 **Context:** Re-posting initiative at the top of the session; [[Artie (Art) Veyr|Artie]] was stabilized at 0 from S09.
 
+### Combat — Sucker punch at advantage
+**Ruling:** An unexpected punch on an unsuspecting ally was rolled at advantage. Adam confirmed the non-lethal intent first (Will: "I want to hurt him, but"). On a natural 20 for "Zero points of damage doubled," Adam: "We'll say you do one."
+**Session:** [[Session 11 — Aggressive Friendship]] [02:29:30]
+**Context:** [[Artie (Art) Veyr|Artie]] punching [[Tobias Wolfe|Tobias]] at the Ashen Garden shrine to provoke his magic; the campaign's first PvP moment. Tobias's Con save that followed was at disadvantage (reason not stated in the note).
+
 ## Spellcasting
+
+### Spellcasting — Identify can target a familiar
+**Ruling:** Identify can be cast on a familiar. Adam: "It does say you inspect an object or a creature... yes, you probably could." (Distinct from the S09 ruling that Identify can't target a person.)
+**Session:** [[Session 11 — Aggressive Friendship]] [01:16:39]
+**Context:** Will: "I cannot identify a person. Can I identify a familiar?" [[Artie (Art) Veyr|Artie]] then cast Identify on [[Nero]].
+
+### Spellcasting — Arcana check on top of Identify (homebrew)
+**Ruling:** Adam required an Arcana check after the Identify result to learn more about what was found. Adam: "I know that's not... the rules, but I don't care."
+**Session:** [[Session 11 — Aggressive Friendship]] [01:45:34]
+**Context:** Artie's Identify on [[Nero]]; Arcana 12 revealed the necromantic magic "had to be imbued by something or someone."
+
+### Spellcasting — Tobias casting through Nero: d20 + spellcasting modifier + d4
+**Ruling:** Tobias's emotion-driven casting through [[Nero]] was rolled as d20 + spellcasting modifier + d4 (result 26). Recorded as stated for this case; not a general rule.
+**Session:** [[Session 11 — Aggressive Friendship]] [02:37:08]
+**Context:** On Artie's "do it through Nero," Nero blasted Artie with ice. Seth's preceding roll for Tobias's state of mind had no spoken value.
 
 ### Spellcasting — Identify can't target a person
 **Ruling:** Identify cannot be cast on a person. Adam: "You. You cannot identify, but you can objectify."

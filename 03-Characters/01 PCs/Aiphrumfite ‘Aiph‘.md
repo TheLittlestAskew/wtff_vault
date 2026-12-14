@@ -11,7 +11,7 @@ sub_class:
 
 # Aiphrumfite "Aiph"
 
-> WtFF-side recruiter NPC for [[The Uprooters]]; voiced by [[Adam]] (the WtFF DM). This page **is** WtFF canon (unlike the crossover WtFR cards). Transcript STT variants "Am from Fright / Aeth / Eeth / Eighth / Ava / Eiff / 8th" all normalize to **Aiphrumfite / Aiph**. **S10 adds Eve / Ave / Aeve** (and "Amadin," 55%), per the approved S10 spell-check.
+> WtFF-side recruiter NPC for [[The Uprooters]]; voiced by [[Adam]] (the WtFF DM). This page **is** WtFF canon (unlike the crossover WtFR cards). Transcript STT variants "Am from Fright / Aeth / Eeth / Eighth / Ava / Eiff / 8th" all normalize to **Aiphrumfite / Aiph**. **S10 adds Eve / Ave / Aeve** (and "Amadin," 55%), per the approved S10 spell-check. **S11 adds Aph / Ape's / Amphitrite (for Aiphrumfite) / They've**, per the approved S11 spell-check.
 
 ## Description / Appearance
 - *(S01)* A chaotic, tinkering, alchemist-presenting figure who stumbles in carrying an overflowing duffel of oddments. Constantly tinkering and mixing as she talks.
@@ -30,6 +30,13 @@ sub_class:
 - *(S08)* **She and Mags each chose their group**; Aiph: "Once they pass the test, I send them on their way... Mags and I recognize that this could be different." Mags, on choosing Lute: "That's why I chose her, Aiph. You know about mine. Is that why you chose me?" (the "Aiph" is a 50% correction; "You know about mine" not interpreted, F11).
 - *(S08)* **She and Mags "have a common goal"** but go about it "very, very differently"; "neither of us has been able to convince the other they're right." Adam (above-table DM framing): what is in "the crater" in the center is "ruining Artemesia," and the recruiters "go about it differently."
 - *(S09)* **Knew old Eliza** (Eliza Duskbloom's ancestor) "intimately... We used to journey together"; "That elf was once one of Mags and I's best friends"; "I haven't seen her for 100 years, probably longer"; "That person used to know my favorite color, and she doesn't seem to know my name." Says Eliza Duskbloom is old Eliza's great-great-granddaughter. See [[Eliza Duskbloom#Old Eliza (S09)|Old Eliza (S09)]].
+- *(S11)* **"Mags and I are a lot older than we seem, given our heritage. We were around for the Age of Heroes for a large portion of it."** Her heritage is not named.
+- *(S11)* **The Tree Trimmers** (name first-seen, ≤60%): "We traveled around with a group called the Tree Trimmers, and Eliza was one of us"; "There were five of us. Me, Mags, Eliza, and two others. And we have not seen Eliza in a very, very long time. We thought we lost her." Old Eliza: "a very close friend of me and Mags," "a rather important part of the group." The two others are unnamed.
+- *(S11)* **Her magic is "tapping into the nature around me";** on chronomancy, "I wouldn't begin to know the first thing about it... This is so far beyond my bailiwick."
+- *(S11)* Of the Age of Heroes: "It's different when we're talking about stories, but we were there, and it was bad."
+- *(S11)* **The plan has broken:** "obviously, none of this is happening according to the plan Mags and I had... we need more knowledge and we need more strength from all of you."
+- *(S11)* Knows **Garrek Timberlane** (the S01 interview no-show): "Give Garrek my regards." Their relationship is not stated.
+- *(S11)* ⚠️ S09 framed old Eliza as our Eliza's ancestor; S11 frames a swap between them. Both kept, not reconciled.
 
 ## Personality
 - *(S01)* Mercurial, blunt, and volatile; affectionate-but-lethal toward [[Margaret “Mags” HoneyThatcher|Mags]]. Wagered that 5 candidates would "make it" (Mags guessed 2).
@@ -56,12 +63,20 @@ sub_class:
 - *(S10)* **Says nothing is missing** from her bag after the attacker reached in ("There isn't anything that I am noticing missing. You're sure she pulled something out of the bag?"); "that is another issue for another day."
 - *(S10)* **Bends rules but keeps an interview:** on replacing Bebo, "I don't see there being any problem that we bend the rules a little bit... I would need to conduct some sort of interview, at least. Mags would kill me if I just skipped all protocol." Almost says "rails" ("We're already on the road less traveled").
 - *(S10)* Takes charge of the walk ("conductor, why don't you lead the way? I will bring up the rear. Uprooters, I would appreciate if you all sort of formed a perimeter"); "needs a drink and she needs to contact Mags."
+- *(S11)* **Real fear of the Age of Heroes:** Eliza's Insight 18 reads "actual, honest to goodness fear."
+- *(S11)* **Asks for secrecy, again:** keep Eliza's swaps "within our current group... before we worry the other group or Mags or really anyone else."
+- *(S11)* **Flustered and withdrawn:** orders a drink at the Cindervale Inn, never touches it, leaves "a gold coin," and writes alone with quill and ink.
+- *(S11)* **Interviews on her own terms:** "what do you want, Emren"; "who sets those rules?"; then "I'm not going to stop you."
+- *(S11)* **"very, very out of it"** (Adam): alone by the Pyrostone Market fire after dark, "faced towards the flame." "I mean, not really, but. We press on." "it's a sign of her that you've not seen... before."
+- *(S11)* **Bleak on reasons:** "so much in our world happens without reason. If there was reason behind everything happening, what's the reason for all the horrible things that happen?"
+- *(S11)* **Generous:** booked the Cindervale Inn's rooms and food for all the Verdant Blossom refugees ("Aiphrumfite was very gracious," the bartender).
 
 ## Abilities & Class Features
 - *(S01)* Demonstrated magic: floated the brawling candidates Tessil Goldpetal & Pella Bramblewine apart and ejected them. Class/abilities otherwise [Unknown/Ambiguous].
 - *(S08)* Inside the dome: held Lute frozen (failed WIS save), **removed the knife and healed Mags's wound with green magic**; conjured a daisy or daffodil petal as a drink garnish. No spell named. Her Insight lost to Lute's nat 20.
 - *(S09)* Casts a **magical bubble of quiet** (silence) against the engine noise to talk privately with Artie; "already done a scan of the area" for Eliza. No spell named. Per the bartender, only "mistress Aiph" can stop the train (she stopped it at the platform).
 - *(S10)* **Heals with "a dark green magic"** (Artie, 15); **sees the invisible** through the "translucent film" ("There's nobody invisible in this area right now"); **monitors old Eliza magically.** No spell names given.
+- *(S11)* Brews a **"special brew"** of tea that restored Eliza after her swap ("your magic feels like... it's crackling with potential," Adam). Describes her magic as "tapping into the nature around me"; knows nothing of chronomancy.
 
 ## Inventory / Loot
 | Item | Status | Session Acquired |
@@ -77,6 +92,10 @@ sub_class:
 | Her own bag of holding | Carried; the attacker reached in and took "a handful of something" (Bruin saw); Aiph says nothing is missing | [[Session 10 — We're Having a Hot Spring Episode]] |
 | Map | Carried; used to find [[Pyre Stone]] | Seen [[Session 10 — We're Having a Hot Spring Episode]] |
 | Bebo's bag of holding (left with her for the party) | Given to the party; [[Artie (Art) Veyr\|Artie]] holds it | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Tea canister ("a little ball canister... stuff to make tea") | Given Away to [[Eliza Duskbloom\|Eliza]] | [[Session 11 — Aggressive Friendship]] |
+| Uprooter coin | Given Away to [[Emren]] ("this is not a formal job offer") | [[Session 11 — Aggressive Friendship]] |
+| Note from Garrek Timberlane (via Emren) | Received | [[Session 11 — Aggressive Friendship]] |
+| Notepad, quill and ink | Carried | Seen [[Session 11 — Aggressive Friendship]] |
 
 > *Do not infer properties of Aiph's items beyond what was shown.*
 
@@ -103,10 +122,15 @@ sub_class:
 - **↔ [[Emren]] (S10):** Excluded him from the debrief ("unfortunately you're not a part of this group"); he overheard her talk with Zarna anyway.
 - **↔ Old Eliza (S10):** Caught her when she tipped over; "whatever sort of magic brought her here has drained a lot from her"; keeps her in her room and monitors her magically.
 - **↔ [[Margaret “Mags” HoneyThatcher|Mags]] (S10):** Went to contact Mags from [[Pyre Stone]]. "Mags would kill me if I just skipped all protocol."
-
-## Key Events
+- **↔ [[Eliza Duskbloom|Eliza]] (S11):** Cared for her in her own room after the swap; told her about the Age of Heroes and the Tree Trimmers; floated the time-travel hypothesis; gave her the tea canister; asked her to keep it within the group.
+- **↔ Old Eliza (S11):** Gone again. "She was once a very close friend of me and Mags"; "We thought we lost her." Aiph never got to speak with her ("She was so exhausted").
+- **↔ [[Margaret “Mags” HoneyThatcher|Mags]] (S11, referenced):** A fellow Tree Trimmer from the Age of Heroes; Aiph wants Eliza's swaps kept from Mags for now. "none of this is happening according to the plan Mags and I had."
+- **↔ [[Emren]] (S11):** Interviewed him at the Cindervale Inn and slid him an Uprooter coin: "this is not a formal job offer... I'm not going to stop you." To Zarna: "I think he'll be a good fit"; "I just think he needs other people."
+- **↔ Garrek Timberlane (S11, referenced):** Sent Emren to her. "Give Garrek my regards."
+- **↔ [[Zarna Morganach|Zarna]] (S11):** Zarna and Eliza found her by the market fire; "I mean, not really, but. We press on."
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | In her room at the Cindervale Inn, [[Pyre Stone]], restored Eliza (back in old Eliza's place) with tea; revealed that she and Mags were in the Age of Heroes with **the Tree Trimmers** (Aiph, Mags, old Eliza and two others); floated the hypothesis that Eliza is "somehow time traveling"; gave her a tea canister; asked her to keep it within the group. Downstairs, ordered an untouched drink and wrote alone; **interviewed [[Emren]]** (Garrek Timberlane's note) and gave him an Uprooter coin ("not a formal job offer"); said the train would be fixed "sometime tomorrow," then on to a dungeon in [[The Burn]] "not been delved into since the age of heroes." Went outside; found by Zarna and Eliza at the Pyrostone Market fire, "very, very out of it"; approved Emren ("I think he'll be a good fit"). |
 | [[Session 10 — We're Having a Hot Spring Episode]] | Down at the top of the session; the Genasi attacker reached into her bag and evaporated. Woke against the overturned booth, **healed Artie 15** with dark green magic, checked for invisible creatures (none). Sent Emren away; heard Zarna's description and Bruin's account; searched her bag to the shoulder: **"There isn't anything that I am noticing missing."** Chose the walk to [[Pyre Stone]] over camping; split the party to search the wreck; caught old Eliza and had Bruin carry her; gave Bebo's bag of holding to the party. Led the walk with [[Hans]]; told Zarna a Bebo replacement would need an interview. In Pyre Stone lodged the passengers at the Cindervale Inn, took old Eliza to her room to monitor her, and went for a drink and to contact Mags. |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]] with Group K for [[The Burn]]. Stopped the train at the platform (per the bartender). Recognized old Eliza ("eliza," "How are you here?"; "I haven't seen you in forever") and explained her to the party; "I need a moment." In the engine room, inside a silence bubble, told Artie her history with old Eliza and Mags. "I've already done a scan of the area. The Eliza we know is nowhere near here... So we continue with the mission." Drank in the bar car. In the attack, **a massive dark green beam hit her in the face and she fell**; old Eliza healed her for 14 and helped her up. Alive, in the wrecked bar car, as the session ends mid-combat. |
 | [[Session 08 — There Is Another You]] | Inside Mags's bramble dome with Mags and Lux: held Lute, removed the knife, healed Mags; "There is another you" (Mags to Lute); released Lute. Split the groups. At the riverbank: the "our business our business" agreement; Mags's expulsion threat disclosed; **the pivot to [[The Burn]]**, "the really only remaining dungeon that I know of, not created by either Mags nor I"; undecided whether she travels with them; items promised; the dragon heart left with the party ("We, all of us now are uprooters"). At the Festivus of Warmth: watched from the bar; conjured a petal garnish for Dolm's drink; parted from Mags ("we will always be one"), kissed her, and left her a ring. |
@@ -119,6 +143,17 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Co-ran the [[The Uprooters]] interview gauntlet at the [[Hearthread Hall]]; ejected brawling candidates; revealed his history with Mags upstairs; selected the WtFF party as **Group K**. |
 
 ## Key Quotes
+> **[[Session 11 — Aggressive Friendship]]**
+> "Mags and I are a lot older than we seem, given our heritage. We were around for the Age of Heroes for a large portion of it. We traveled around with a group called the Tree Trimmers,"
+>
+> "There were five of us. Me, Mags, Eliza, and two others. And we have not seen Eliza in a very, very long time. We thought we lost her."
+>
+> "It's different when we're talking about stories, but we were there, and it was bad."
+>
+> "I don't have official capacity to make you an Uprooter. So this is not a formal job offer."
+>
+> "I mean, not really, but. We press on."
+
 > **[[Session 10 — We're Having a Hot Spring Episode]]**
 > "I did tell you all that this is a dangerous job, didn't I?"
 >
@@ -192,5 +227,6 @@ sub_class:
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
 - [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Session 11 — Aggressive Friendship]]
 - [[Pyre Stone]]
 - [[The Verdant Blossom]]

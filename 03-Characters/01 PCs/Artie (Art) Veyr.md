@@ -28,6 +28,7 @@ sub_class:
 - *(S08)* **Worked with [[Lute]] for six months "several years ago"** and knew Lux: "I only worked with her for six months, you know, several years ago"; primarily with Lute, "but occasionally Lux would come out," and to bring her back "It required me to just clock her in the back of the head, and she would go back to normal" [00:56:51]–[00:57:34]. On his roll of 1 against the table's Insight, Adam: "you're getting no deception at all from Artie... He believes what he says to be true." *(Answers the S07 open question F65 from Artie's own statement.)*
 - *(S10)* **Has been to [[The Burn]]** (Adam: "Artie has also been to the Burn").
 - *(S10)* "I've met multiple elves who have gone 100 years, and they're like, I'm done with this."
+- *(S11)* **Lux nearly killed him:** "I was close to death a couple times because of" Lux; "I wasn't always friends with Lux." (Continues the S08 statement; no further detail.)
 
 ## Personality
 - *(S01)* **Calm, composed, intensely observant**; a truth-seeker ("if I have to do a couple bad things to find that answer…").
@@ -52,12 +53,20 @@ sub_class:
 - *(S10)* **Bold with newcomers:** stood up naked in the hot spring to offer Emren a handshake: "The most interesting stories often begin with an unexpected encounter. So why not see where this one leads?"
 - *(S10)* **Keeps knowledge close:** on learning that elf-transformation magic is "pretty well known" (Arcana 19): "Okay, I'm gonna keep that to myself."
 - *(S10)* "So I guess our plans have been overturned." Swore at [[Orin]] for landing on his head ("Fuck off.").
+- *(S11)* **Experimental teacher:** "Well, you asked me to teach you"; designs three versions of one spell to isolate what makes Tobias's casting work, then a rock test, then a punch.
+- *(S11)* **Jealous of intuitive casting:** "you're capable of manifesting magic through your intentions rather than the conventional spell casting knowledge. And one, that makes me really jealous."
+- *(S11)* **Copies Bruin:** sniffed the returned Eliza too ("I have no idea").
+- *(S11)* **"Magic's weird."** His verdict on Nero ("It's similar to my familiar... but it's also a little different").
+- *(S11)* **Knows things through [[Orin]]:** "he already made his decision. He's coming with us" (of Emren); "He wasn't spying."
+- *(S11)* Asks the questions no one else would (Adam: "he always asks the questions I'd never even consider").
 
 ## Abilities & Class Features
 - *(S04)* **Languages:** Common, Elvish, Giant.
 - *(S09)* Spells cast on screen: **Disguise Self** (as the Eliza they know), **Message** (to Derek).
 - *(S04)* **Sees through [[Orin]] "in your mind's eye"** up to 100 ft; the link broke when Orin went through the illusory hole and was working again by Layer 5.
 - *(S04)* Darkvision (among those rolling Perception in the dark in Layer 1).
+- *(S11)* **Identify on a familiar** (allowed by Adam; see [[House Rules & Rulings]]): cast on [[Nero]]. Adam added an Arcana check on top (12).
+- *(S11)* Wrote three versions of **Mage Hand** for Tobias (spellcasting checks 11, 17, natural 20 for 23).
 
 ## Inventory / Loot
 | Item | Status | Session Acquired |
@@ -88,6 +97,9 @@ sub_class:
 | 11 pieces of **Heliolite**, marked impure (from the coal car) | Stored in the bag of holding | [[Session 10 — We're Having a Hot Spring Episode]] |
 | Party healing potions | **Both taken back by [[Tobias Wolfe\|Tobias]]** from his bag while he was down | [[Session 10 — We're Having a Hot Spring Episode]] |
 | Condition: exhaustion −1 and a long rest's benefit; no sleep needed for 8 hours (Scoria Baths d12 of 10) | Condition | [[Session 10 — We're Having a Hot Spring Episode]] |
+| Bebo's bag of holding | Still held; Adam (above table): it holds "a letter from Bebo" | [[Session 11 — Aggressive Friendship]] |
+| Three spell papers (Mage Hand variants written for Tobias) | Used | [[Session 11 — Aggressive Friendship]] |
+| A physical letter | Given Away: sent off with [[Orin]]; recipient unstated | [[Session 11 — Aggressive Friendship]] |
 
 ## Relationships
 - **↔ [[BE-BO (Botanical Energy Balance Operator)|Bebo]]:** stared at Bebo’s dancing, "fascinated, or… scared."
@@ -117,10 +129,16 @@ sub_class:
 - **↔ [[Tobias Wolfe|Tobias]] (S10):** Tobias took the potions back while Artie lay unconscious, and needled him about knowing "the woman who stabbed Mags" (Will: "that's not how it happened").
 - **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S10):** Healed by Aiph's "dark green magic" for 15 at the top of the session; handed Bebo's bag of holding.
 - **↔ [[BE-BO (Botanical Energy Balance Operator)|Bebo]] (S10):** Now carries Bebo's bag, its note and the Heliolite that once powered Bebo ("a rock that powered a former friend of yours").
+- **↔ [[Tobias Wolfe|Tobias]] (S11):** Teacher and student, in earnest. Talked him into seeing through Nero ("You kind of just close your eyes"); Zarna: "Maybe you really are a good teacher." At the shrine tested him with three Mage Hand papers and a rock, then **punched him** (nat 20, 1 damage) and told him "do it through Nero"; Nero's ice froze Artie's fist before Tobias's face (no damage). Seth: Artie "was one of the few people he thought he could trust." Adam: "the first PvP moment of the campaign."
+- **↔ [[Nero]] (S11):** Cast Identify on Nero, snatched his hand back; "some type of fey creature" with imbued necromantic magic. Took Nero's ice blast.
+- **↔ [[Orin]] (S11):** Sent Orin off with a letter (recipient unstated); learned of Emren's decision through Orin.
+- **↔ [[Emren]] (S11):** "he already made his decision. He's coming with us."
+- **↔ [[Isla 'Bruin' Kaplan|Bruin]] (S11):** Copied her sniffing Eliza. She read his punch as a lesson and waited.
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | Disappointed his handshake was refused ("I wish he took my hand"). At dinner sniffed Eliza; Arcana 16 on her swaps ("magic is weird sometimes"); **sent [[Orin]] off with a letter** (recipient unstated). Coached Tobias into seeing through Nero (spellcasting 17). **Cast Identify on [[Nero]]** (Adam's ruling: allowed on a familiar): fey, with "Very, very powerful necromantic magic"; Arcana 12 (Adam's add-on): "imbued by something or someone." At the Ashen Garden shrine ran **three Mage Hand versions** (11, 17, natural 20) and the rock test; then **punched Tobias** (unarmed strike at advantage, **natural 20, 1 damage**): the shrine froze, his feet stuck to the ground. Arcana 19 (saw the ice building); grabbed Tobias's wrist, "do it through Nero," swung again (4, miss); **Nero's ice blast** froze his fist (Con 10, no damage). Adam: an achievement "for the first PvP moment of the campaign." |
 | [[Session 10 — We're Having a Hot Spring Episode]] | Stable at 0 HP at the top of the session; **healed 15 by Aiph**. [[Orin]] surveyed the wreck (Perception 7). Searched the cars with Aiph and Bruin (Perception 17, 17): the library car empty, old Eliza breathing. In the coal car (Investigation 25) found a faint-green rock and **cast Identify: Heliolite**; took 11 impure pieces. Asked whether Bebo left the bag: yes, and **Artie holds the bag of holding** (gold, goggles of night, Bebo's note). At the Scoria Baths drew 5 gp from the bag; d12 of 10 (exhaustion −1, long rest). Arcana 19: elf-transformation magic is "pretty well known" (kept it to himself). Stood up naked to offer Emren a handshake. |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]. [[Orin]] searched the platform and street (11) and later Eliza's room (Animal Handling 21: empty). Read old Eliza's arrival as **conjuration, not time magic** (Arcana 19); an elf could feasibly be that old (Arcana 14). Followed Aiph into the engine room (Perception 1) and heard her history with old Eliza; **cast Disguise Self as the Eliza they know** and walked out. Failed the derailment Dex save (17, advantage) for 15 and **dropped**; failed his first death save (3); lifted by Zarna and brought back with Lay on Hands. Dropped again by the attacker's blast (Con 9); **rose on a natural 20 death save** and **Messaged [[Derek]]** ("Derek's okay"); failed to lift Zarna (Athletics 5). Round 3: Dex 4; "can't stay up" as the session ends. |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. Came downstairs into the stab's aftermath; questioned by [[Auriron]]. Readied an action at the dome (Grease attribution unclear, F8); did nothing when it opened. At the riverbank said he worked with [[Lute]] for six months several years ago and knew Lux ("clock her in the back of the head"); rolled a 1, and Adam ruled no deception (he believes it). Agreed to keep "our business our business." Festival: his already-expensive robes; looked for someone he'd met before and couldn't find him; watched Lute and Tobias dance from an upper level; said goodbye to no one. |
@@ -133,6 +151,17 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Interviewed first ("why the fuck do I have to go first?"); gave his reason for joining (magic misbehaving). Selected into Group K. |
 
 ## Key Quotes
+> **[[Session 11 — Aggressive Friendship]]**
+> "It's. It's weird. Magic's weird." — *Funny*
+>
+> "Well, you asked me to teach you." — *Banter*
+>
+> "Are you telekinetic and you didn't tell me?" — *Funny*
+>
+> "And one, that makes me really jealous." — *Funny*
+>
+> "do it through Nero." — *Important to Story*
+
 > **[[Session 10 — We're Having a Hot Spring Episode]]**
 > "So I guess our plans have been overturned" — *Funny*
 >
@@ -167,5 +196,6 @@ sub_class:
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
 - [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Session 11 — Aggressive Friendship]]
 - [[Pyre Stone]]
 - [[Derek]]

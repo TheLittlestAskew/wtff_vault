@@ -31,6 +31,7 @@ location: With Artie Veyr
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | At the Cindervale Inn, [[Pyre Stone]]: Artie handed him **a physical letter**; Orin paused "at you" and "zips away" (recipient unstated). Through Orin, Artie knew Emren "already made his decision" ("He wasn't spying"). Artie: Nero is "similar to my familiar... but it's also a little different." |
 | [[Session 10 — We're Having a Hot Spring Episode]] | Surveyed the wreck of [[The Verdant Blossom]] from outside (Perception 7). At the Scoria Baths in [[Pyre Stone]] landed on Artie's head ("Fuck off."). |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]: searched the street from the platform (Perception 11: no one), looked again (5), and checked Eliza's guest-cabin room (Animal Handling 21): empty, a staff member turning the bed. Whereabouts at the derailment [Unknown/Ambiguous]. |
 | [[Session 07 — Omission of Truth]] | [[Artie (Art) Veyr\|Artie]] kept "checking in with his bird" during the session at the [[Hearthread Hall]]. Orin's whereabouts [Unknown/Ambiguous]. |

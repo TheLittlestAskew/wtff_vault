@@ -55,6 +55,10 @@ sub_class:
 - *(S10)* **Drags Emren to the hot spring by the hand.**
 - *(S10)* **Wants a pet:** "do I need to get, like, a pet or something? I feel like I'm kind of left out of the group here."
 - *(S10)* **Reads the scene:** infers "an extremely targeted attack" from the damage centered on Aiph's car; asks Aiph directly about replacing Bebo.
+- *(S11)* **Interested in "specialized blacksmithing tools"** at the Pyrostone Market.
+- *(S11)* **Checks on Aiph:** went looking for her and asked "Is everything okay?"
+- *(S11)* **Credits Artie:** "Maybe you really are a good teacher."
+- *(S11)* **Enforces the dress code:** "no shirt, no service."
 
 ## Abilities & Class Features
 - *(S04)* **Languages:** Common and Orc.
@@ -108,10 +112,15 @@ sub_class:
 - **↔ [[Tobias Wolfe|Tobias]] (S10):** The books standoff (her Insight 17: all five handed over); "He is the train conductor of his own train wreck."
 - **↔ [[Emren]] (S10):** Pulled him into the spring by the hand ("resigned acceptance").
 - **↔ [[Hans]] (S10):** First to reach the conductor among the survivors; Hans named them "The Uprooters."
+- **↔ [[Aiphrumfite ‘Aiph‘|Aiph]] (S11):** With Eliza, found her alone by the Pyrostone Market fire: "Is everything okay?" / "I mean, not really, but. We press on." Told her "The group decided to offer Emren to join our team"; Aiph: "I think he'll be a good fit." Zarna: "Well, I guess we have to kind of put up with us now."
+- **↔ [[Eliza Duskbloom|Eliza]] (S11):** "Eliza, you're back where have you been? You missed an entire train derail." Searched the town with her for Aiph.
+- **↔ [[Emren]] (S11):** "We actually might have offered him to join our group"; a Bebo replacement "would have to go through an interview again."
+- **↔ [[Artie (Art) Veyr|Artie]] (S11):** "Maybe you really are a good teacher." "We find out he is a zombie" (Rachel, on his near-deaths).
 
 ## Key Events
 | Session | Event |
 |---|---|
+| [[Session 11 — Aggressive Friendship]] | Left the Scoria Baths ("no shirt, no service"); wondered about "this job... in the Burn" for "an apothecary's assistant" (Emren). At dinner welcomed Eliza back and told her about the derailment ("attacked by some lady who was, like, wanting something from Aiph"); "We actually might have offered him to join our group." With Eliza went to find Aiph (Perception 9; Investigation 6, "This dice is not doing me any favors"); found her at the Pyrostone Market fire and told her about Emren; Perception 7 on the fire (nothing notable). Eyed specialized blacksmithing tools. |
 | [[Session 10 — We're Having a Hot Spring Episode]] | Natural 1 on Perception as the attacker reached into Aiph's bag (saw nothing); rolled privately to describe the attacker ("She was a water Genasi... a vest... a belt across her chest, a white blouse," player-stated). Went down the train with Tobias and Emren (Perception 7); found conductor [[Hans]] and inferred a targeted attack. Took and returned Tobias's five library books (Insight 17). Rolled the travel d20 (2) and d6 (1). On the walk asked Aiph about replacing Bebo. Dragged Emren to the Scoria Baths; d12 of 6 (cold resistance, 24 h), Nature 14; asked whether she needs a pet. |
 | [[Session 09 — Hey, Guys, Derek's Okay]] | Aboard [[The Verdant Blossom]]. Fell prone at the emergency stop (Dex 5, 1 bludgeoning). Ordered mead; dragged old Eliza into [[Emren]]'s booth. Failed the derailment Dex save (13, advantage) for 15. Round 1: **lifted Artie (Athletics 23) and used Lay on Hands for 3**. Round 2: failed a Dex save (15, 2 bludgeoning) and the attacker's Con save (13) and dropped; stabilized by old Eliza's Spare the Dying; rose on her half-orc feature, **Cure Wounds on herself for 15** ("16 total"), read the attacker (Insight 14). Ruled no second ability check that turn. "we should probably get out of here and try to find our other two people." Still up at the end (Dex 12). |
 | [[Session 08 — There Is Another You]] | Joint crossover in [[Rhusatatiam]]; no combat. **Attacked Mags's bramble dome** (7; Rachel: it "looked like it was a nat 20, but it said it was a 2"): the blow glanced off and the bark re-formed (each scrape bruised Mags, unseen). "We've already frozen a tavern"; "didn't she just stab her?" Chipped Tobias free. At the riverbank agreed to keep "our business our business." Festival: a skirt over her outfit, hair down with braids; watched from the edge with a mug of mead. |
@@ -124,6 +133,11 @@ sub_class:
 | [[Session 01 — Winds in the East]] | Interviewed; tried to read Nyx’s chest symbol (failed). Read the Mags/Aiph eye-contact moment successfully. Selected into Group K. |
 
 ## Key Quotes
+> **[[Session 11 — Aggressive Friendship]]**
+> "Maybe you really are a good teacher." — *Banter*
+>
+> "Well, I guess we have to kind of put up with us now, so" — *Funny*
+
 > **[[Session 10 — We're Having a Hot Spring Episode]]**
 > "Don't. We can't have a klepto in the group. Well, we can't have two kleptos in the group." — *Funny*
 >
@@ -158,4 +172,5 @@ sub_class:
 - [[Session 08 — There Is Another You]]
 - [[Session 09 — Hey, Guys, Derek's Okay]]
 - [[Session 10 — We're Having a Hot Spring Episode]]
+- [[Session 11 — Aggressive Friendship]]
 - [[Pyre Stone]]
