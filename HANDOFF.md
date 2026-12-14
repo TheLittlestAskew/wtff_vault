@@ -41,7 +41,7 @@ Vault-consistency work order from the 2026-07-04 audit is open: handoff enabled 
 - **Commit:** `4eb2637`
 - **Next:** Run Convo 2 propagation from `_pipeline/S11/handoff.md`.
 - **Friction:** gen-fail: node, python and PowerShell were blocked in this run, so the table was applied as ~150 single line-anchored edits (same workaround as S09).
-- **Watch out:** Not pushed (push = publish; the watcher / `Publish-WTFF.cmd` does it). Not committed (not mine): `Workflows/scripts/wtff_transcribe/keyterms_extra.json`. Title is the run's pick from Rachel's on-air "Aggressive friendship"; Taylor to confirm.
+- **Watch out:** Pushed at the handoff guard's instruction, so the S11 note is live on the site before Taylor reviews it. Not committed (not mine): `Workflows/scripts/wtff_transcribe/keyterms_extra.json`. Title is the run's pick from Rachel's on-air "Aggressive friendship"; Taylor to confirm.
 ### 2026-12-13 21:30 ET · Claude Code
 - **Changed:** S10 approved and published. Phase B applied all 64 corrections (182 replacements) and wrote `01-Sessions/Session 10 — We're Having a Hot Spring Episode.md`; Convo 2 created Hans, Toddy and Pyre Stone pages and updated 26 hub, PC, NPC, lore and mechanics pages; site index regenerated (S01-S10). Phase B and Convo 2 ran as Claude Code subagents because headless `claude -p` is logged out.
 - **Commit:** `80862f6` (sync), `330d5ba` (publish), pushed to main
